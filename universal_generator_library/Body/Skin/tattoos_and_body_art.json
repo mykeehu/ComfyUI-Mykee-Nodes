@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "label": "Tattoos and Body Art",
+  "type": "multi",
+  "max": 3,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors"
+  ],
+  "items": [
+    {
+      "id": "f93a748c",
+      "prompt": "rose tattoo",
+      "label": "rose tattoo"
+    },
+    {
+      "id": "3cd4451f",
+      "prompt": "dragon tattoo",
+      "label": "dragon tattoo"
+    },
+    {
+      "id": "67ddb478",
+      "prompt": "snake tattoo",
+      "label": "snake tattoo"
+    },
+    {
+      "id": "ed8ef1f4",
+      "prompt": "koi fish tattoo",
+      "label": "koi fish tattoo"
+    },
+    {
+      "id": "9a5ee711",
+      "prompt": "tiger tattoo",
+      "label": "tiger tattoo"
+    },
+    {
+      "id": "6e7019b5",
+      "prompt": "wolf tattoo",
+      "label": "wolf tattoo"
+    },
+    {
+      "id": "935385ae",
+      "prompt": "lion tattoo",
+      "label": "lion tattoo"
+    },
+    {
+      "id": "2dc5298c",
+      "prompt": "phoenix tattoo",
+      "label": "phoenix tattoo"
+    },
+    {
+      "id": "bc5f739b",
+      "prompt": "butterfly tattoo",
+      "label": "butterfly tattoo"
+    },
+    {
+      "id": "4fa50d16",
+      "prompt": "moth tattoo",
+      "label": "moth tattoo"
+    },
+    {
+      "id": "f159088b",
+      "prompt": "bird tattoo",
+      "label": "bird tattoo"
+    },
+    {
+      "id": "6941e4ba",
+      "prompt": "swallow tattoo",
+      "label": "swallow tattoo"
+    },
+    {
+      "id": "1167c055",
+      "prompt": "feather tattoo",
+      "label": "feather tattoo"
+    },
+    {
+      "id": "377ae99b",
+      "prompt": "skull tattoo",
+      "label": "skull tattoo"
+    },
+    {
+      "id": "39fd3c19",
+      "prompt": "dagger tattoo",
+      "label": "dagger tattoo"
+    },
+    {
+      "id": "4f6b1645",
+      "prompt": "heart tattoo",
+      "label": "heart tattoo"
+    },
+    {
+      "id": "8b82b3cb",
+      "prompt": "anchor tattoo",
+      "label": "anchor tattoo"
+    },
+    {
+      "id": "ef7f9b10",
+      "prompt": "compass tattoo",
+      "label": "compass tattoo"
+    },
+    {
+      "id": "082e797d",
+      "prompt": "star tattoo",
+      "label": "star tattoo"
+    },
+    {
+      "id": "30c352ed",
+      "prompt": "moon tattoo",
+      "label": "moon tattoo"
+    },
+    {
+      "id": "b2421d7b",
+      "prompt": "sun tattoo",
+      "label": "sun tattoo"
+    },
+    {
+      "id": "c3f3aeea",
+      "prompt": "flower tattoo",
+      "label": "flower tattoo"
+    },
+    {
+      "id": "230830cd",
+      "prompt": "cherry blossom tattoo",
+      "label": "cherry blossom tattoo"
+    },
+    {
+      "id": "8873664c",
+      "prompt": "lotus tattoo",
+      "label": "lotus tattoo"
+    },
+    {
+      "id": "a3e68c18",
+      "prompt": "peony tattoo",
+      "label": "peony tattoo"
+    },
+    {
+      "id": "ca28ea6f",
+      "prompt": "vine tattoo",
+      "label": "vine tattoo"
+    },
+    {
+      "id": "f1508600",
+      "prompt": "script tattoo",
+      "label": "script tattoo"
+    },
+    {
+      "id": "ae665260",
+      "prompt": "name tattoo",
+      "label": "name tattoo"
+    },
+    {
+      "id": "67a4f1b0",
+      "prompt": "quote tattoo",
+      "label": "quote tattoo"
+    },
+    {
+      "id": "4c288743",
+      "prompt": "tribal tattoo",
+      "label": "tribal tattoo"
+    },
+    {
+      "id": "f9c05ecd",
+      "prompt": "polynesian tattoo",
+      "label": "polynesian tattoo"
+    },
+    {
+      "id": "ed44d227",
+      "prompt": "maori tattoo",
+      "label": "maori tattoo"
+    },
+    {
+      "id": "b3bad64b",
+      "prompt": "celtic knot tattoo",
+      "label": "celtic knot tattoo"
+    },
+    {
+      "id": "44a28fba",
+      "prompt": "geometric tattoo",
+      "label": "geometric tattoo"
+    },
+    {
+      "id": "93f6bcca",
+      "prompt": "mandala tattoo",
+      "label": "mandala tattoo"
+    },
+    {
+      "id": "74f344dc",
+      "prompt": "dotwork tattoo",
+      "label": "dotwork tattoo"
+    },
+    {
+      "id": "458e77a9",
+      "prompt": "fine-line tattoo",
+      "label": "fine-line tattoo"
+    },
+    {
+      "id": "99b0b7a9",
+      "prompt": "minimalist tattoo",
+      "label": "minimalist tattoo"
+    },
+    {
+      "id": "dd7b244c",
+      "prompt": "watercolor tattoo",
+      "label": "watercolor tattoo"
+    },
+    {
+      "id": "bf82fb34",
+      "prompt": "blackwork tattoo",
+      "label": "blackwork tattoo"
+    },
+    {
+      "id": "a2ee3e5e",
+      "prompt": "neo-traditional tattoo",
+      "label": "neo-traditional tattoo"
+    },
+    {
+      "id": "01acd297",
+      "prompt": "old-school tattoo",
+      "label": "old-school tattoo"
+    },
+    {
+      "id": "f1d86cd7",
+      "prompt": "japanese irezumi",
+      "label": "japanese irezumi"
+    },
+    {
+      "id": "e6261c9c",
+      "prompt": "full sleeve tattoo",
+      "label": "full sleeve tattoo"
+    },
+    {
+      "id": "78d2e1fb",
+      "prompt": "half sleeve tattoo",
+      "label": "half sleeve tattoo"
+    },
+    {
+      "id": "dcbdfd97",
+      "prompt": "back piece tattoo",
+      "label": "back piece tattoo"
+    },
+    {
+      "id": "bd7c75e6",
+      "prompt": "chest piece tattoo",
+      "label": "chest piece tattoo"
+    },
+    {
+      "id": "a52c0df1",
+      "prompt": "finger tattoos",
+      "label": "finger tattoos"
+    },
+    {
+      "id": "d35593fd",
+      "prompt": "knuckle tattoos",
+      "label": "knuckle tattoos"
+    },
+    {
+      "id": "81945691",
+      "prompt": "small hidden tattoo",
+      "label": "small hidden tattoo"
+    },
+    {
+      "id": "0c6f8d9e",
+      "prompt": "barcode tattoo",
+      "label": "barcode tattoo"
+    },
+    {
+      "id": "9a953c92",
+      "prompt": "biomechanical tattoo",
+      "label": "biomechanical tattoo"
+    },
+    {
+      "id": "e53b052d",
+      "prompt": "henna design",
+      "label": "henna design"
+    },
+    {
+      "id": "1a0bab22",
+      "prompt": "mehndi patterns",
+      "label": "mehndi patterns"
+    },
+    {
+      "id": "ff59bbea",
+      "prompt": "body paint",
+      "label": "body paint"
+    },
+    {
+      "id": "f686bf6b",
+      "prompt": "face paint",
+      "label": "face paint"
+    },
+    {
+      "id": "8c2770ae",
+      "prompt": "tribal face paint",
+      "label": "tribal face paint"
+    },
+    {
+      "id": "e9d78cbd",
+      "prompt": "glow-in-the-dark body paint",
+      "label": "glow-in-the-dark body paint"
+    },
+    {
+      "id": "4b76e156",
+      "prompt": "scarification",
+      "label": "scarification"
+    },
+    {
+      "id": "91043d46",
+      "prompt": "branding scar",
+      "label": "branding scar"
+    },
+    {
+      "id": "c942f032",
+      "prompt": "temporary tattoo",
+      "label": "temporary tattoo"
+    },
+    {
+      "id": "f1b1907b",
+      "prompt": "fresh tattoo",
+      "label": "fresh tattoo"
+    },
+    {
+      "id": "bc197e81",
+      "prompt": "faded tattoo",
+      "label": "faded tattoo"
+    },
+    {
+      "id": "b430e59b",
+      "prompt": "tattooed all over",
+      "label": "tattooed all over"
+    },
+    {
+      "id": "6b9aa3f5",
+      "prompt": "heavily tattooed",
+      "label": "heavily tattooed"
+    },
+    {
+      "id": "35f920b7",
+      "prompt": "no tattoos",
+      "label": "no tattoos"
+    }
+  ]
+}

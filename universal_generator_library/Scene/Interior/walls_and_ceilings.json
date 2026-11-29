@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "label": "Walls and Ceilings",
+  "type": "multi",
+  "max": 2,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors"
+  ],
+  "items": [
+    {
+      "id": "98cb0a08",
+      "prompt": "plastered walls",
+      "label": "plastered walls"
+    },
+    {
+      "id": "f28ee296",
+      "prompt": "smooth plaster walls",
+      "label": "smooth plaster walls"
+    },
+    {
+      "id": "e4d0e4b5",
+      "prompt": "rough plaster walls",
+      "label": "rough plaster walls"
+    },
+    {
+      "id": "28af0ee7",
+      "prompt": "stucco walls",
+      "label": "stucco walls"
+    },
+    {
+      "id": "454339d2",
+      "prompt": "textured walls",
+      "label": "textured walls"
+    },
+    {
+      "id": "54ee9948",
+      "prompt": "painted walls",
+      "label": "painted walls"
+    },
+    {
+      "id": "edad9476",
+      "prompt": "freshly painted walls",
+      "label": "freshly painted walls"
+    },
+    {
+      "id": "7c50fb36",
+      "prompt": "peeling paint",
+      "label": "peeling paint"
+    },
+    {
+      "id": "1509ad0c",
+      "prompt": "chipped paint",
+      "label": "chipped paint"
+    },
+    {
+      "id": "c9112b81",
+      "prompt": "faded paint",
+      "label": "faded paint"
+    },
+    {
+      "id": "53888849",
+      "prompt": "cracked plaster",
+      "label": "cracked plaster"
+    },
+    {
+      "id": "49de8e6e",
+      "prompt": "crumbling plaster",
+      "label": "crumbling plaster"
+    },
+    {
+      "id": "3c948084",
+      "prompt": "water-stained walls",
+      "label": "water-stained walls"
+    },
+    {
+      "id": "c5cd6066",
+      "prompt": "damp walls",
+      "label": "damp walls"
+    },
+    {
+      "id": "f97a1652",
+      "prompt": "moldy walls",
+      "label": "moldy walls"
+    },
+    {
+      "id": "95c15286",
+      "prompt": "wallpapered walls",
+      "label": "wallpapered walls"
+    },
+    {
+      "id": "8b408729",
+      "prompt": "floral wallpaper",
+      "label": "floral wallpaper"
+    },
+    {
+      "id": "c8190b55",
+      "prompt": "striped wallpaper",
+      "label": "striped wallpaper"
+    },
+    {
+      "id": "89707c4e",
+      "prompt": "damask wallpaper",
+      "label": "damask wallpaper"
+    },
+    {
+      "id": "c6989921",
+      "prompt": "vintage wallpaper",
+      "label": "vintage wallpaper"
+    },
+    {
+      "id": "762c9618",
+      "prompt": "peeling wallpaper",
+      "label": "peeling wallpaper"
+    },
+    {
+      "id": "f0bdd86b",
+      "prompt": "torn wallpaper",
+      "label": "torn wallpaper"
+    },
+    {
+      "id": "19d17d25",
+      "prompt": "exposed brick walls",
+      "label": "exposed brick walls"
+    },
+    {
+      "id": "03fce2f6",
+      "prompt": "whitewashed brick",
+      "label": "whitewashed brick"
+    },
+    {
+      "id": "0cc3919f",
+      "prompt": "painted brick",
+      "label": "painted brick"
+    },
+    {
+      "id": "756aa1c3",
+      "prompt": "stone walls",
+      "label": "stone walls"
+    },
+    {
+      "id": "2bad311f",
+      "prompt": "rough stone walls",
+      "label": "rough stone walls"
+    },
+    {
+      "id": "8225c36b",
+      "prompt": "concrete walls",
+      "label": "concrete walls"
+    },
+    {
+      "id": "c9a84432",
+      "prompt": "raw concrete",
+      "label": "raw concrete"
+    },
+    {
+      "id": "54f326e3",
+      "prompt": "wood-paneled walls",
+      "label": "wood-paneled walls"
+    },
+    {
+      "id": "d50eaefa",
+      "prompt": "wainscoting",
+      "label": "wainscoting"
+    },
+    {
+      "id": "4b078770",
+      "prompt": "beadboard",
+      "label": "beadboard"
+    },
+    {
+      "id": "4a52f105",
+      "prompt": "shiplap walls",
+      "label": "shiplap walls"
+    },
+    {
+      "id": "a60937b4",
+      "prompt": "log walls",
+      "label": "log walls"
+    },
+    {
+      "id": "041b9f3c",
+      "prompt": "bamboo walls",
+      "label": "bamboo walls"
+    },
+    {
+      "id": "3873159b",
+      "prompt": "tiled walls",
+      "label": "tiled walls"
+    },
+    {
+      "id": "2cab5bbb",
+      "prompt": "subway tiles",
+      "label": "subway tiles"
+    },
+    {
+      "id": "96ca8428",
+      "prompt": "mosaic tile wall",
+      "label": "mosaic tile wall"
+    },
+    {
+      "id": "03271ae7",
+      "prompt": "marble walls",
+      "label": "marble walls"
+    },
+    {
+      "id": "5792937e",
+      "prompt": "glass walls",
+      "label": "glass walls"
+    },
+    {
+      "id": "469814cb",
+      "prompt": "mirrored wall",
+      "label": "mirrored wall"
+    },
+    {
+      "id": "563b6ef6",
+      "prompt": "padded walls",
+      "label": "padded walls"
+    },
+    {
+      "id": "7721b4a4",
+      "prompt": "fabric-covered walls",
+      "label": "fabric-covered walls"
+    },
+    {
+      "id": "08e57027",
+      "prompt": "tapestry-covered walls",
+      "label": "tapestry-covered walls"
+    },
+    {
+      "id": "d3d8ecc8",
+      "prompt": "graffiti-covered walls",
+      "label": "graffiti-covered walls"
+    },
+    {
+      "id": "e0e32e8a",
+      "prompt": "mural wall",
+      "label": "mural wall"
+    },
+    {
+      "id": "aa33f9ec",
+      "prompt": "accent wall",
+      "label": "accent wall"
+    },
+    {
+      "id": "6fba6dbc",
+      "prompt": "decorative molding",
+      "label": "decorative molding"
+    },
+    {
+      "id": "c93ad798",
+      "prompt": "crown molding",
+      "label": "crown molding"
+    },
+    {
+      "id": "ea991335",
+      "prompt": "ornate cornices",
+      "label": "ornate cornices"
+    },
+    {
+      "id": "c964a128",
+      "prompt": "coffered ceiling",
+      "label": "coffered ceiling"
+    },
+    {
+      "id": "cd868ab3",
+      "prompt": "vaulted ceiling",
+      "label": "vaulted ceiling"
+    },
+    {
+      "id": "0badb2ea",
+      "prompt": "beamed ceiling",
+      "label": "beamed ceiling"
+    },
+    {
+      "id": "74119780",
+      "prompt": "exposed wooden beams",
+      "label": "exposed wooden beams"
+    },
+    {
+      "id": "8dbb521f",
+      "prompt": "low ceiling",
+      "label": "low ceiling"
+    },
+    {
+      "id": "3fcbc929",
+      "prompt": "high ceiling",
+      "label": "high ceiling"
+    },
+    {
+      "id": "e521496f",
+      "prompt": "sloped attic ceiling",
+      "label": "sloped attic ceiling"
+    },
+    {
+      "id": "3cb5d418",
+      "prompt": "stained ceiling",
+      "label": "stained ceiling"
+    },
+    {
+      "id": "45d289d3",
+      "prompt": "painted ceiling fresco",
+      "label": "painted ceiling fresco"
+    },
+    {
+      "id": "564fe14a",
+      "prompt": "stucco ceiling",
+      "label": "stucco ceiling"
+    },
+    {
+      "id": "104be823",
+      "prompt": "drop ceiling",
+      "label": "drop ceiling"
+    },
+    {
+      "id": "575553f0",
+      "prompt": "exposed pipes",
+      "label": "exposed pipes"
+    },
+    {
+      "id": "ad55d658",
+      "prompt": "exposed ductwork",
+      "label": "exposed ductwork"
+    },
+    {
+      "id": "420d3993",
+      "prompt": "skylight",
+      "label": "skylight"
+    },
+    {
+      "id": "c92b7876",
+      "prompt": "arched doorway",
+      "label": "arched doorway"
+    },
+    {
+      "id": "50f15f3f",
+      "prompt": "archways",
+      "label": "archways"
+    }
+  ]
+}

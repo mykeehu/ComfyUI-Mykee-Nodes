@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "label": "Furniture Condition and Style",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "cdd1cf07",
+      "prompt": "antique",
+      "label": "antique"
+    },
+    {
+      "id": "cbf66b97",
+      "prompt": "vintage",
+      "label": "vintage"
+    },
+    {
+      "id": "370c2bc2",
+      "prompt": "retro",
+      "label": "retro"
+    },
+    {
+      "id": "d87bfb41",
+      "prompt": "old",
+      "label": "old"
+    },
+    {
+      "id": "b09f0dcd",
+      "prompt": "worn",
+      "label": "worn"
+    },
+    {
+      "id": "9268b2f9",
+      "prompt": "shabby",
+      "label": "shabby"
+    },
+    {
+      "id": "52e0c680",
+      "prompt": "shabby chic",
+      "label": "shabby chic"
+    },
+    {
+      "id": "85c35357",
+      "prompt": "weathered",
+      "label": "weathered"
+    },
+    {
+      "id": "abdc3485",
+      "prompt": "rustic",
+      "label": "rustic"
+    },
+    {
+      "id": "8b0fca4a",
+      "prompt": "reclaimed",
+      "label": "reclaimed"
+    },
+    {
+      "id": "f7d642fc",
+      "prompt": "handcrafted",
+      "label": "handcrafted"
+    },
+    {
+      "id": "8908e5c5",
+      "prompt": "carved",
+      "label": "carved"
+    },
+    {
+      "id": "47b06647",
+      "prompt": "ornate",
+      "label": "ornate"
+    },
+    {
+      "id": "b2c8f812",
+      "prompt": "gilded",
+      "label": "gilded"
+    },
+    {
+      "id": "70d34f99",
+      "prompt": "baroque",
+      "label": "baroque"
+    },
+    {
+      "id": "56134336",
+      "prompt": "victorian",
+      "label": "victorian"
+    },
+    {
+      "id": "55b8dd4a",
+      "prompt": "mid-century",
+      "label": "mid-century"
+    },
+    {
+      "id": "a671fc69",
+      "prompt": "modern",
+      "label": "modern"
+    },
+    {
+      "id": "c8ed7f57",
+      "prompt": "sleek",
+      "label": "sleek"
+    },
+    {
+      "id": "c118d93d",
+      "prompt": "industrial",
+      "label": "industrial"
+    },
+    {
+      "id": "31d13477",
+      "prompt": "scandinavian",
+      "label": "scandinavian"
+    },
+    {
+      "id": "760a67dd",
+      "prompt": "bohemian",
+      "label": "bohemian"
+    },
+    {
+      "id": "95a8df82",
+      "prompt": "oriental",
+      "label": "oriental"
+    },
+    {
+      "id": "dfce4aed",
+      "prompt": "colonial",
+      "label": "colonial"
+    },
+    {
+      "id": "ddaeb23f",
+      "prompt": "farmhouse",
+      "label": "farmhouse"
+    },
+    {
+      "id": "255616df",
+      "prompt": "expensive",
+      "label": "expensive"
+    },
+    {
+      "id": "c0115882",
+      "prompt": "designer",
+      "label": "designer"
+    },
+    {
+      "id": "8a83ba00",
+      "prompt": "cheap",
+      "label": "cheap"
+    },
+    {
+      "id": "7b7ebf38",
+      "prompt": "mismatched",
+      "label": "mismatched"
+    },
+    {
+      "id": "5cdb0664",
+      "prompt": "polished",
+      "label": "polished"
+    },
+    {
+      "id": "64bf26a6",
+      "prompt": "cobwebbed",
+      "label": "cobwebbed"
+    },
+    {
+      "id": "3b1b1561",
+      "prompt": "broken",
+      "label": "broken"
+    },
+    {
+      "id": "7d075042",
+      "prompt": "chipped",
+      "label": "chipped"
+    },
+    {
+      "id": "7edfaa13",
+      "prompt": "scratched",
+      "label": "scratched"
+    },
+    {
+      "id": "ff588459",
+      "prompt": "sun-bleached",
+      "label": "sun-bleached"
+    },
+    {
+      "id": "684d426c",
+      "prompt": "creaky",
+      "label": "creaky"
+    },
+    {
+      "id": "eecabef0",
+      "prompt": "sagging",
+      "label": "sagging"
+    },
+    {
+      "id": "ce2f2282",
+      "prompt": "overstuffed",
+      "label": "overstuffed"
+    },
+    {
+      "id": "785609da",
+      "prompt": "tufted",
+      "label": "tufted"
+    },
+    {
+      "id": "317d25e2",
+      "prompt": "upholstered",
+      "label": "upholstered"
+    },
+    {
+      "id": "a6ba30ac",
+      "prompt": "padded",
+      "label": "padded"
+    },
+    {
+      "id": "a691ef20",
+      "prompt": "lacquered",
+      "label": "lacquered"
+    },
+    {
+      "id": "9fdb1337",
+      "prompt": "painted",
+      "label": "painted"
+    },
+    {
+      "id": "bbb85994",
+      "prompt": "unfinished",
+      "label": "unfinished"
+    },
+    {
+      "id": "ef181e39",
+      "prompt": "miniature",
+      "label": "miniature"
+    },
+    {
+      "id": "b5c364e7",
+      "prompt": "low",
+      "label": "low"
+    },
+    {
+      "id": "36c3823e",
+      "prompt": "tall",
+      "label": "tall"
+    },
+    {
+      "id": "4ea84ea8",
+      "prompt": "heavy",
+      "label": "heavy"
+    },
+    {
+      "id": "35365ddd",
+      "prompt": "delicate",
+      "label": "delicate"
+    },
+    {
+      "id": "9677e456",
+      "prompt": "sturdy",
+      "label": "sturdy"
+    },
+    {
+      "id": "56cee3c2",
+      "prompt": "wobbly",
+      "label": "wobbly"
+    },
+    {
+      "id": "b6374104",
+      "prompt": "distressed",
+      "label": "distressed"
+    },
+    {
+      "id": "fcd337d1",
+      "prompt": "art deco",
+      "label": "art deco"
+    },
+    {
+      "id": "49170c7e",
+      "prompt": "contemporary",
+      "label": "contemporary"
+    },
+    {
+      "id": "c9c7a29d",
+      "prompt": "minimalist",
+      "label": "minimalist"
+    },
+    {
+      "id": "ffd3397d",
+      "prompt": "luxurious",
+      "label": "luxurious"
+    },
+    {
+      "id": "c541880c",
+      "prompt": "brand-new",
+      "label": "brand-new"
+    },
+    {
+      "id": "d8bff2bb",
+      "prompt": "pristine",
+      "label": "pristine"
+    },
+    {
+      "id": "4500c3a2",
+      "prompt": "dusty",
+      "label": "dusty"
+    },
+    {
+      "id": "cf9d722a",
+      "prompt": "stained",
+      "label": "stained"
+    },
+    {
+      "id": "a855464e",
+      "prompt": "faded",
+      "label": "faded"
+    },
+    {
+      "id": "63b82b42",
+      "prompt": "oversized",
+      "label": "oversized"
+    },
+    {
+      "id": "14fae4e7",
+      "prompt": "cozy",
+      "label": "cozy"
+    },
+    {
+      "id": "5667b6b0",
+      "prompt": "elegant",
+      "label": "elegant"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "label": "Chin",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "25f61583",
+      "prompt": "pointed chin",
+      "label": "pointed chin"
+    },
+    {
+      "id": "9d945e15",
+      "prompt": "sharp chin",
+      "label": "sharp chin"
+    },
+    {
+      "id": "df772e98",
+      "prompt": "square chin",
+      "label": "square chin"
+    },
+    {
+      "id": "9fd12696",
+      "prompt": "broad chin",
+      "label": "broad chin"
+    },
+    {
+      "id": "c873981b",
+      "prompt": "wide chin",
+      "label": "wide chin"
+    },
+    {
+      "id": "a2024ffe",
+      "prompt": "round chin",
+      "label": "round chin"
+    },
+    {
+      "id": "d485b713",
+      "prompt": "rounded chin",
+      "label": "rounded chin"
+    },
+    {
+      "id": "1a9beea9",
+      "prompt": "oval chin",
+      "label": "oval chin"
+    },
+    {
+      "id": "1c6b0b7f",
+      "prompt": "narrow chin",
+      "label": "narrow chin"
+    },
+    {
+      "id": "2168b879",
+      "prompt": "small chin",
+      "label": "small chin"
+    },
+    {
+      "id": "d65c6bae",
+      "prompt": "petite chin",
+      "label": "petite chin"
+    },
+    {
+      "id": "9150513a",
+      "prompt": "prominent chin",
+      "label": "prominent chin"
+    },
+    {
+      "id": "b30dccae",
+      "prompt": "strong chin",
+      "label": "strong chin"
+    },
+    {
+      "id": "2d2833b8",
+      "prompt": "protruding chin",
+      "label": "protruding chin"
+    },
+    {
+      "id": "fb9da957",
+      "prompt": "receding chin",
+      "label": "receding chin"
+    },
+    {
+      "id": "d4fbddbb",
+      "prompt": "weak chin",
+      "label": "weak chin"
+    },
+    {
+      "id": "ca0e47a3",
+      "prompt": "cleft chin",
+      "label": "cleft chin"
+    },
+    {
+      "id": "a67af713",
+      "prompt": "dimpled chin",
+      "label": "dimpled chin"
+    },
+    {
+      "id": "bb07bb64",
+      "prompt": "butt chin",
+      "label": "butt chin"
+    },
+    {
+      "id": "c713b5d3",
+      "prompt": "double chin",
+      "label": "double chin"
+    },
+    {
+      "id": "e7b72134",
+      "prompt": "soft chin",
+      "label": "soft chin"
+    },
+    {
+      "id": "86165794",
+      "prompt": "angular chin",
+      "label": "angular chin"
+    },
+    {
+      "id": "cf5a59f6",
+      "prompt": "chiseled chin",
+      "label": "chiseled chin"
+    },
+    {
+      "id": "334efcfd",
+      "prompt": "long chin",
+      "label": "long chin"
+    },
+    {
+      "id": "ce9d8387",
+      "prompt": "short chin",
+      "label": "short chin"
+    },
+    {
+      "id": "9730d8e4",
+      "prompt": "tapered chin",
+      "label": "tapered chin"
+    },
+    {
+      "id": "09f57620",
+      "prompt": "v-shaped chin",
+      "label": "v-shaped chin"
+    },
+    {
+      "id": "e560eecf",
+      "prompt": "heart-shaped chin",
+      "label": "heart-shaped chin"
+    }
+  ],
+  "traits": []
+}

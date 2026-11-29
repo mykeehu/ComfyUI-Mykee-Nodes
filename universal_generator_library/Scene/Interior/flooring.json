@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "label": "Flooring",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors"
+  ],
+  "items": [
+    {
+      "id": "000e364e",
+      "prompt": "hardwood floor",
+      "label": "hardwood floor"
+    },
+    {
+      "id": "2890bf8f",
+      "prompt": "parquet floor",
+      "label": "parquet floor"
+    },
+    {
+      "id": "0473a0a5",
+      "prompt": "herringbone parquet",
+      "label": "herringbone parquet"
+    },
+    {
+      "id": "daeff94a",
+      "prompt": "chevron parquet",
+      "label": "chevron parquet"
+    },
+    {
+      "id": "20f08c78",
+      "prompt": "polished wooden floor",
+      "label": "polished wooden floor"
+    },
+    {
+      "id": "e67098fb",
+      "prompt": "worn floorboards",
+      "label": "worn floorboards"
+    },
+    {
+      "id": "c39c7bd5",
+      "prompt": "creaky floorboards",
+      "label": "creaky floorboards"
+    },
+    {
+      "id": "f244a715",
+      "prompt": "wide plank floor",
+      "label": "wide plank floor"
+    },
+    {
+      "id": "feee176f",
+      "prompt": "painted wooden floor",
+      "label": "painted wooden floor"
+    },
+    {
+      "id": "850a0c3a",
+      "prompt": "laminate floor",
+      "label": "laminate floor"
+    },
+    {
+      "id": "f8166e77",
+      "prompt": "vinyl floor",
+      "label": "vinyl floor"
+    },
+    {
+      "id": "6bb6a8f6",
+      "prompt": "linoleum floor",
+      "label": "linoleum floor"
+    },
+    {
+      "id": "13b0ca34",
+      "prompt": "checkered floor",
+      "label": "checkered floor"
+    },
+    {
+      "id": "6ffbd2e8",
+      "prompt": "black and white tiled floor",
+      "label": "black and white tiled floor"
+    },
+    {
+      "id": "073bd4e5",
+      "prompt": "ceramic tile floor",
+      "label": "ceramic tile floor"
+    },
+    {
+      "id": "2fbef60c",
+      "prompt": "terracotta tiles",
+      "label": "terracotta tiles"
+    },
+    {
+      "id": "7b5df313",
+      "prompt": "encaustic tiles",
+      "label": "encaustic tiles"
+    },
+    {
+      "id": "408fa5c6",
+      "prompt": "mosaic floor",
+      "label": "mosaic floor"
+    },
+    {
+      "id": "e2405c8c",
+      "prompt": "marble floor",
+      "label": "marble floor"
+    },
+    {
+      "id": "9b561d9d",
+      "prompt": "polished marble floor",
+      "label": "polished marble floor"
+    },
+    {
+      "id": "460a4925",
+      "prompt": "granite floor",
+      "label": "granite floor"
+    },
+    {
+      "id": "35326f3d",
+      "prompt": "travertine floor",
+      "label": "travertine floor"
+    },
+    {
+      "id": "1369ee70",
+      "prompt": "slate floor",
+      "label": "slate floor"
+    },
+    {
+      "id": "cf8a7dd4",
+      "prompt": "stone floor",
+      "label": "stone floor"
+    },
+    {
+      "id": "e029d7be",
+      "prompt": "cobblestone floor",
+      "label": "cobblestone floor"
+    },
+    {
+      "id": "9716ed25",
+      "prompt": "flagstone floor",
+      "label": "flagstone floor"
+    },
+    {
+      "id": "fdc481d4",
+      "prompt": "brick floor",
+      "label": "brick floor"
+    },
+    {
+      "id": "8618b56c",
+      "prompt": "concrete floor",
+      "label": "concrete floor"
+    },
+    {
+      "id": "a27295a8",
+      "prompt": "polished concrete",
+      "label": "polished concrete"
+    },
+    {
+      "id": "6484d44c",
+      "prompt": "epoxy floor",
+      "label": "epoxy floor"
+    },
+    {
+      "id": "76434d08",
+      "prompt": "terrazzo floor",
+      "label": "terrazzo floor"
+    },
+    {
+      "id": "8368127d",
+      "prompt": "metal grating floor",
+      "label": "metal grating floor"
+    },
+    {
+      "id": "46a5717c",
+      "prompt": "carpeted floor",
+      "label": "carpeted floor"
+    },
+    {
+      "id": "32dca6e2",
+      "prompt": "wall-to-wall carpet",
+      "label": "wall-to-wall carpet"
+    },
+    {
+      "id": "8080adf1",
+      "prompt": "plush carpet",
+      "label": "plush carpet"
+    },
+    {
+      "id": "c1d46bf6",
+      "prompt": "shag carpet",
+      "label": "shag carpet"
+    },
+    {
+      "id": "9ac4bd18",
+      "prompt": "worn carpet",
+      "label": "worn carpet"
+    },
+    {
+      "id": "d71942f3",
+      "prompt": "stained carpet",
+      "label": "stained carpet"
+    },
+    {
+      "id": "2d9c1dba",
+      "prompt": "rug-covered floor",
+      "label": "rug-covered floor"
+    },
+    {
+      "id": "6c6792e3",
+      "prompt": "persian rug",
+      "label": "persian rug"
+    },
+    {
+      "id": "d8810934",
+      "prompt": "tatami mats",
+      "label": "tatami mats"
+    },
+    {
+      "id": "297dbda0",
+      "prompt": "bamboo flooring",
+      "label": "bamboo flooring"
+    },
+    {
+      "id": "83e438d9",
+      "prompt": "cork floor",
+      "label": "cork floor"
+    },
+    {
+      "id": "b8192737",
+      "prompt": "dirt floor",
+      "label": "dirt floor"
+    },
+    {
+      "id": "db8c953c",
+      "prompt": "sand-covered floor",
+      "label": "sand-covered floor"
+    },
+    {
+      "id": "2126b6d9",
+      "prompt": "wet floor",
+      "label": "wet floor"
+    },
+    {
+      "id": "19f2fa37",
+      "prompt": "dusty floor",
+      "label": "dusty floor"
+    },
+    {
+      "id": "e3e6ed3d",
+      "prompt": "debris-strewn floor",
+      "label": "debris-strewn floor"
+    },
+    {
+      "id": "ea903c34",
+      "prompt": "glossy floor",
+      "label": "glossy floor"
+    },
+    {
+      "id": "7a5c6452",
+      "prompt": "glass floor",
+      "label": "glass floor"
+    },
+    {
+      "id": "8b195a6f",
+      "prompt": "heated stone floor",
+      "label": "heated stone floor"
+    },
+    {
+      "id": "5fb0cb7f",
+      "prompt": "rubber gym flooring",
+      "label": "rubber gym flooring"
+    }
+  ]
+}

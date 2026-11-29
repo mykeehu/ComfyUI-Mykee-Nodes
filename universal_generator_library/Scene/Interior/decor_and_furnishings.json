@@ -1,0 +1,462 @@
+{
+  "version": 1,
+  "label": "Decor and Furnishings",
+  "type": "multi",
+  "max": 4,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Scene/Interior/furniture_condition_and_style",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/metals_and_hard_materials",
+    "Colors/Materials and Textures/gems_pearls_and_minerals"
+  ],
+  "items": [
+    {
+      "id": "f66569a5",
+      "prompt": "curtains",
+      "label": "curtains"
+    },
+    {
+      "id": "2822449d",
+      "prompt": "sheer curtains",
+      "label": "sheer curtains"
+    },
+    {
+      "id": "3aeda906",
+      "prompt": "heavy drapes",
+      "label": "heavy drapes"
+    },
+    {
+      "id": "27035c1b",
+      "prompt": "velvet drapes",
+      "label": "velvet drapes"
+    },
+    {
+      "id": "fc2bce8a",
+      "prompt": "lace curtains",
+      "label": "lace curtains"
+    },
+    {
+      "id": "398e2c35",
+      "prompt": "blackout curtains",
+      "label": "blackout curtains"
+    },
+    {
+      "id": "2f0d1366",
+      "prompt": "venetian blinds",
+      "label": "venetian blinds"
+    },
+    {
+      "id": "461a0765",
+      "prompt": "roller blinds",
+      "label": "roller blinds"
+    },
+    {
+      "id": "164a0544",
+      "prompt": "shutters",
+      "label": "shutters"
+    },
+    {
+      "id": "6db0c586",
+      "prompt": "area rug",
+      "label": "area rug"
+    },
+    {
+      "id": "8b59177b",
+      "prompt": "throw rug",
+      "label": "throw rug"
+    },
+    {
+      "id": "eb6bca9b",
+      "prompt": "sheepskin rug",
+      "label": "sheepskin rug"
+    },
+    {
+      "id": "dabb9e83",
+      "prompt": "bearskin rug",
+      "label": "bearskin rug"
+    },
+    {
+      "id": "9fac91b8",
+      "prompt": "throw pillows",
+      "label": "throw pillows"
+    },
+    {
+      "id": "7997f907",
+      "prompt": "cushions",
+      "label": "cushions"
+    },
+    {
+      "id": "2c327354",
+      "prompt": "throw blanket",
+      "label": "throw blanket"
+    },
+    {
+      "id": "a4f1794a",
+      "prompt": "quilt",
+      "label": "quilt"
+    },
+    {
+      "id": "5787f65a",
+      "prompt": "duvet",
+      "label": "duvet"
+    },
+    {
+      "id": "38f8c11c",
+      "prompt": "silk sheets",
+      "label": "silk sheets"
+    },
+    {
+      "id": "560a7627",
+      "prompt": "satin sheets",
+      "label": "satin sheets"
+    },
+    {
+      "id": "c8fd17a3",
+      "prompt": "rumpled sheets",
+      "label": "rumpled sheets"
+    },
+    {
+      "id": "44d5d972",
+      "prompt": "canopy netting",
+      "label": "canopy netting"
+    },
+    {
+      "id": "856654ac",
+      "prompt": "framed paintings",
+      "label": "framed paintings"
+    },
+    {
+      "id": "ae81c72e",
+      "prompt": "oil paintings on the walls",
+      "label": "oil paintings on the walls"
+    },
+    {
+      "id": "60a4a7f2",
+      "prompt": "family photos",
+      "label": "family photos"
+    },
+    {
+      "id": "a8f352bf",
+      "prompt": "framed photographs",
+      "label": "framed photographs"
+    },
+    {
+      "id": "bf4f2f9c",
+      "prompt": "posters on the walls",
+      "label": "posters on the walls"
+    },
+    {
+      "id": "15948ace",
+      "prompt": "wall clock",
+      "label": "wall clock"
+    },
+    {
+      "id": "68c06f25",
+      "prompt": "ornate mirror",
+      "label": "ornate mirror"
+    },
+    {
+      "id": "9c0b837d",
+      "prompt": "chandelier",
+      "label": "chandelier"
+    },
+    {
+      "id": "1a438bbc",
+      "prompt": "crystal chandelier",
+      "label": "crystal chandelier"
+    },
+    {
+      "id": "c67f4ca1",
+      "prompt": "pendant lamp",
+      "label": "pendant lamp"
+    },
+    {
+      "id": "3c7f5cea",
+      "prompt": "floor lamp",
+      "label": "floor lamp"
+    },
+    {
+      "id": "32be302b",
+      "prompt": "table lamp",
+      "label": "table lamp"
+    },
+    {
+      "id": "028afd1a",
+      "prompt": "lava lamp",
+      "label": "lava lamp"
+    },
+    {
+      "id": "c18fcfa9",
+      "prompt": "neon sign",
+      "label": "neon sign"
+    },
+    {
+      "id": "f0b3009b",
+      "prompt": "string lights",
+      "label": "string lights"
+    },
+    {
+      "id": "9010de61",
+      "prompt": "fairy lights",
+      "label": "fairy lights"
+    },
+    {
+      "id": "a49927d3",
+      "prompt": "paper lanterns",
+      "label": "paper lanterns"
+    },
+    {
+      "id": "f8d784e0",
+      "prompt": "candles",
+      "label": "candles"
+    },
+    {
+      "id": "e970f424",
+      "prompt": "candelabra",
+      "label": "candelabra"
+    },
+    {
+      "id": "ac78281b",
+      "prompt": "lit candles everywhere",
+      "label": "lit candles everywhere"
+    },
+    {
+      "id": "2c62c726",
+      "prompt": "scented candles",
+      "label": "scented candles"
+    },
+    {
+      "id": "e147ea09",
+      "prompt": "incense",
+      "label": "incense"
+    },
+    {
+      "id": "32f0dce2",
+      "prompt": "houseplants",
+      "label": "houseplants"
+    },
+    {
+      "id": "4640b566",
+      "prompt": "potted plants",
+      "label": "potted plants"
+    },
+    {
+      "id": "780f0b73",
+      "prompt": "hanging plants",
+      "label": "hanging plants"
+    },
+    {
+      "id": "766c7dad",
+      "prompt": "fresh flowers in a vase",
+      "label": "fresh flowers in a vase"
+    },
+    {
+      "id": "cbbdda2b",
+      "prompt": "dried flowers",
+      "label": "dried flowers"
+    },
+    {
+      "id": "0f63b2a4",
+      "prompt": "bouquet of roses",
+      "label": "bouquet of roses"
+    },
+    {
+      "id": "86d3d748",
+      "prompt": "bonsai tree",
+      "label": "bonsai tree"
+    },
+    {
+      "id": "ee77233a",
+      "prompt": "stacks of books",
+      "label": "stacks of books"
+    },
+    {
+      "id": "7b245478",
+      "prompt": "old books",
+      "label": "old books"
+    },
+    {
+      "id": "1c953d73",
+      "prompt": "vinyl records",
+      "label": "vinyl records"
+    },
+    {
+      "id": "7b09f3af",
+      "prompt": "record player",
+      "label": "record player"
+    },
+    {
+      "id": "72bbebb1",
+      "prompt": "gramophone",
+      "label": "gramophone"
+    },
+    {
+      "id": "6278315c",
+      "prompt": "old radio",
+      "label": "old radio"
+    },
+    {
+      "id": "99346ab0",
+      "prompt": "old television",
+      "label": "old television"
+    },
+    {
+      "id": "663b0589",
+      "prompt": "typewriter",
+      "label": "typewriter"
+    },
+    {
+      "id": "eb083413",
+      "prompt": "globe",
+      "label": "globe"
+    },
+    {
+      "id": "c66a18ff",
+      "prompt": "antique clock",
+      "label": "antique clock"
+    },
+    {
+      "id": "55dc65a7",
+      "prompt": "sculptures",
+      "label": "sculptures"
+    },
+    {
+      "id": "4e9d0e94",
+      "prompt": "busts",
+      "label": "busts"
+    },
+    {
+      "id": "8765d54d",
+      "prompt": "vases",
+      "label": "vases"
+    },
+    {
+      "id": "57100734",
+      "prompt": "porcelain figurines",
+      "label": "porcelain figurines"
+    },
+    {
+      "id": "d18268fa",
+      "prompt": "trinkets",
+      "label": "trinkets"
+    },
+    {
+      "id": "292f8b03",
+      "prompt": "souvenirs",
+      "label": "souvenirs"
+    },
+    {
+      "id": "10335d2a",
+      "prompt": "trophies",
+      "label": "trophies"
+    },
+    {
+      "id": "b7c3d8d0",
+      "prompt": "mounted antlers",
+      "label": "mounted antlers"
+    },
+    {
+      "id": "90e6e781",
+      "prompt": "taxidermy",
+      "label": "taxidermy"
+    },
+    {
+      "id": "dd32cd5f",
+      "prompt": "seashells",
+      "label": "seashells"
+    },
+    {
+      "id": "15222b4f",
+      "prompt": "crystals",
+      "label": "crystals"
+    },
+    {
+      "id": "db55465d",
+      "prompt": "dreamcatcher",
+      "label": "dreamcatcher"
+    },
+    {
+      "id": "c48a8a45",
+      "prompt": "wind chimes",
+      "label": "wind chimes"
+    },
+    {
+      "id": "6af27dd2",
+      "prompt": "birdcage",
+      "label": "birdcage"
+    },
+    {
+      "id": "7d429e79",
+      "prompt": "aquarium",
+      "label": "aquarium"
+    },
+    {
+      "id": "a683f883",
+      "prompt": "fireplace with a fire",
+      "label": "fireplace with a fire"
+    },
+    {
+      "id": "9cb3b8df",
+      "prompt": "stacked firewood",
+      "label": "stacked firewood"
+    },
+    {
+      "id": "1c308403",
+      "prompt": "laundry basket",
+      "label": "laundry basket"
+    },
+    {
+      "id": "d7283004",
+      "prompt": "clothes on the floor",
+      "label": "clothes on the floor"
+    },
+    {
+      "id": "7c86ece2",
+      "prompt": "scattered papers",
+      "label": "scattered papers"
+    },
+    {
+      "id": "49439404",
+      "prompt": "empty bottles",
+      "label": "empty bottles"
+    },
+    {
+      "id": "be028373",
+      "prompt": "cushioned window nook",
+      "label": "cushioned window nook"
+    },
+    {
+      "id": "dd0cdbda",
+      "prompt": "mirror",
+      "label": "mirror"
+    },
+    {
+      "id": "bb9f6d72",
+      "prompt": "desk lamp",
+      "label": "desk lamp"
+    },
+    {
+      "id": "8bc090f2",
+      "prompt": "tapestry",
+      "label": "tapestry"
+    },
+    {
+      "id": "cac6e247",
+      "prompt": "hourglass",
+      "label": "hourglass"
+    },
+    {
+      "id": "3822673c",
+      "prompt": "ashtray",
+      "label": "ashtray"
+    }
+  ]
+}

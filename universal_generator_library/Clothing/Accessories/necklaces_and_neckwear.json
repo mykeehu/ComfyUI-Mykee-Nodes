@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "label": "Necklaces and Neckwear",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/metals_and_hard_materials",
+    "Colors/Materials and Textures/gems_pearls_and_minerals",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials"
+  ],
+  "items": [
+    {
+      "id": "572c31eb",
+      "prompt": "necklace",
+      "label": "necklace"
+    },
+    {
+      "id": "4f38159e",
+      "prompt": "choker",
+      "label": "choker"
+    },
+    {
+      "id": "40e5df6b",
+      "prompt": "lace choker",
+      "label": "lace choker"
+    },
+    {
+      "id": "59643bea",
+      "prompt": "leather choker",
+      "label": "leather choker"
+    },
+    {
+      "id": "29a97081",
+      "prompt": "velvet choker",
+      "label": "velvet choker"
+    },
+    {
+      "id": "cc189d2b",
+      "prompt": "collar necklace",
+      "label": "collar necklace"
+    },
+    {
+      "id": "5d38b701",
+      "prompt": "pendant necklace",
+      "label": "pendant necklace"
+    },
+    {
+      "id": "40f24ecb",
+      "prompt": "locket necklace",
+      "label": "locket necklace"
+    },
+    {
+      "id": "c1b79b84",
+      "prompt": "chain necklace",
+      "label": "chain necklace"
+    },
+    {
+      "id": "282709e9",
+      "prompt": "gold chain",
+      "label": "gold chain"
+    },
+    {
+      "id": "074c29d3",
+      "prompt": "silver chain",
+      "label": "silver chain"
+    },
+    {
+      "id": "e5446a46",
+      "prompt": "pearl necklace",
+      "label": "pearl necklace"
+    },
+    {
+      "id": "d828dfb2",
+      "prompt": "beaded necklace",
+      "label": "beaded necklace"
+    },
+    {
+      "id": "6b265a04",
+      "prompt": "layered necklaces",
+      "label": "layered necklaces"
+    },
+    {
+      "id": "290b6828",
+      "prompt": "statement necklace",
+      "label": "statement necklace"
+    },
+    {
+      "id": "10fa9249",
+      "prompt": "scarf",
+      "label": "scarf"
+    },
+    {
+      "id": "cd33faf7",
+      "prompt": "silk scarf",
+      "label": "silk scarf"
+    },
+    {
+      "id": "91ce542f",
+      "prompt": "knit scarf",
+      "label": "knit scarf"
+    },
+    {
+      "id": "5dbd65eb",
+      "prompt": "infinity scarf",
+      "label": "infinity scarf"
+    },
+    {
+      "id": "d666ab55",
+      "prompt": "pashmina shawl",
+      "label": "pashmina shawl"
+    },
+    {
+      "id": "be6a6361",
+      "prompt": "bandana",
+      "label": "bandana"
+    },
+    {
+      "id": "cf2c6133",
+      "prompt": "necktie",
+      "label": "necktie"
+    },
+    {
+      "id": "ff2709a4",
+      "prompt": "bow tie",
+      "label": "bow tie"
+    },
+    {
+      "id": "5926fdb4",
+      "prompt": "bolo tie",
+      "label": "bolo tie"
+    }
+  ]
+}

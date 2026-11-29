@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "label": "Art Movements and Styles",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "73bb2b50",
+      "prompt": "realism",
+      "label": "realism"
+    },
+    {
+      "id": "ee4a1315",
+      "prompt": "photorealism",
+      "label": "photorealism"
+    },
+    {
+      "id": "06de43f1",
+      "prompt": "hyperrealism",
+      "label": "hyperrealism"
+    },
+    {
+      "id": "0acf6bd7",
+      "prompt": "impressionism",
+      "label": "impressionism"
+    },
+    {
+      "id": "8e123a30",
+      "prompt": "post-impressionism",
+      "label": "post-impressionism"
+    },
+    {
+      "id": "e46e17f2",
+      "prompt": "expressionism",
+      "label": "expressionism"
+    },
+    {
+      "id": "e8f7769c",
+      "prompt": "fauvism",
+      "label": "fauvism"
+    },
+    {
+      "id": "879c3d3e",
+      "prompt": "cubism",
+      "label": "cubism"
+    },
+    {
+      "id": "993b80d6",
+      "prompt": "futurism",
+      "label": "futurism"
+    },
+    {
+      "id": "1a6460af",
+      "prompt": "surrealism",
+      "label": "surrealism"
+    },
+    {
+      "id": "0fe291a5",
+      "prompt": "dadaism",
+      "label": "dadaism"
+    },
+    {
+      "id": "db9dcf9a",
+      "prompt": "abstract expressionism",
+      "label": "abstract expressionism"
+    },
+    {
+      "id": "1f953b07",
+      "prompt": "pop art",
+      "label": "pop art"
+    },
+    {
+      "id": "cb267cae",
+      "prompt": "op art",
+      "label": "op art"
+    },
+    {
+      "id": "7a99d982",
+      "prompt": "minimalism",
+      "label": "minimalism"
+    },
+    {
+      "id": "e058fcc3",
+      "prompt": "art nouveau",
+      "label": "art nouveau"
+    },
+    {
+      "id": "ba7f0c26",
+      "prompt": "art deco",
+      "label": "art deco"
+    },
+    {
+      "id": "db41582d",
+      "prompt": "bauhaus",
+      "label": "bauhaus"
+    },
+    {
+      "id": "01b6694f",
+      "prompt": "baroque painting",
+      "label": "baroque painting"
+    },
+    {
+      "id": "9788af5b",
+      "prompt": "rococo painting",
+      "label": "rococo painting"
+    },
+    {
+      "id": "8d70d47f",
+      "prompt": "renaissance painting",
+      "label": "renaissance painting"
+    },
+    {
+      "id": "230775b3",
+      "prompt": "romanticism",
+      "label": "romanticism"
+    },
+    {
+      "id": "854677a0",
+      "prompt": "neoclassicism",
+      "label": "neoclassicism"
+    },
+    {
+      "id": "d33109df",
+      "prompt": "pre-raphaelite",
+      "label": "pre-raphaelite"
+    },
+    {
+      "id": "2854109a",
+      "prompt": "symbolism",
+      "label": "symbolism"
+    },
+    {
+      "id": "89591627",
+      "prompt": "ukiyo-e",
+      "label": "ukiyo-e"
+    },
+    {
+      "id": "75a5af2e",
+      "prompt": "sumi-e ink painting",
+      "label": "sumi-e ink painting"
+    },
+    {
+      "id": "41394d0b",
+      "prompt": "chinese ink wash",
+      "label": "chinese ink wash"
+    },
+    {
+      "id": "f882e4ee",
+      "prompt": "persian miniature",
+      "label": "persian miniature"
+    },
+    {
+      "id": "037a3ee1",
+      "prompt": "byzantine icon",
+      "label": "byzantine icon"
+    },
+    {
+      "id": "f24dedee",
+      "prompt": "gothic art",
+      "label": "gothic art"
+    },
+    {
+      "id": "8bd81447",
+      "prompt": "medieval illumination",
+      "label": "medieval illumination"
+    },
+    {
+      "id": "3c8624a7",
+      "prompt": "folk art",
+      "label": "folk art"
+    },
+    {
+      "id": "abc6e3f8",
+      "prompt": "naive art",
+      "label": "naive art"
+    },
+    {
+      "id": "f9f188dc",
+      "prompt": "outsider art",
+      "label": "outsider art"
+    },
+    {
+      "id": "0b39e440",
+      "prompt": "street art",
+      "label": "street art"
+    },
+    {
+      "id": "873b6d4d",
+      "prompt": "lowbrow art",
+      "label": "lowbrow art"
+    },
+    {
+      "id": "00462499",
+      "prompt": "pop surrealism",
+      "label": "pop surrealism"
+    },
+    {
+      "id": "b8c19706",
+      "prompt": "psychedelic art",
+      "label": "psychedelic art"
+    },
+    {
+      "id": "953b57ff",
+      "prompt": "vaporwave",
+      "label": "vaporwave"
+    },
+    {
+      "id": "7373b280",
+      "prompt": "synthwave",
+      "label": "synthwave"
+    },
+    {
+      "id": "0f594fc3",
+      "prompt": "retrowave",
+      "label": "retrowave"
+    },
+    {
+      "id": "c26d62ab",
+      "prompt": "cyberpunk art",
+      "label": "cyberpunk art"
+    },
+    {
+      "id": "a2b3243f",
+      "prompt": "steampunk art",
+      "label": "steampunk art"
+    },
+    {
+      "id": "a2d1c8e4",
+      "prompt": "dark fantasy art",
+      "label": "dark fantasy art"
+    },
+    {
+      "id": "3d47b884",
+      "prompt": "high fantasy art",
+      "label": "high fantasy art"
+    },
+    {
+      "id": "b46882a9",
+      "prompt": "sci-fi concept art",
+      "label": "sci-fi concept art"
+    },
+    {
+      "id": "d8902012",
+      "prompt": "pin-up art",
+      "label": "pin-up art"
+    },
+    {
+      "id": "07d00f45",
+      "prompt": "vintage pin-up",
+      "label": "vintage pin-up"
+    },
+    {
+      "id": "5697b6d2",
+      "prompt": "comic book style",
+      "label": "comic book style"
+    },
+    {
+      "id": "02c4201f",
+      "prompt": "manga style",
+      "label": "manga style"
+    },
+    {
+      "id": "2cfc5c77",
+      "prompt": "anime style",
+      "label": "anime style"
+    },
+    {
+      "id": "55536e2e",
+      "prompt": "chibi style",
+      "label": "chibi style"
+    },
+    {
+      "id": "b2902cb0",
+      "prompt": "cel shading",
+      "label": "cel shading"
+    },
+    {
+      "id": "dd7103d1",
+      "prompt": "low poly",
+      "label": "low poly"
+    },
+    {
+      "id": "4092f4ff",
+      "prompt": "flat design",
+      "label": "flat design"
+    },
+    {
+      "id": "fa8dd381",
+      "prompt": "isometric art",
+      "label": "isometric art"
+    },
+    {
+      "id": "e9e19eb1",
+      "prompt": "ink illustration",
+      "label": "ink illustration"
+    },
+    {
+      "id": "244c9af1",
+      "prompt": "linocut",
+      "label": "linocut"
+    },
+    {
+      "id": "9afc6aca",
+      "prompt": "papercut art",
+      "label": "papercut art"
+    },
+    {
+      "id": "e89cb87a",
+      "prompt": "claymation style",
+      "label": "claymation style"
+    },
+    {
+      "id": "58b923a5",
+      "prompt": "digital art",
+      "label": "digital art"
+    },
+    {
+      "id": "36a61951",
+      "prompt": "matte painting",
+      "label": "matte painting"
+    },
+    {
+      "id": "3eb2882a",
+      "prompt": "concept art",
+      "label": "concept art"
+    }
+  ]
+}

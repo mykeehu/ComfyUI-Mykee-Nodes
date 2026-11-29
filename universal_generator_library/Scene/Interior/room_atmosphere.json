@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "label": "Room Atmosphere",
+  "type": "multi",
+  "max": 2,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "f0847afa",
+      "prompt": "tidy",
+      "label": "tidy"
+    },
+    {
+      "id": "c88ed656",
+      "prompt": "spotless",
+      "label": "spotless"
+    },
+    {
+      "id": "3894a5c0",
+      "prompt": "immaculate",
+      "label": "immaculate"
+    },
+    {
+      "id": "d9672238",
+      "prompt": "neat and organized",
+      "label": "neat and organized"
+    },
+    {
+      "id": "8c94310c",
+      "prompt": "cluttered",
+      "label": "cluttered"
+    },
+    {
+      "id": "d4f41779",
+      "prompt": "hoarder's room",
+      "label": "hoarder's room"
+    },
+    {
+      "id": "58e4dc7d",
+      "prompt": "grimy",
+      "label": "grimy"
+    },
+    {
+      "id": "87638cd2",
+      "prompt": "abandoned",
+      "label": "abandoned"
+    },
+    {
+      "id": "5e54a026",
+      "prompt": "derelict",
+      "label": "derelict"
+    },
+    {
+      "id": "43e9ded1",
+      "prompt": "decaying",
+      "label": "decaying"
+    },
+    {
+      "id": "c044a17d",
+      "prompt": "overgrown with plants",
+      "label": "overgrown with plants"
+    },
+    {
+      "id": "df94550e",
+      "prompt": "flooded",
+      "label": "flooded"
+    },
+    {
+      "id": "44ba58bc",
+      "prompt": "fire-damaged",
+      "label": "fire-damaged"
+    },
+    {
+      "id": "4df533ca",
+      "prompt": "ransacked",
+      "label": "ransacked"
+    },
+    {
+      "id": "0e9f297d",
+      "prompt": "lived-in",
+      "label": "lived-in"
+    },
+    {
+      "id": "21def150",
+      "prompt": "homey",
+      "label": "homey"
+    },
+    {
+      "id": "02a37f4e",
+      "prompt": "warm and inviting",
+      "label": "warm and inviting"
+    },
+    {
+      "id": "29eab8a7",
+      "prompt": "lavish",
+      "label": "lavish"
+    },
+    {
+      "id": "5bd1cdf8",
+      "prompt": "glamorous",
+      "label": "glamorous"
+    },
+    {
+      "id": "d966cb10",
+      "prompt": "decadent",
+      "label": "decadent"
+    },
+    {
+      "id": "88621932",
+      "prompt": "cold",
+      "label": "cold"
+    },
+    {
+      "id": "c53b3bf9",
+      "prompt": "austere",
+      "label": "austere"
+    },
+    {
+      "id": "3efea45c",
+      "prompt": "spartan",
+      "label": "spartan"
+    },
+    {
+      "id": "e4eb87e4",
+      "prompt": "minimal",
+      "label": "minimal"
+    },
+    {
+      "id": "15ec5ad5",
+      "prompt": "empty",
+      "label": "empty"
+    },
+    {
+      "id": "d270d939",
+      "prompt": "barren",
+      "label": "barren"
+    },
+    {
+      "id": "5fba4a82",
+      "prompt": "half-unpacked",
+      "label": "half-unpacked"
+    },
+    {
+      "id": "fac569d7",
+      "prompt": "under renovation",
+      "label": "under renovation"
+    },
+    {
+      "id": "12de7d9c",
+      "prompt": "freshly renovated",
+      "label": "freshly renovated"
+    },
+    {
+      "id": "fb505ffe",
+      "prompt": "cramped",
+      "label": "cramped"
+    },
+    {
+      "id": "3550d439",
+      "prompt": "claustrophobic",
+      "label": "claustrophobic"
+    },
+    {
+      "id": "d37fe158",
+      "prompt": "spacious",
+      "label": "spacious"
+    },
+    {
+      "id": "e8587262",
+      "prompt": "airy",
+      "label": "airy"
+    },
+    {
+      "id": "8226e6e1",
+      "prompt": "open-plan",
+      "label": "open-plan"
+    },
+    {
+      "id": "f89da7e6",
+      "prompt": "bright and sunny",
+      "label": "bright and sunny"
+    },
+    {
+      "id": "bbe1da7a",
+      "prompt": "dim",
+      "label": "dim"
+    },
+    {
+      "id": "0757b86e",
+      "prompt": "shadowy",
+      "label": "shadowy"
+    },
+    {
+      "id": "85076a10",
+      "prompt": "smoky",
+      "label": "smoky"
+    },
+    {
+      "id": "ef65df28",
+      "prompt": "steamy",
+      "label": "steamy"
+    },
+    {
+      "id": "972f0bc2",
+      "prompt": "stuffy",
+      "label": "stuffy"
+    },
+    {
+      "id": "62732333",
+      "prompt": "drafty",
+      "label": "drafty"
+    },
+    {
+      "id": "79e874c1",
+      "prompt": "haunted",
+      "label": "haunted"
+    },
+    {
+      "id": "491543b8",
+      "prompt": "artsy",
+      "label": "artsy"
+    },
+    {
+      "id": "8c1b0166",
+      "prompt": "bohemian chaos",
+      "label": "bohemian chaos"
+    },
+    {
+      "id": "711ac376",
+      "prompt": "old-fashioned",
+      "label": "old-fashioned"
+    },
+    {
+      "id": "94513d18",
+      "prompt": "time-capsule room",
+      "label": "time-capsule room"
+    },
+    {
+      "id": "26cfb2be",
+      "prompt": "student dorm vibe",
+      "label": "student dorm vibe"
+    },
+    {
+      "id": "c46efb5b",
+      "prompt": "bachelor pad",
+      "label": "bachelor pad"
+    },
+    {
+      "id": "420cf0cc",
+      "prompt": "luxury hotel vibe",
+      "label": "luxury hotel vibe"
+    },
+    {
+      "id": "8bf279f0",
+      "prompt": "cheap motel vibe",
+      "label": "cheap motel vibe"
+    }
+  ]
+}

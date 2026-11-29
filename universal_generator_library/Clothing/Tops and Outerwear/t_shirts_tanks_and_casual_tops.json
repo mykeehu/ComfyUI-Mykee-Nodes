@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "label": "T-Shirts, Tanks and Casual Tops",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/sleeve_lengths_and_cuts",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "28192fd9",
+      "prompt": "t-shirt",
+      "label": "t-shirt"
+    },
+    {
+      "id": "91fea72f",
+      "prompt": "crew-neck t-shirt",
+      "label": "crew-neck t-shirt"
+    },
+    {
+      "id": "5b9024e8",
+      "prompt": "v-neck t-shirt",
+      "label": "v-neck t-shirt"
+    },
+    {
+      "id": "d7866c4a",
+      "prompt": "oversized t-shirt",
+      "label": "oversized t-shirt"
+    },
+    {
+      "id": "1ccac0f3",
+      "prompt": "fitted t-shirt",
+      "label": "fitted t-shirt"
+    },
+    {
+      "id": "c1b05774",
+      "prompt": "graphic t-shirt",
+      "label": "graphic t-shirt"
+    },
+    {
+      "id": "f39d4d8f",
+      "prompt": "ringer t-shirt",
+      "label": "ringer t-shirt"
+    },
+    {
+      "id": "277c2ab6",
+      "prompt": "raglan shirt",
+      "label": "raglan shirt"
+    },
+    {
+      "id": "7921ee5a",
+      "prompt": "crop top",
+      "label": "crop top"
+    },
+    {
+      "id": "d79c1a8d",
+      "prompt": "cropped t-shirt",
+      "label": "cropped t-shirt"
+    },
+    {
+      "id": "7897704c",
+      "prompt": "baby tee",
+      "label": "baby tee"
+    },
+    {
+      "id": "9bc413b4",
+      "prompt": "tank top",
+      "label": "tank top"
+    },
+    {
+      "id": "5f4ebec9",
+      "prompt": "camisole",
+      "label": "camisole"
+    },
+    {
+      "id": "96917454",
+      "prompt": "spaghetti strap top",
+      "label": "spaghetti strap top"
+    },
+    {
+      "id": "f47d4faf",
+      "prompt": "halter top",
+      "label": "halter top"
+    },
+    {
+      "id": "68f6223c",
+      "prompt": "tube top",
+      "label": "tube top"
+    },
+    {
+      "id": "e4b2ee93",
+      "prompt": "bandeau top",
+      "label": "bandeau top"
+    },
+    {
+      "id": "3526d44b",
+      "prompt": "off-shoulder top",
+      "label": "off-shoulder top"
+    },
+    {
+      "id": "a53b0651",
+      "prompt": "one-shoulder top",
+      "label": "one-shoulder top"
+    },
+    {
+      "id": "1b550feb",
+      "prompt": "cold-shoulder top",
+      "label": "cold-shoulder top"
+    },
+    {
+      "id": "423aea2f",
+      "prompt": "backless top",
+      "label": "backless top"
+    },
+    {
+      "id": "769774d8",
+      "prompt": "wrap top",
+      "label": "wrap top"
+    },
+    {
+      "id": "dbfe71c0",
+      "prompt": "peplum top",
+      "label": "peplum top"
+    },
+    {
+      "id": "12644a01",
+      "prompt": "tie-front top",
+      "label": "tie-front top"
+    },
+    {
+      "id": "a129a19d",
+      "prompt": "lace-up top",
+      "label": "lace-up top"
+    },
+    {
+      "id": "024de62e",
+      "prompt": "corset top",
+      "label": "corset top"
+    },
+    {
+      "id": "498219d4",
+      "prompt": "bustier top",
+      "label": "bustier top"
+    },
+    {
+      "id": "1f9bb3ef",
+      "prompt": "bodysuit",
+      "label": "bodysuit"
+    },
+    {
+      "id": "4c56fdbe",
+      "prompt": "mesh top",
+      "label": "mesh top"
+    },
+    {
+      "id": "b3adb351",
+      "prompt": "sheer top",
+      "label": "sheer top"
+    },
+    {
+      "id": "be6be43e",
+      "prompt": "long-sleeve top",
+      "label": "long-sleeve top"
+    },
+    {
+      "id": "19ca1fbc",
+      "prompt": "henley shirt",
+      "label": "henley shirt"
+    },
+    {
+      "id": "b171fcea",
+      "prompt": "polo shirt",
+      "label": "polo shirt"
+    }
+  ]
+}

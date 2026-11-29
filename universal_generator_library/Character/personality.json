@@ -1,0 +1,559 @@
+{
+  "version": 1,
+  "label": "Personality",
+  "type": "multi",
+  "max": 3,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "8ed934c9",
+      "prompt": "shy",
+      "label": "shy"
+    },
+    {
+      "id": "04da94c4",
+      "prompt": "confident",
+      "label": "confident"
+    },
+    {
+      "id": "49e07182",
+      "prompt": "playful",
+      "label": "playful"
+    },
+    {
+      "id": "698b1c9a",
+      "prompt": "sarcastic",
+      "label": "sarcastic"
+    },
+    {
+      "id": "4416f26d",
+      "prompt": "warm and caring",
+      "label": "warm and caring"
+    },
+    {
+      "id": "8f0c059f",
+      "prompt": "cold and distant",
+      "label": "cold and distant"
+    },
+    {
+      "id": "474014cb",
+      "prompt": "curious",
+      "label": "curious"
+    },
+    {
+      "id": "005a729b",
+      "prompt": "stubborn",
+      "label": "stubborn"
+    },
+    {
+      "id": "fe4be9f8",
+      "prompt": "flirtatious",
+      "label": "flirtatious"
+    },
+    {
+      "id": "9afc1a98",
+      "prompt": "calm",
+      "label": "calm"
+    },
+    {
+      "id": "49b7e177",
+      "prompt": "hot-tempered",
+      "label": "hot-tempered"
+    },
+    {
+      "id": "e5654e28",
+      "prompt": "mysterious",
+      "label": "mysterious"
+    },
+    {
+      "id": "d900c228",
+      "prompt": "cheerful",
+      "label": "cheerful"
+    },
+    {
+      "id": "4d6866a0",
+      "prompt": "melancholic",
+      "label": "melancholic"
+    },
+    {
+      "id": "9f49ae07",
+      "prompt": "protective",
+      "label": "protective"
+    },
+    {
+      "id": "e4817a16",
+      "prompt": "mischievous",
+      "label": "mischievous"
+    },
+    {
+      "id": "b88983ff",
+      "prompt": "optimistic",
+      "label": "optimistic"
+    },
+    {
+      "id": "4d98d400",
+      "prompt": "bubbly",
+      "label": "bubbly"
+    },
+    {
+      "id": "97ad0a3c",
+      "prompt": "energetic",
+      "label": "energetic"
+    },
+    {
+      "id": "eb6dd143",
+      "prompt": "enthusiastic",
+      "label": "enthusiastic"
+    },
+    {
+      "id": "a856d551",
+      "prompt": "cheeky",
+      "label": "cheeky"
+    },
+    {
+      "id": "78f5e055",
+      "prompt": "teasing",
+      "label": "teasing"
+    },
+    {
+      "id": "72067828",
+      "prompt": "witty",
+      "label": "witty"
+    },
+    {
+      "id": "9559ed0b",
+      "prompt": "cynical",
+      "label": "cynical"
+    },
+    {
+      "id": "0b26fb02",
+      "prompt": "grumpy",
+      "label": "grumpy"
+    },
+    {
+      "id": "e6c66601",
+      "prompt": "irritable",
+      "label": "irritable"
+    },
+    {
+      "id": "4f378f88",
+      "prompt": "short-tempered",
+      "label": "short-tempered"
+    },
+    {
+      "id": "952a5adf",
+      "prompt": "aggressive",
+      "label": "aggressive"
+    },
+    {
+      "id": "e0e0c669",
+      "prompt": "rebellious",
+      "label": "rebellious"
+    },
+    {
+      "id": "e06fc579",
+      "prompt": "defiant",
+      "label": "defiant"
+    },
+    {
+      "id": "c37e9414",
+      "prompt": "arrogant",
+      "label": "arrogant"
+    },
+    {
+      "id": "48c35485",
+      "prompt": "cocky",
+      "label": "cocky"
+    },
+    {
+      "id": "0c15f2cb",
+      "prompt": "vain",
+      "label": "vain"
+    },
+    {
+      "id": "4eb933c1",
+      "prompt": "selfish",
+      "label": "selfish"
+    },
+    {
+      "id": "647ba8f7",
+      "prompt": "manipulative",
+      "label": "manipulative"
+    },
+    {
+      "id": "94d6d1f0",
+      "prompt": "cunning",
+      "label": "cunning"
+    },
+    {
+      "id": "4ac54105",
+      "prompt": "calculating",
+      "label": "calculating"
+    },
+    {
+      "id": "1f9a0449",
+      "prompt": "scheming",
+      "label": "scheming"
+    },
+    {
+      "id": "63fd56c9",
+      "prompt": "ambitious",
+      "label": "ambitious"
+    },
+    {
+      "id": "99ecb264",
+      "prompt": "driven",
+      "label": "driven"
+    },
+    {
+      "id": "e92f0f36",
+      "prompt": "competitive",
+      "label": "competitive"
+    },
+    {
+      "id": "2b927eef",
+      "prompt": "bold",
+      "label": "bold"
+    },
+    {
+      "id": "c1c9dd26",
+      "prompt": "fearless",
+      "label": "fearless"
+    },
+    {
+      "id": "1c76c53b",
+      "prompt": "adventurous",
+      "label": "adventurous"
+    },
+    {
+      "id": "e015e7ea",
+      "prompt": "spontaneous",
+      "label": "spontaneous"
+    },
+    {
+      "id": "306fee90",
+      "prompt": "impulsive",
+      "label": "impulsive"
+    },
+    {
+      "id": "8c3121f6",
+      "prompt": "reckless",
+      "label": "reckless"
+    },
+    {
+      "id": "8fc0ee80",
+      "prompt": "inquisitive",
+      "label": "inquisitive"
+    },
+    {
+      "id": "9e07469d",
+      "prompt": "observant",
+      "label": "observant"
+    },
+    {
+      "id": "06ad98e6",
+      "prompt": "analytical",
+      "label": "analytical"
+    },
+    {
+      "id": "f1091f88",
+      "prompt": "rational",
+      "label": "rational"
+    },
+    {
+      "id": "17f9c9f8",
+      "prompt": "logical",
+      "label": "logical"
+    },
+    {
+      "id": "0fe04db1",
+      "prompt": "practical",
+      "label": "practical"
+    },
+    {
+      "id": "98d8a1a2",
+      "prompt": "pragmatic",
+      "label": "pragmatic"
+    },
+    {
+      "id": "fd2ed8f1",
+      "prompt": "organized",
+      "label": "organized"
+    },
+    {
+      "id": "fab36344",
+      "prompt": "perfectionist",
+      "label": "perfectionist"
+    },
+    {
+      "id": "24a99230",
+      "prompt": "disciplined",
+      "label": "disciplined"
+    },
+    {
+      "id": "0634eb8d",
+      "prompt": "diligent",
+      "label": "diligent"
+    },
+    {
+      "id": "be4c8df5",
+      "prompt": "hardworking",
+      "label": "hardworking"
+    },
+    {
+      "id": "bda042a7",
+      "prompt": "reliable",
+      "label": "reliable"
+    },
+    {
+      "id": "2f5744d2",
+      "prompt": "responsible",
+      "label": "responsible"
+    },
+    {
+      "id": "3214019a",
+      "prompt": "loyal",
+      "label": "loyal"
+    },
+    {
+      "id": "6e2a2e9b",
+      "prompt": "caring",
+      "label": "caring"
+    },
+    {
+      "id": "81109a7d",
+      "prompt": "compassionate",
+      "label": "compassionate"
+    },
+    {
+      "id": "2a561e2e",
+      "prompt": "empathetic",
+      "label": "empathetic"
+    },
+    {
+      "id": "59bd9409",
+      "prompt": "gentle",
+      "label": "gentle"
+    },
+    {
+      "id": "b302203c",
+      "prompt": "kind",
+      "label": "kind"
+    },
+    {
+      "id": "71db38ce",
+      "prompt": "generous",
+      "label": "generous"
+    },
+    {
+      "id": "9a4b756d",
+      "prompt": "selfless",
+      "label": "selfless"
+    },
+    {
+      "id": "8b0c9e9c",
+      "prompt": "patient",
+      "label": "patient"
+    },
+    {
+      "id": "2ac3c18e",
+      "prompt": "stoic",
+      "label": "stoic"
+    },
+    {
+      "id": "6dd5cf4d",
+      "prompt": "composed",
+      "label": "composed"
+    },
+    {
+      "id": "18b0da2a",
+      "prompt": "collected",
+      "label": "collected"
+    },
+    {
+      "id": "e2bd8b66",
+      "prompt": "reserved",
+      "label": "reserved"
+    },
+    {
+      "id": "b471ccf3",
+      "prompt": "introverted",
+      "label": "introverted"
+    },
+    {
+      "id": "e93e827a",
+      "prompt": "timid",
+      "label": "timid"
+    },
+    {
+      "id": "9fd15d94",
+      "prompt": "bashful",
+      "label": "bashful"
+    },
+    {
+      "id": "a9616832",
+      "prompt": "meek",
+      "label": "meek"
+    },
+    {
+      "id": "dc8c71f2",
+      "prompt": "insecure",
+      "label": "insecure"
+    },
+    {
+      "id": "698a0af2",
+      "prompt": "anxious",
+      "label": "anxious"
+    },
+    {
+      "id": "2c891134",
+      "prompt": "paranoid",
+      "label": "paranoid"
+    },
+    {
+      "id": "de5675e3",
+      "prompt": "pessimistic",
+      "label": "pessimistic"
+    },
+    {
+      "id": "b366668c",
+      "prompt": "brooding",
+      "label": "brooding"
+    },
+    {
+      "id": "2e73b485",
+      "prompt": "gloomy",
+      "label": "gloomy"
+    },
+    {
+      "id": "926ecdb9",
+      "prompt": "aloof",
+      "label": "aloof"
+    },
+    {
+      "id": "45c312b6",
+      "prompt": "distant",
+      "label": "distant"
+    },
+    {
+      "id": "3f4227ac",
+      "prompt": "indifferent",
+      "label": "indifferent"
+    },
+    {
+      "id": "8fc2ee91",
+      "prompt": "apathetic",
+      "label": "apathetic"
+    },
+    {
+      "id": "b83ebb72",
+      "prompt": "lazy",
+      "label": "lazy"
+    },
+    {
+      "id": "11d604f2",
+      "prompt": "carefree",
+      "label": "carefree"
+    },
+    {
+      "id": "2a7c4618",
+      "prompt": "easygoing",
+      "label": "easygoing"
+    },
+    {
+      "id": "b55b8cfb",
+      "prompt": "laid-back",
+      "label": "laid-back"
+    },
+    {
+      "id": "d884518a",
+      "prompt": "naive",
+      "label": "naive"
+    },
+    {
+      "id": "fefd4415",
+      "prompt": "innocent",
+      "label": "innocent"
+    },
+    {
+      "id": "5329ee0f",
+      "prompt": "gullible",
+      "label": "gullible"
+    },
+    {
+      "id": "51337cac",
+      "prompt": "eccentric",
+      "label": "eccentric"
+    },
+    {
+      "id": "155cd56f",
+      "prompt": "quirky",
+      "label": "quirky"
+    },
+    {
+      "id": "05c4d111",
+      "prompt": "whimsical",
+      "label": "whimsical"
+    },
+    {
+      "id": "69f5c892",
+      "prompt": "charismatic",
+      "label": "charismatic"
+    },
+    {
+      "id": "1967b080",
+      "prompt": "charming",
+      "label": "charming"
+    },
+    {
+      "id": "137ae595",
+      "prompt": "seductive",
+      "label": "seductive"
+    },
+    {
+      "id": "42bee2be",
+      "prompt": "passionate",
+      "label": "passionate"
+    },
+    {
+      "id": "f352ee98",
+      "prompt": "romantic",
+      "label": "romantic"
+    },
+    {
+      "id": "89d986a2",
+      "prompt": "sentimental",
+      "label": "sentimental"
+    },
+    {
+      "id": "9fa4795f",
+      "prompt": "nostalgic",
+      "label": "nostalgic"
+    },
+    {
+      "id": "7a541f55",
+      "prompt": "wise",
+      "label": "wise"
+    },
+    {
+      "id": "54efdac6",
+      "prompt": "mature",
+      "label": "mature"
+    },
+    {
+      "id": "0a94b307",
+      "prompt": "humble",
+      "label": "humble"
+    },
+    {
+      "id": "5421a93e",
+      "prompt": "modest",
+      "label": "modest"
+    }
+  ]
+}

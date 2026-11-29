@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "label": "Quality and Detail",
+  "type": "multi",
+  "max": 4,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "b5f75a10",
+      "prompt": "masterpiece",
+      "label": "masterpiece"
+    },
+    {
+      "id": "2e4c6efe",
+      "prompt": "best quality",
+      "label": "best quality"
+    },
+    {
+      "id": "61ec5ecd",
+      "prompt": "high quality",
+      "label": "high quality"
+    },
+    {
+      "id": "6892fb9e",
+      "prompt": "highly detailed",
+      "label": "highly detailed"
+    },
+    {
+      "id": "4b5eefe6",
+      "prompt": "ultra-detailed",
+      "label": "ultra-detailed"
+    },
+    {
+      "id": "92224609",
+      "prompt": "intricate details",
+      "label": "intricate details"
+    },
+    {
+      "id": "5cace1ad",
+      "prompt": "extremely detailed",
+      "label": "extremely detailed"
+    },
+    {
+      "id": "a7307d92",
+      "prompt": "crisp details",
+      "label": "crisp details"
+    },
+    {
+      "id": "0af81778",
+      "prompt": "8k",
+      "label": "8k"
+    },
+    {
+      "id": "f2ba0a84",
+      "prompt": "4k",
+      "label": "4k"
+    },
+    {
+      "id": "e04d1395",
+      "prompt": "high resolution",
+      "label": "high resolution"
+    },
+    {
+      "id": "5548bf9d",
+      "prompt": "ultra high resolution",
+      "label": "ultra high resolution"
+    },
+    {
+      "id": "ae5e9dcd",
+      "prompt": "raw photo",
+      "label": "raw photo"
+    },
+    {
+      "id": "defce67a",
+      "prompt": "professional photography",
+      "label": "professional photography"
+    },
+    {
+      "id": "1ef2c7f2",
+      "prompt": "award-winning photo",
+      "label": "award-winning photo"
+    },
+    {
+      "id": "5413e9bb",
+      "prompt": "photorealistic",
+      "label": "photorealistic"
+    },
+    {
+      "id": "cfbc7781",
+      "prompt": "hyperrealistic",
+      "label": "hyperrealistic"
+    },
+    {
+      "id": "9c20e5b5",
+      "prompt": "realistic",
+      "label": "realistic"
+    },
+    {
+      "id": "c0ff3dbc",
+      "prompt": "lifelike",
+      "label": "lifelike"
+    },
+    {
+      "id": "1fb98344",
+      "prompt": "cinematic composition",
+      "label": "cinematic composition"
+    },
+    {
+      "id": "b91468d5",
+      "prompt": "studio quality",
+      "label": "studio quality"
+    },
+    {
+      "id": "c034972e",
+      "prompt": "magazine quality",
+      "label": "magazine quality"
+    },
+    {
+      "id": "50207f43",
+      "prompt": "editorial photo",
+      "label": "editorial photo"
+    },
+    {
+      "id": "0450c688",
+      "prompt": "film grain",
+      "label": "film grain"
+    },
+    {
+      "id": "5035b3c2",
+      "prompt": "subtle film grain",
+      "label": "subtle film grain"
+    },
+    {
+      "id": "c3af3cf3",
+      "prompt": "dreamy soft focus",
+      "label": "dreamy soft focus"
+    },
+    {
+      "id": "596bd96d",
+      "prompt": "high dynamic range",
+      "label": "high dynamic range"
+    },
+    {
+      "id": "0d155d73",
+      "prompt": "hdr",
+      "label": "hdr"
+    },
+    {
+      "id": "4bd5b319",
+      "prompt": "physically based rendering",
+      "label": "physically based rendering"
+    },
+    {
+      "id": "2b5a7e82",
+      "prompt": "unreal engine",
+      "label": "unreal engine"
+    },
+    {
+      "id": "bc6e2402",
+      "prompt": "ray tracing",
+      "label": "ray tracing"
+    },
+    {
+      "id": "0385df08",
+      "prompt": "subsurface scattering",
+      "label": "subsurface scattering"
+    },
+    {
+      "id": "5339b257",
+      "prompt": "detailed skin texture",
+      "label": "detailed skin texture"
+    },
+    {
+      "id": "03dadbe9",
+      "prompt": "detailed eyes",
+      "label": "detailed eyes"
+    },
+    {
+      "id": "5d273103",
+      "prompt": "detailed hands",
+      "label": "detailed hands"
+    },
+    {
+      "id": "c0a9b5fa",
+      "prompt": "detailed background",
+      "label": "detailed background"
+    },
+    {
+      "id": "2a2f68e2",
+      "prompt": "clean lines",
+      "label": "clean lines"
+    },
+    {
+      "id": "c4567488",
+      "prompt": "smooth shading",
+      "label": "smooth shading"
+    },
+    {
+      "id": "1f82153a",
+      "prompt": "rich colors",
+      "label": "rich colors"
+    },
+    {
+      "id": "a6957b57",
+      "prompt": "balanced exposure",
+      "label": "balanced exposure"
+    },
+    {
+      "id": "4ebd9239",
+      "prompt": "perfect lighting",
+      "label": "perfect lighting"
+    },
+    {
+      "id": "661eef9d",
+      "prompt": "depth",
+      "label": "depth"
+    },
+    {
+      "id": "f4baeb74",
+      "prompt": "clean composition",
+      "label": "clean composition"
+    },
+    {
+      "id": "c08b3413",
+      "prompt": "simple background",
+      "label": "simple background"
+    },
+    {
+      "id": "00c92602",
+      "prompt": "lowres",
+      "label": "lowres"
+    },
+    {
+      "id": "f9fa872f",
+      "prompt": "jpeg artifacts",
+      "label": "jpeg artifacts"
+    },
+    {
+      "id": "0e079885",
+      "prompt": "noisy",
+      "label": "noisy"
+    },
+    {
+      "id": "ee8089b5",
+      "prompt": "grainy",
+      "label": "grainy"
+    }
+  ]
+}

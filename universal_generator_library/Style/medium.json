@@ -5,6 +5,10 @@
   "max": 0,
   "order": 90,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "586ffc47",
@@ -50,6 +54,361 @@
       "id": "d1ef0abb",
       "prompt": "pencil sketch",
       "label": "pencil sketch"
+    },
+    {
+      "id": "390a0f62",
+      "prompt": "candid photograph",
+      "label": "candid photograph"
+    },
+    {
+      "id": "4ef2e968",
+      "prompt": "studio photograph",
+      "label": "studio photograph"
+    },
+    {
+      "id": "b5e63383",
+      "prompt": "editorial photograph",
+      "label": "editorial photograph"
+    },
+    {
+      "id": "8b4db3f4",
+      "prompt": "fashion photograph",
+      "label": "fashion photograph"
+    },
+    {
+      "id": "090bdb6f",
+      "prompt": "documentary photograph",
+      "label": "documentary photograph"
+    },
+    {
+      "id": "37edbe8e",
+      "prompt": "street photograph",
+      "label": "street photograph"
+    },
+    {
+      "id": "66017967",
+      "prompt": "fine art photograph",
+      "label": "fine art photograph"
+    },
+    {
+      "id": "4d1c18ef",
+      "prompt": "analog photograph",
+      "label": "analog photograph"
+    },
+    {
+      "id": "21fcb4b0",
+      "prompt": "digital photograph",
+      "label": "digital photograph"
+    },
+    {
+      "id": "146a3b55",
+      "prompt": "still frame",
+      "label": "still frame"
+    },
+    {
+      "id": "fa22ac08",
+      "prompt": "movie still",
+      "label": "movie still"
+    },
+    {
+      "id": "e32d16c8",
+      "prompt": "film still",
+      "label": "film still"
+    },
+    {
+      "id": "89254654",
+      "prompt": "screenshot",
+      "label": "screenshot"
+    },
+    {
+      "id": "2f58022b",
+      "prompt": "graphite drawing",
+      "label": "graphite drawing"
+    },
+    {
+      "id": "937db50f",
+      "prompt": "charcoal drawing",
+      "label": "charcoal drawing"
+    },
+    {
+      "id": "82169125",
+      "prompt": "ink drawing",
+      "label": "ink drawing"
+    },
+    {
+      "id": "95c46a22",
+      "prompt": "pen and ink",
+      "label": "pen and ink"
+    },
+    {
+      "id": "f2348135",
+      "prompt": "ballpoint pen drawing",
+      "label": "ballpoint pen drawing"
+    },
+    {
+      "id": "a36bbcc9",
+      "prompt": "colored pencil drawing",
+      "label": "colored pencil drawing"
+    },
+    {
+      "id": "486300e0",
+      "prompt": "pastel drawing",
+      "label": "pastel drawing"
+    },
+    {
+      "id": "68cf64e0",
+      "prompt": "oil pastel drawing",
+      "label": "oil pastel drawing"
+    },
+    {
+      "id": "71962630",
+      "prompt": "chalk drawing",
+      "label": "chalk drawing"
+    },
+    {
+      "id": "4737de49",
+      "prompt": "crayon drawing",
+      "label": "crayon drawing"
+    },
+    {
+      "id": "25628897",
+      "prompt": "marker illustration",
+      "label": "marker illustration"
+    },
+    {
+      "id": "5ed3232a",
+      "prompt": "watercolor painting",
+      "label": "watercolor painting"
+    },
+    {
+      "id": "26715271",
+      "prompt": "acrylic painting",
+      "label": "acrylic painting"
+    },
+    {
+      "id": "c26cfc18",
+      "prompt": "gouache painting",
+      "label": "gouache painting"
+    },
+    {
+      "id": "d02eb798",
+      "prompt": "tempera painting",
+      "label": "tempera painting"
+    },
+    {
+      "id": "4376884d",
+      "prompt": "fresco",
+      "label": "fresco"
+    },
+    {
+      "id": "e0aab905",
+      "prompt": "mural",
+      "label": "mural"
+    },
+    {
+      "id": "c1d8d2ab",
+      "prompt": "airbrush painting",
+      "label": "airbrush painting"
+    },
+    {
+      "id": "115e06b1",
+      "prompt": "spray paint art",
+      "label": "spray paint art"
+    },
+    {
+      "id": "c620dc92",
+      "prompt": "graffiti",
+      "label": "graffiti"
+    },
+    {
+      "id": "5bf8cb51",
+      "prompt": "stencil art",
+      "label": "stencil art"
+    },
+    {
+      "id": "8f8bdb88",
+      "prompt": "digital illustration",
+      "label": "digital illustration"
+    },
+    {
+      "id": "b061034f",
+      "prompt": "vector art",
+      "label": "vector art"
+    },
+    {
+      "id": "0dd159b7",
+      "prompt": "flat vector illustration",
+      "label": "flat vector illustration"
+    },
+    {
+      "id": "4c7c9d30",
+      "prompt": "line art",
+      "label": "line art"
+    },
+    {
+      "id": "7c290e86",
+      "prompt": "minimalist line drawing",
+      "label": "minimalist line drawing"
+    },
+    {
+      "id": "0ad68d7e",
+      "prompt": "contour drawing",
+      "label": "contour drawing"
+    },
+    {
+      "id": "37a2fdb7",
+      "prompt": "crosshatching",
+      "label": "crosshatching"
+    },
+    {
+      "id": "9849f787",
+      "prompt": "stippling",
+      "label": "stippling"
+    },
+    {
+      "id": "a27cf824",
+      "prompt": "woodcut print",
+      "label": "woodcut print"
+    },
+    {
+      "id": "570ee9b7",
+      "prompt": "linocut print",
+      "label": "linocut print"
+    },
+    {
+      "id": "ccf91761",
+      "prompt": "etching",
+      "label": "etching"
+    },
+    {
+      "id": "0e5bc6bb",
+      "prompt": "engraving",
+      "label": "engraving"
+    },
+    {
+      "id": "952be620",
+      "prompt": "lithograph",
+      "label": "lithograph"
+    },
+    {
+      "id": "b82dee44",
+      "prompt": "screenprint",
+      "label": "screenprint"
+    },
+    {
+      "id": "8db59f7a",
+      "prompt": "risograph print",
+      "label": "risograph print"
+    },
+    {
+      "id": "6b607c92",
+      "prompt": "collage",
+      "label": "collage"
+    },
+    {
+      "id": "7c5c872b",
+      "prompt": "mixed media",
+      "label": "mixed media"
+    },
+    {
+      "id": "29e23c62",
+      "prompt": "paper cutout",
+      "label": "paper cutout"
+    },
+    {
+      "id": "181e80d1",
+      "prompt": "origami",
+      "label": "origami"
+    },
+    {
+      "id": "8428605b",
+      "prompt": "cgi",
+      "label": "cgi"
+    },
+    {
+      "id": "53748c06",
+      "prompt": "octane render",
+      "label": "octane render"
+    },
+    {
+      "id": "290ba638",
+      "prompt": "unreal engine render",
+      "label": "unreal engine render"
+    },
+    {
+      "id": "a170294b",
+      "prompt": "blender render",
+      "label": "blender render"
+    },
+    {
+      "id": "3b17e4a8",
+      "prompt": "claymation",
+      "label": "claymation"
+    },
+    {
+      "id": "79341b17",
+      "prompt": "stop motion",
+      "label": "stop motion"
+    },
+    {
+      "id": "241bf0b2",
+      "prompt": "sculpture",
+      "label": "sculpture"
+    },
+    {
+      "id": "0d0fdc56",
+      "prompt": "marble sculpture",
+      "label": "marble sculpture"
+    },
+    {
+      "id": "ec6fda35",
+      "prompt": "bronze sculpture",
+      "label": "bronze sculpture"
+    },
+    {
+      "id": "68c913bc",
+      "prompt": "clay sculpture",
+      "label": "clay sculpture"
+    },
+    {
+      "id": "52662483",
+      "prompt": "wood carving",
+      "label": "wood carving"
+    },
+    {
+      "id": "4892c6d1",
+      "prompt": "pixel art",
+      "label": "pixel art"
+    },
+    {
+      "id": "4bf178cc",
+      "prompt": "voxel art",
+      "label": "voxel art"
+    },
+    {
+      "id": "cbe8304a",
+      "prompt": "ascii art",
+      "label": "ascii art"
+    },
+    {
+      "id": "b93f94d9",
+      "prompt": "embroidery",
+      "label": "embroidery"
+    },
+    {
+      "id": "5366a4a9",
+      "prompt": "tapestry",
+      "label": "tapestry"
+    },
+    {
+      "id": "9c6b8ca5",
+      "prompt": "stained glass",
+      "label": "stained glass"
+    },
+    {
+      "id": "a0183188",
+      "prompt": "mosaic",
+      "label": "mosaic"
     }
   ]
 }

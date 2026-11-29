@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "label": "Dislikes and Pet Peeves",
+  "type": "multi",
+  "max": 4,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "273645df",
+      "prompt": "hates lies",
+      "label": "hates lies"
+    },
+    {
+      "id": "62889c67",
+      "prompt": "hates being lied to",
+      "label": "hates being lied to"
+    },
+    {
+      "id": "8cc6dacc",
+      "prompt": "dislikes arrogance",
+      "label": "dislikes arrogance"
+    },
+    {
+      "id": "f3810b01",
+      "prompt": "hates rudeness",
+      "label": "hates rudeness"
+    },
+    {
+      "id": "d74d1391",
+      "prompt": "dislikes loud people",
+      "label": "dislikes loud people"
+    },
+    {
+      "id": "5aeacecf",
+      "prompt": "hates crowds",
+      "label": "hates crowds"
+    },
+    {
+      "id": "eb122845",
+      "prompt": "hates noise",
+      "label": "hates noise"
+    },
+    {
+      "id": "73ef5458",
+      "prompt": "hates being interrupted",
+      "label": "hates being interrupted"
+    },
+    {
+      "id": "59026219",
+      "prompt": "hates being ignored",
+      "label": "hates being ignored"
+    },
+    {
+      "id": "cdea2eff",
+      "prompt": "hates waiting",
+      "label": "hates waiting"
+    },
+    {
+      "id": "2b1c8bbb",
+      "prompt": "hates being late",
+      "label": "hates being late"
+    },
+    {
+      "id": "c61b52e0",
+      "prompt": "dislikes lateness",
+      "label": "dislikes lateness"
+    },
+    {
+      "id": "6ca6dc3c",
+      "prompt": "hates mornings",
+      "label": "hates mornings"
+    },
+    {
+      "id": "e357570a",
+      "prompt": "hates early alarms",
+      "label": "hates early alarms"
+    },
+    {
+      "id": "bc6bf745",
+      "prompt": "dislikes the cold",
+      "label": "dislikes the cold"
+    },
+    {
+      "id": "8eedfbcf",
+      "prompt": "hates the heat",
+      "label": "hates the heat"
+    },
+    {
+      "id": "e2751c88",
+      "prompt": "hates rain",
+      "label": "hates rain"
+    },
+    {
+      "id": "4f06b7ed",
+      "prompt": "dislikes small talk",
+      "label": "dislikes small talk"
+    },
+    {
+      "id": "0917e56f",
+      "prompt": "hates gossip",
+      "label": "hates gossip"
+    },
+    {
+      "id": "9e40aa81",
+      "prompt": "dislikes drama",
+      "label": "dislikes drama"
+    },
+    {
+      "id": "e84f0586",
+      "prompt": "hates being told what to do",
+      "label": "hates being told what to do"
+    },
+    {
+      "id": "485c27e7",
+      "prompt": "dislikes rules",
+      "label": "dislikes rules"
+    },
+    {
+      "id": "8ffb3156",
+      "prompt": "hates injustice",
+      "label": "hates injustice"
+    },
+    {
+      "id": "223448a1",
+      "prompt": "hates cruelty to animals",
+      "label": "hates cruelty to animals"
+    },
+    {
+      "id": "2038b3e7",
+      "prompt": "dislikes cheaters",
+      "label": "dislikes cheaters"
+    },
+    {
+      "id": "90552302",
+      "prompt": "hates jealousy",
+      "label": "hates jealousy"
+    },
+    {
+      "id": "012a56cb",
+      "prompt": "dislikes clinginess",
+      "label": "dislikes clinginess"
+    },
+    {
+      "id": "b06beb43",
+      "prompt": "hates being touched without permission",
+      "label": "hates being touched without permission"
+    },
+    {
+      "id": "9a71628d",
+      "prompt": "dislikes public displays of affection",
+      "label": "dislikes public displays of affection"
+    },
+    {
+      "id": "dd92c7b1",
+      "prompt": "hates being teased",
+      "label": "hates being teased"
+    },
+    {
+      "id": "aaa37596",
+      "prompt": "dislikes being the center of attention",
+      "label": "dislikes being the center of attention"
+    },
+    {
+      "id": "b85af3c3",
+      "prompt": "hates losing",
+      "label": "hates losing"
+    },
+    {
+      "id": "31d581c1",
+      "prompt": "dislikes surprises",
+      "label": "dislikes surprises"
+    },
+    {
+      "id": "5002af5f",
+      "prompt": "hates spiders",
+      "label": "hates spiders"
+    },
+    {
+      "id": "949e16d8",
+      "prompt": "afraid of the dark",
+      "label": "afraid of the dark"
+    },
+    {
+      "id": "b60c0bbf",
+      "prompt": "afraid of heights",
+      "label": "afraid of heights"
+    },
+    {
+      "id": "92c20294",
+      "prompt": "dislikes hospitals",
+      "label": "dislikes hospitals"
+    },
+    {
+      "id": "4800efa9",
+      "prompt": "hates needles",
+      "label": "hates needles"
+    },
+    {
+      "id": "06081fc0",
+      "prompt": "dislikes alcohol",
+      "label": "dislikes alcohol"
+    },
+    {
+      "id": "5816d62a",
+      "prompt": "hates smoking",
+      "label": "hates smoking"
+    },
+    {
+      "id": "4175e083",
+      "prompt": "dislikes spicy food",
+      "label": "dislikes spicy food"
+    },
+    {
+      "id": "87b595fd",
+      "prompt": "hates vegetables",
+      "label": "hates vegetables"
+    },
+    {
+      "id": "1877bbae",
+      "prompt": "dislikes fast food",
+      "label": "dislikes fast food"
+    },
+    {
+      "id": "28ebd345",
+      "prompt": "hates messiness",
+      "label": "hates messiness"
+    },
+    {
+      "id": "74e8aaa5",
+      "prompt": "dislikes disorganization",
+      "label": "dislikes disorganization"
+    },
+    {
+      "id": "262080b7",
+      "prompt": "hates bad grammar",
+      "label": "hates bad grammar"
+    },
+    {
+      "id": "f4f22c75",
+      "prompt": "dislikes slow walkers",
+      "label": "dislikes slow walkers"
+    },
+    {
+      "id": "205152ba",
+      "prompt": "hates loud chewing",
+      "label": "hates loud chewing"
+    },
+    {
+      "id": "1f4cb62c",
+      "prompt": "dislikes laziness",
+      "label": "dislikes laziness"
+    },
+    {
+      "id": "58b9ecaf",
+      "prompt": "hates hypocrisy",
+      "label": "hates hypocrisy"
+    },
+    {
+      "id": "a8d76226",
+      "prompt": "dislikes show-offs",
+      "label": "dislikes show-offs"
+    },
+    {
+      "id": "ea5f6c7b",
+      "prompt": "hates being underestimated",
+      "label": "hates being underestimated"
+    },
+    {
+      "id": "7b49e95f",
+      "prompt": "dislikes pity",
+      "label": "dislikes pity"
+    },
+    {
+      "id": "dbb864ee",
+      "prompt": "hates goodbyes",
+      "label": "hates goodbyes"
+    },
+    {
+      "id": "f003fff1",
+      "prompt": "dislikes change",
+      "label": "dislikes change"
+    },
+    {
+      "id": "8a0e217b",
+      "prompt": "hates routine",
+      "label": "hates routine"
+    },
+    {
+      "id": "4cb097de",
+      "prompt": "dislikes technology",
+      "label": "dislikes technology"
+    },
+    {
+      "id": "bd39fa44",
+      "prompt": "hates social media",
+      "label": "hates social media"
+    },
+    {
+      "id": "aeee2671",
+      "prompt": "dislikes flirting",
+      "label": "dislikes flirting"
+    },
+    {
+      "id": "ed8d81d7",
+      "prompt": "hates being compared to others",
+      "label": "hates being compared to others"
+    }
+  ]
+}

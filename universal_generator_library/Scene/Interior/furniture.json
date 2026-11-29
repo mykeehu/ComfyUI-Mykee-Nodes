@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "label": "Furniture",
+  "type": "multi",
+  "max": 4,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Scene/Interior/furniture_condition_and_style",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/metals_and_hard_materials"
+  ],
+  "items": [
+    {
+      "id": "9835a7cf",
+      "prompt": "sofa",
+      "label": "sofa"
+    },
+    {
+      "id": "1b417b0c",
+      "prompt": "armchair",
+      "label": "armchair"
+    },
+    {
+      "id": "8c3fa44e",
+      "prompt": "bed",
+      "label": "bed"
+    },
+    {
+      "id": "fb0839bc",
+      "prompt": "piano",
+      "label": "piano"
+    },
+    {
+      "id": "ae63c129",
+      "prompt": "bathtub",
+      "label": "bathtub"
+    },
+    {
+      "id": "c88d4fe1",
+      "prompt": "couch",
+      "label": "couch"
+    },
+    {
+      "id": "c9147b39",
+      "prompt": "loveseat",
+      "label": "loveseat"
+    },
+    {
+      "id": "3b1368c5",
+      "prompt": "chesterfield sofa",
+      "label": "chesterfield sofa"
+    },
+    {
+      "id": "af25cf90",
+      "prompt": "sectional sofa",
+      "label": "sectional sofa"
+    },
+    {
+      "id": "4c0f93c0",
+      "prompt": "daybed",
+      "label": "daybed"
+    },
+    {
+      "id": "515d702d",
+      "prompt": "chaise longue",
+      "label": "chaise longue"
+    },
+    {
+      "id": "e8115e1a",
+      "prompt": "fainting couch",
+      "label": "fainting couch"
+    },
+    {
+      "id": "14d35111",
+      "prompt": "wingback chair",
+      "label": "wingback chair"
+    },
+    {
+      "id": "b43243ee",
+      "prompt": "recliner",
+      "label": "recliner"
+    },
+    {
+      "id": "1d3a9280",
+      "prompt": "rocking chair",
+      "label": "rocking chair"
+    },
+    {
+      "id": "c976b850",
+      "prompt": "accent chair",
+      "label": "accent chair"
+    },
+    {
+      "id": "5edd1c69",
+      "prompt": "club chair",
+      "label": "club chair"
+    },
+    {
+      "id": "391dccc2",
+      "prompt": "bean bag",
+      "label": "bean bag"
+    },
+    {
+      "id": "b4249262",
+      "prompt": "ottoman",
+      "label": "ottoman"
+    },
+    {
+      "id": "2ac78f70",
+      "prompt": "footstool",
+      "label": "footstool"
+    },
+    {
+      "id": "901b5b22",
+      "prompt": "pouf",
+      "label": "pouf"
+    },
+    {
+      "id": "fc612791",
+      "prompt": "bench",
+      "label": "bench"
+    },
+    {
+      "id": "696d1895",
+      "prompt": "window seat",
+      "label": "window seat"
+    },
+    {
+      "id": "3b38059e",
+      "prompt": "dining table",
+      "label": "dining table"
+    },
+    {
+      "id": "dd442413",
+      "prompt": "round dining table",
+      "label": "round dining table"
+    },
+    {
+      "id": "fc92e408",
+      "prompt": "farmhouse table",
+      "label": "farmhouse table"
+    },
+    {
+      "id": "334bd1ad",
+      "prompt": "coffee table",
+      "label": "coffee table"
+    },
+    {
+      "id": "d9ba9b7a",
+      "prompt": "side table",
+      "label": "side table"
+    },
+    {
+      "id": "4179e88f",
+      "prompt": "console table",
+      "label": "console table"
+    },
+    {
+      "id": "03dfe1a1",
+      "prompt": "nightstand",
+      "label": "nightstand"
+    },
+    {
+      "id": "32de59f2",
+      "prompt": "bedside table",
+      "label": "bedside table"
+    },
+    {
+      "id": "7083df72",
+      "prompt": "writing desk",
+      "label": "writing desk"
+    },
+    {
+      "id": "2aa27a86",
+      "prompt": "office desk",
+      "label": "office desk"
+    },
+    {
+      "id": "2ff11855",
+      "prompt": "roll-top desk",
+      "label": "roll-top desk"
+    },
+    {
+      "id": "e048ed26",
+      "prompt": "vanity table",
+      "label": "vanity table"
+    },
+    {
+      "id": "d17d6c8f",
+      "prompt": "dressing table",
+      "label": "dressing table"
+    },
+    {
+      "id": "653b622f",
+      "prompt": "four-poster bed",
+      "label": "four-poster bed"
+    },
+    {
+      "id": "a5b92095",
+      "prompt": "canopy bed",
+      "label": "canopy bed"
+    },
+    {
+      "id": "4616db7a",
+      "prompt": "double bed",
+      "label": "double bed"
+    },
+    {
+      "id": "1122cd36",
+      "prompt": "king-size bed",
+      "label": "king-size bed"
+    },
+    {
+      "id": "efd04b67",
+      "prompt": "single bed",
+      "label": "single bed"
+    },
+    {
+      "id": "4b4274d7",
+      "prompt": "bunk bed",
+      "label": "bunk bed"
+    },
+    {
+      "id": "a53cefcc",
+      "prompt": "futon",
+      "label": "futon"
+    },
+    {
+      "id": "04e3081a",
+      "prompt": "sleigh bed",
+      "label": "sleigh bed"
+    },
+    {
+      "id": "95a58ff4",
+      "prompt": "iron bed frame",
+      "label": "iron bed frame"
+    },
+    {
+      "id": "c8b9afc0",
+      "prompt": "headboard",
+      "label": "headboard"
+    },
+    {
+      "id": "094a43fd",
+      "prompt": "wardrobe",
+      "label": "wardrobe"
+    },
+    {
+      "id": "4220032b",
+      "prompt": "armoire",
+      "label": "armoire"
+    },
+    {
+      "id": "09f85bf9",
+      "prompt": "chest of drawers",
+      "label": "chest of drawers"
+    },
+    {
+      "id": "dbc0f456",
+      "prompt": "dresser",
+      "label": "dresser"
+    },
+    {
+      "id": "a1cb9682",
+      "prompt": "cabinet",
+      "label": "cabinet"
+    },
+    {
+      "id": "22c4405c",
+      "prompt": "display cabinet",
+      "label": "display cabinet"
+    },
+    {
+      "id": "42d38149",
+      "prompt": "china cabinet",
+      "label": "china cabinet"
+    },
+    {
+      "id": "1184d3df",
+      "prompt": "sideboard",
+      "label": "sideboard"
+    },
+    {
+      "id": "167fd99b",
+      "prompt": "buffet",
+      "label": "buffet"
+    },
+    {
+      "id": "6b1846c8",
+      "prompt": "bookshelf",
+      "label": "bookshelf"
+    },
+    {
+      "id": "9e6ad416",
+      "prompt": "bookcase",
+      "label": "bookcase"
+    },
+    {
+      "id": "63cdc218",
+      "prompt": "wall shelves",
+      "label": "wall shelves"
+    },
+    {
+      "id": "989c0468",
+      "prompt": "ladder shelf",
+      "label": "ladder shelf"
+    },
+    {
+      "id": "dbd8dc6b",
+      "prompt": "trunk",
+      "label": "trunk"
+    },
+    {
+      "id": "0f41db99",
+      "prompt": "blanket chest",
+      "label": "blanket chest"
+    },
+    {
+      "id": "d0dd4825",
+      "prompt": "coat rack",
+      "label": "coat rack"
+    },
+    {
+      "id": "d85800fb",
+      "prompt": "hat stand",
+      "label": "hat stand"
+    },
+    {
+      "id": "637ad16c",
+      "prompt": "folding screen",
+      "label": "folding screen"
+    },
+    {
+      "id": "0bd0ff4a",
+      "prompt": "room divider",
+      "label": "room divider"
+    },
+    {
+      "id": "58b64236",
+      "prompt": "bar cart",
+      "label": "bar cart"
+    },
+    {
+      "id": "4178277e",
+      "prompt": "bar stool",
+      "label": "bar stool"
+    },
+    {
+      "id": "7de2de12",
+      "prompt": "kitchen island",
+      "label": "kitchen island"
+    },
+    {
+      "id": "294eefa6",
+      "prompt": "grand piano",
+      "label": "grand piano"
+    },
+    {
+      "id": "f819ed7a",
+      "prompt": "fireplace mantel",
+      "label": "fireplace mantel"
+    },
+    {
+      "id": "668a0ac4",
+      "prompt": "grandfather clock",
+      "label": "grandfather clock"
+    },
+    {
+      "id": "3dc90335",
+      "prompt": "full-length mirror",
+      "label": "full-length mirror"
+    },
+    {
+      "id": "3fd33c06",
+      "prompt": "vanity mirror",
+      "label": "vanity mirror"
+    },
+    {
+      "id": "11a256e6",
+      "prompt": "clawfoot bathtub",
+      "label": "clawfoot bathtub"
+    },
+    {
+      "id": "7d2f3e28",
+      "prompt": "hammock",
+      "label": "hammock"
+    },
+    {
+      "id": "09f591e4",
+      "prompt": "swing chair",
+      "label": "swing chair"
+    },
+    {
+      "id": "5f43b634",
+      "prompt": "throne",
+      "label": "throne"
+    },
+    {
+      "id": "28d17269",
+      "prompt": "office chair",
+      "label": "office chair"
+    },
+    {
+      "id": "b06f4088",
+      "prompt": "gaming chair",
+      "label": "gaming chair"
+    },
+    {
+      "id": "76ad46f0",
+      "prompt": "massage table",
+      "label": "massage table"
+    }
+  ]
+}

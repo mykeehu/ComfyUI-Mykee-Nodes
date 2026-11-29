@@ -35,6 +35,72 @@
       "id": "5da9593e",
       "prompt": "long face",
       "label": "long face"
+    },
+    {
+      "id": "e4411d4a",
+      "prompt": "oblong face",
+      "label": "oblong face"
+    },
+    {
+      "id": "dadbbd23",
+      "prompt": "rectangular face",
+      "label": "rectangular face"
+    },
+    {
+      "id": "bae96dc0",
+      "prompt": "triangular face",
+      "label": "triangular face"
+    },
+    {
+      "id": "6b0ea49b",
+      "prompt": "pear-shaped face",
+      "label": "pear-shaped face"
+    },
+    {
+      "id": "48cf66ee",
+      "prompt": "inverted triangle face",
+      "label": "inverted triangle face"
+    },
+    {
+      "id": "e060b8dc",
+      "prompt": "chiseled face",
+      "label": "chiseled face"
+    },
+    {
+      "id": "21cdd127",
+      "prompt": "angular face",
+      "label": "angular face"
+    },
+    {
+      "id": "5bf5bd87",
+      "prompt": "soft-featured face",
+      "label": "soft-featured face"
+    },
+    {
+      "id": "7e9a9877",
+      "prompt": "narrow face",
+      "label": "narrow face"
+    },
+    {
+      "id": "b0f57f86",
+      "prompt": "broad face",
+      "label": "broad face"
+    },
+    {
+      "id": "4c600821",
+      "prompt": "full face",
+      "label": "full face"
+    },
+    {
+      "id": "c9a01ad3",
+      "prompt": "slim face",
+      "label": "slim face"
+    },
+    {
+      "id": "df159f1b",
+      "prompt": "petite face",
+      "label": "petite face"
     }
-  ]
+  ],
+  "traits": []
 }

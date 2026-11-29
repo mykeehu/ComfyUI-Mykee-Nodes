@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "label": "Sneakers and Athletic Shoes",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/fabrics_and_textiles"
+  ],
+  "items": [
+    {
+      "id": "13ed3135",
+      "prompt": "sneakers",
+      "label": "sneakers"
+    },
+    {
+      "id": "9dd391ff",
+      "prompt": "athletic shoes",
+      "label": "athletic shoes"
+    },
+    {
+      "id": "34957ed3",
+      "prompt": "running shoes",
+      "label": "running shoes"
+    },
+    {
+      "id": "8e5365ac",
+      "prompt": "training shoes",
+      "label": "training shoes"
+    },
+    {
+      "id": "36a528c1",
+      "prompt": "cross-trainers",
+      "label": "cross-trainers"
+    },
+    {
+      "id": "24c2f924",
+      "prompt": "tennis shoes",
+      "label": "tennis shoes"
+    },
+    {
+      "id": "a08a9c5b",
+      "prompt": "basketball shoes",
+      "label": "basketball shoes"
+    },
+    {
+      "id": "76322bd5",
+      "prompt": "skate shoes",
+      "label": "skate shoes"
+    },
+    {
+      "id": "d2377286",
+      "prompt": "canvas sneakers",
+      "label": "canvas sneakers"
+    },
+    {
+      "id": "7086da48",
+      "prompt": "low-top sneakers",
+      "label": "low-top sneakers"
+    },
+    {
+      "id": "36734500",
+      "prompt": "high-top sneakers",
+      "label": "high-top sneakers"
+    },
+    {
+      "id": "a4584cc7",
+      "prompt": "chunky sneakers",
+      "label": "chunky sneakers"
+    },
+    {
+      "id": "89f87e9a",
+      "prompt": "dad sneakers",
+      "label": "dad sneakers"
+    },
+    {
+      "id": "fd7275ec",
+      "prompt": "platform sneakers",
+      "label": "platform sneakers"
+    },
+    {
+      "id": "ff8fff5f",
+      "prompt": "slip-on sneakers",
+      "label": "slip-on sneakers"
+    },
+    {
+      "id": "d5666ec7",
+      "prompt": "leather sneakers",
+      "label": "leather sneakers"
+    },
+    {
+      "id": "b4117257",
+      "prompt": "suede sneakers",
+      "label": "suede sneakers"
+    },
+    {
+      "id": "2db63fcf",
+      "prompt": "hiking shoes",
+      "label": "hiking shoes"
+    },
+    {
+      "id": "e54be1f0",
+      "prompt": "trail running shoes",
+      "label": "trail running shoes"
+    }
+  ]
+}

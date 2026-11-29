@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "label": "Garment Lengths",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "b6934a58",
+      "prompt": "micro",
+      "label": "micro"
+    },
+    {
+      "id": "acc0f600",
+      "prompt": "mini",
+      "label": "mini"
+    },
+    {
+      "id": "a859c833",
+      "prompt": "short",
+      "label": "short"
+    },
+    {
+      "id": "bc0a4834",
+      "prompt": "knee-length",
+      "label": "knee-length"
+    },
+    {
+      "id": "e63b1153",
+      "prompt": "midi",
+      "label": "midi"
+    },
+    {
+      "id": "9934b1b8",
+      "prompt": "tea-length",
+      "label": "tea-length"
+    },
+    {
+      "id": "ce4a4205",
+      "prompt": "ankle-length",
+      "label": "ankle-length"
+    },
+    {
+      "id": "f944cc94",
+      "prompt": "maxi",
+      "label": "maxi"
+    },
+    {
+      "id": "ced0c993",
+      "prompt": "floor-length",
+      "label": "floor-length"
+    },
+    {
+      "id": "8236dda0",
+      "prompt": "full-length",
+      "label": "full-length"
+    },
+    {
+      "id": "9d2344f9",
+      "prompt": "long",
+      "label": "long"
+    },
+    {
+      "id": "adb8197a",
+      "prompt": "extra-long",
+      "label": "extra-long"
+    },
+    {
+      "id": "2213db7e",
+      "prompt": "cropped",
+      "label": "cropped"
+    },
+    {
+      "id": "5731b672",
+      "prompt": "waist-length",
+      "label": "waist-length"
+    },
+    {
+      "id": "057be371",
+      "prompt": "hip-length",
+      "label": "hip-length"
+    },
+    {
+      "id": "e7721142",
+      "prompt": "thigh-length",
+      "label": "thigh-length"
+    },
+    {
+      "id": "99bb5919",
+      "prompt": "mid-thigh",
+      "label": "mid-thigh"
+    },
+    {
+      "id": "bbf9c6c8",
+      "prompt": "asymmetrical-length",
+      "label": "asymmetrical length"
+    },
+    {
+      "id": "2b544124",
+      "prompt": "high-low",
+      "label": "high-low cut"
+    }
+  ]
+}

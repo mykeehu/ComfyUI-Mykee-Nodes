@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "label": "Skin Sheen and Condition",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "c650456f",
+      "prompt": "beads of sweat",
+      "label": "beads of sweat"
+    },
+    {
+      "id": "a19c5c70",
+      "prompt": "glistening skin",
+      "label": "glistening skin"
+    },
+    {
+      "id": "4bd855f4",
+      "prompt": "oiled skin",
+      "label": "oiled skin"
+    },
+    {
+      "id": "a142289e",
+      "prompt": "oily sheen",
+      "label": "oily sheen"
+    },
+    {
+      "id": "b0518c55",
+      "prompt": "glossy skin",
+      "label": "glossy skin"
+    },
+    {
+      "id": "9cce59fe",
+      "prompt": "water droplets on skin",
+      "label": "water droplets on skin"
+    },
+    {
+      "id": "842398a1",
+      "prompt": "rain-soaked skin",
+      "label": "rain-soaked skin"
+    },
+    {
+      "id": "8f4f15fa",
+      "prompt": "red-flushed chest",
+      "label": "red-flushed chest"
+    },
+    {
+      "id": "4def9f84",
+      "prompt": "sunburned skin",
+      "label": "sunburned skin"
+    },
+    {
+      "id": "cd27ab6a",
+      "prompt": "pale clammy skin",
+      "label": "pale clammy skin"
+    },
+    {
+      "id": "f68a8f51",
+      "prompt": "shiny forehead",
+      "label": "shiny forehead"
+    },
+    {
+      "id": "56eb0be3",
+      "prompt": "matte skin",
+      "label": "matte skin"
+    },
+    {
+      "id": "4cec3bcc",
+      "prompt": "powdered skin",
+      "label": "powdered skin"
+    },
+    {
+      "id": "f6f919a1",
+      "prompt": "luminous skin",
+      "label": "luminous skin"
+    },
+    {
+      "id": "c92fd7c6",
+      "prompt": "chapped skin",
+      "label": "chapped skin"
+    },
+    {
+      "id": "c5b53412",
+      "prompt": "sand on skin",
+      "label": "sand on skin"
+    },
+    {
+      "id": "fc847b28",
+      "prompt": "mud-splattered skin",
+      "label": "mud-splattered skin"
+    },
+    {
+      "id": "d7597c14",
+      "prompt": "dirt-smudged skin",
+      "label": "dirt-smudged skin"
+    },
+    {
+      "id": "1839aea8",
+      "prompt": "paint-splattered skin",
+      "label": "paint-splattered skin"
+    },
+    {
+      "id": "339b48f1",
+      "prompt": "glitter on skin",
+      "label": "glitter on skin"
+    },
+    {
+      "id": "4b769e41",
+      "prompt": "body glitter",
+      "label": "body glitter"
+    },
+    {
+      "id": "8d1678d6",
+      "prompt": "body shimmer",
+      "label": "body shimmer"
+    },
+    {
+      "id": "1185e900",
+      "prompt": "lotion-slick skin",
+      "label": "lotion-slick skin"
+    },
+    {
+      "id": "cf59fa5e",
+      "prompt": "steam-dampened skin",
+      "label": "steam-dampened skin"
+    },
+    {
+      "id": "39903404",
+      "prompt": "sweat-soaked",
+      "label": "sweat-soaked"
+    },
+    {
+      "id": "f87171f5",
+      "prompt": "post-workout sweat",
+      "label": "post-workout sweat"
+    },
+    {
+      "id": "d08b3664",
+      "prompt": "warm golden glow",
+      "label": "warm golden glow"
+    },
+    {
+      "id": "85e5405b",
+      "prompt": "cold-reddened skin",
+      "label": "cold-reddened skin"
+    },
+    {
+      "id": "a9a7ca47",
+      "prompt": "bruised skin",
+      "label": "bruised skin"
+    },
+    {
+      "id": "60e4f6aa",
+      "prompt": "scratched skin",
+      "label": "scratched skin"
+    },
+    {
+      "id": "3124a07e",
+      "prompt": "love bites",
+      "label": "love bites"
+    },
+    {
+      "id": "f2492d3b",
+      "prompt": "hickeys",
+      "label": "hickeys"
+    },
+    {
+      "id": "a9cb3677",
+      "prompt": "rope marks",
+      "label": "rope marks"
+    },
+    {
+      "id": "9a42e1f1",
+      "prompt": "pressure marks",
+      "label": "pressure marks"
+    }
+  ]
+}

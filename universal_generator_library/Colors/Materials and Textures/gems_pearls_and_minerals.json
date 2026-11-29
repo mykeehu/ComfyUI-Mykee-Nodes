@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "label": "Gems, Pearls and Minerals",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "742429ef",
+      "prompt": "pearl",
+      "label": "pearl"
+    },
+    {
+      "id": "f413af0e",
+      "prompt": "diamond",
+      "label": "diamond"
+    },
+    {
+      "id": "3b94cce7",
+      "prompt": "crystal",
+      "label": "crystal"
+    },
+    {
+      "id": "8b821964",
+      "prompt": "rhinestone",
+      "label": "rhinestone"
+    },
+    {
+      "id": "63412dfa",
+      "prompt": "gemstone",
+      "label": "gemstone"
+    },
+    {
+      "id": "5a287636",
+      "prompt": "emerald",
+      "label": "emerald"
+    },
+    {
+      "id": "500d876a",
+      "prompt": "ruby",
+      "label": "ruby"
+    },
+    {
+      "id": "5d7f1ad3",
+      "prompt": "sapphire",
+      "label": "sapphire"
+    },
+    {
+      "id": "c3fd99f6",
+      "prompt": "amethyst",
+      "label": "amethyst"
+    },
+    {
+      "id": "9dd698e7",
+      "prompt": "quartz",
+      "label": "quartz"
+    },
+    {
+      "id": "1e0b5d96",
+      "prompt": "jade",
+      "label": "jade"
+    },
+    {
+      "id": "a266cdc9",
+      "prompt": "turquoise",
+      "label": "turquoise"
+    },
+    {
+      "id": "f7826fb2",
+      "prompt": "amber",
+      "label": "amber"
+    },
+    {
+      "id": "755ad484",
+      "prompt": "opal",
+      "label": "opal"
+    },
+    {
+      "id": "6342d892",
+      "prompt": "obsidian",
+      "label": "obsidian"
+    },
+    {
+      "id": "f54f4dc0",
+      "prompt": "marble",
+      "label": "marble"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "label": "Pattern",
+  "type": "single",
+  "max": 0,
+  "order": 1,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "87208858",
+      "prompt": "solid",
+      "label": "solid"
+    },
+    {
+      "id": "33461dac",
+      "prompt": "striped",
+      "label": "striped"
+    },
+    {
+      "id": "8a2419cd",
+      "prompt": "pinstriped",
+      "label": "pinstriped"
+    },
+    {
+      "id": "b143bfc5",
+      "prompt": "plaid",
+      "label": "plaid"
+    },
+    {
+      "id": "6b1729c3",
+      "prompt": "checkered",
+      "label": "checkered"
+    },
+    {
+      "id": "7098a308",
+      "prompt": "gingham",
+      "label": "gingham"
+    },
+    {
+      "id": "584acba4",
+      "prompt": "houndstooth",
+      "label": "houndstooth"
+    },
+    {
+      "id": "e03ffafd",
+      "prompt": "polka dot",
+      "label": "polka dot"
+    },
+    {
+      "id": "26848c94",
+      "prompt": "floral",
+      "label": "floral"
+    },
+    {
+      "id": "6ad755a7",
+      "prompt": "paisley",
+      "label": "paisley"
+    },
+    {
+      "id": "944d4d5e",
+      "prompt": "leopard print",
+      "label": "leopard print"
+    },
+    {
+      "id": "9a777ab6",
+      "prompt": "zebra print",
+      "label": "zebra print"
+    },
+    {
+      "id": "08188ed4",
+      "prompt": "camouflage",
+      "label": "camouflage"
+    },
+    {
+      "id": "3bba9d62",
+      "prompt": "tie-dye",
+      "label": "tie-dye"
+    },
+    {
+      "id": "412ea8f5",
+      "prompt": "geometric print",
+      "label": "geometric print"
+    },
+    {
+      "id": "46ee1f22",
+      "prompt": "argyle",
+      "label": "argyle"
+    },
+    {
+      "id": "d7d12736",
+      "prompt": "plain",
+      "label": "plain"
+    },
+    {
+      "id": "78eec9b9",
+      "prompt": "horizontal-striped",
+      "label": "horizontal stripes"
+    },
+    {
+      "id": "a9b56e47",
+      "prompt": "vertical-striped",
+      "label": "vertical stripes"
+    },
+    {
+      "id": "3bd67960",
+      "prompt": "breton-striped",
+      "label": "breton stripes"
+    },
+    {
+      "id": "a8d074bb",
+      "prompt": "tartan",
+      "label": "tartan"
+    },
+    {
+      "id": "9406249e",
+      "prompt": "herringbone",
+      "label": "herringbone"
+    },
+    {
+      "id": "f051171a",
+      "prompt": "spotted",
+      "label": "spotted"
+    },
+    {
+      "id": "e25b4fa4",
+      "prompt": "ditsy floral",
+      "label": "ditsy floral"
+    },
+    {
+      "id": "ce45c4d0",
+      "prompt": "tropical print",
+      "label": "tropical print"
+    },
+    {
+      "id": "a9a91d97",
+      "prompt": "botanical print",
+      "label": "botanical print"
+    },
+    {
+      "id": "64a16afa",
+      "prompt": "abstract print",
+      "label": "abstract print"
+    },
+    {
+      "id": "adee4e80",
+      "prompt": "chevron",
+      "label": "chevron"
+    },
+    {
+      "id": "f4cab9b0",
+      "prompt": "zigzag",
+      "label": "zigzag"
+    },
+    {
+      "id": "da848de2",
+      "prompt": "ombre",
+      "label": "ombre"
+    },
+    {
+      "id": "9352f3b8",
+      "prompt": "gradient",
+      "label": "gradient"
+    },
+    {
+      "id": "e5f6d45a",
+      "prompt": "color-block",
+      "label": "color-block"
+    },
+    {
+      "id": "01d72017",
+      "prompt": "camo print",
+      "label": "camo print"
+    },
+    {
+      "id": "59fbc375",
+      "prompt": "animal print",
+      "label": "animal print"
+    },
+    {
+      "id": "79355dc7",
+      "prompt": "cheetah print",
+      "label": "cheetah print"
+    },
+    {
+      "id": "fa8d28c0",
+      "prompt": "tiger print",
+      "label": "tiger print"
+    },
+    {
+      "id": "1307daa1",
+      "prompt": "snakeskin print",
+      "label": "snakeskin print"
+    },
+    {
+      "id": "107ad8dc",
+      "prompt": "cow print",
+      "label": "cow print"
+    },
+    {
+      "id": "35c76525",
+      "prompt": "crocodile print",
+      "label": "crocodile print"
+    },
+    {
+      "id": "99e05c86",
+      "prompt": "lace-patterned",
+      "label": "lace pattern"
+    },
+    {
+      "id": "db12c1db",
+      "prompt": "fishnet-patterned",
+      "label": "fishnet pattern"
+    },
+    {
+      "id": "7723fcdf",
+      "prompt": "embroidered",
+      "label": "embroidered"
+    },
+    {
+      "id": "06ff405d",
+      "prompt": "sequined",
+      "label": "sequined"
+    },
+    {
+      "id": "04e1b93d",
+      "prompt": "sparkly",
+      "label": "sparkly"
+    },
+    {
+      "id": "9f4126fc",
+      "prompt": "glittery",
+      "label": "glittery"
+    },
+    {
+      "id": "12092277",
+      "prompt": "graphic print",
+      "label": "graphic print"
+    },
+    {
+      "id": "072753e9",
+      "prompt": "logo print",
+      "label": "logo print"
+    },
+    {
+      "id": "a7a17b1f",
+      "prompt": "text print",
+      "label": "text print"
+    },
+    {
+      "id": "0d2eacf3",
+      "prompt": "vintage print",
+      "label": "vintage print"
+    },
+    {
+      "id": "2e6b5cbc",
+      "prompt": "psychedelic print",
+      "label": "psychedelic print"
+    },
+    {
+      "id": "81bf8467",
+      "prompt": "star print",
+      "label": "star print"
+    },
+    {
+      "id": "a0bcbd0a",
+      "prompt": "heart print",
+      "label": "heart print"
+    },
+    {
+      "id": "b0cf9839",
+      "prompt": "skull print",
+      "label": "skull print"
+    },
+    {
+      "id": "005613b9",
+      "prompt": "damask",
+      "label": "damask"
+    },
+    {
+      "id": "262cf76d",
+      "prompt": "brocade",
+      "label": "brocade"
+    }
+  ]
+}

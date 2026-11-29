@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "label": "Gaze and Looks",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "0dc78233",
+      "prompt": "intense gaze",
+      "label": "intense gaze"
+    },
+    {
+      "id": "8ac56634",
+      "prompt": "piercing gaze",
+      "label": "piercing gaze"
+    },
+    {
+      "id": "72522e05",
+      "prompt": "penetrating gaze",
+      "label": "penetrating gaze"
+    },
+    {
+      "id": "37dd0fd7",
+      "prompt": "soft gaze",
+      "label": "soft gaze"
+    },
+    {
+      "id": "da29b9f0",
+      "prompt": "seductive look",
+      "label": "seductive look"
+    },
+    {
+      "id": "5baff60e",
+      "prompt": "sultry gaze",
+      "label": "sultry gaze"
+    },
+    {
+      "id": "d0187c23",
+      "prompt": "bedroom eyes",
+      "label": "bedroom eyes"
+    },
+    {
+      "id": "9fff0313",
+      "prompt": "come-hither look",
+      "label": "come-hither look"
+    },
+    {
+      "id": "2818c7e5",
+      "prompt": "winking",
+      "label": "winking"
+    },
+    {
+      "id": "f9399956",
+      "prompt": "smoldering look",
+      "label": "smoldering look"
+    },
+    {
+      "id": "c665c4f3",
+      "prompt": "longing look",
+      "label": "longing look"
+    },
+    {
+      "id": "22e721cf",
+      "prompt": "tearful eyes",
+      "label": "tearful eyes"
+    },
+    {
+      "id": "7edfb115",
+      "prompt": "contemptuous look",
+      "label": "contemptuous look"
+    },
+    {
+      "id": "737bafe9",
+      "prompt": "wide-eyed",
+      "label": "wide-eyed"
+    },
+    {
+      "id": "d811de47",
+      "prompt": "raised eyebrow",
+      "label": "raised eyebrow"
+    },
+    {
+      "id": "2130bcf3",
+      "prompt": "skeptical look",
+      "label": "skeptical look"
+    },
+    {
+      "id": "e89932b4",
+      "prompt": "dazed look",
+      "label": "dazed look"
+    },
+    {
+      "id": "06716d17",
+      "prompt": "drowsy eyes",
+      "label": "drowsy eyes"
+    },
+    {
+      "id": "26120137",
+      "prompt": "looking at camera",
+      "label": "looking at camera"
+    },
+    {
+      "id": "450ebc98",
+      "prompt": "looking away",
+      "label": "looking away"
+    },
+    {
+      "id": "b4970390",
+      "prompt": "looking up",
+      "label": "looking up"
+    },
+    {
+      "id": "4137ca6e",
+      "prompt": "looking down",
+      "label": "looking down"
+    },
+    {
+      "id": "00366124",
+      "prompt": "sideways glance",
+      "label": "sideways glance"
+    },
+    {
+      "id": "8375053b",
+      "prompt": "sidelong glance",
+      "label": "sidelong glance"
+    },
+    {
+      "id": "6f57b923",
+      "prompt": "glancing over shoulder",
+      "label": "glancing over shoulder"
+    },
+    {
+      "id": "28f1de16",
+      "prompt": "eye contact",
+      "label": "eye contact"
+    },
+    {
+      "id": "02814b91",
+      "prompt": "avoiding eye contact",
+      "label": "avoiding eye contact"
+    },
+    {
+      "id": "9c059b77",
+      "prompt": "half-closed eyes",
+      "label": "half-closed eyes"
+    },
+    {
+      "id": "b246ac0f",
+      "prompt": "closed eyes",
+      "label": "closed eyes"
+    },
+    {
+      "id": "c6efbe37",
+      "prompt": "squinting",
+      "label": "squinting"
+    }
+  ]
+}

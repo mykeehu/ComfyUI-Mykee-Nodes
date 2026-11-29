@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "label": "Age",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "75add535",
+      "prompt": "young adult",
+      "label": "young adult"
+    },
+    {
+      "id": "0ab566b8",
+      "prompt": "in their early twenties",
+      "label": "in their early twenties"
+    },
+    {
+      "id": "978e2968",
+      "prompt": "in their mid-twenties",
+      "label": "in their mid-twenties"
+    },
+    {
+      "id": "e80505f1",
+      "prompt": "in their late twenties",
+      "label": "in their late twenties"
+    },
+    {
+      "id": "22f1f1d4",
+      "prompt": "around twenty-five years old",
+      "label": "around twenty-five years old"
+    },
+    {
+      "id": "5c49e7ec",
+      "prompt": "in their early thirties",
+      "label": "in their early thirties"
+    },
+    {
+      "id": "17385eed",
+      "prompt": "in their mid-thirties",
+      "label": "in their mid-thirties"
+    },
+    {
+      "id": "4302e4a7",
+      "prompt": "in their late thirties",
+      "label": "in their late thirties"
+    },
+    {
+      "id": "72f59a30",
+      "prompt": "around thirty years old",
+      "label": "around thirty years old"
+    },
+    {
+      "id": "acede3b8",
+      "prompt": "around thirty-five years old",
+      "label": "around thirty-five years old"
+    },
+    {
+      "id": "c0901407",
+      "prompt": "in their early forties",
+      "label": "in their early forties"
+    },
+    {
+      "id": "174ba0d2",
+      "prompt": "in their mid-forties",
+      "label": "in their mid-forties"
+    },
+    {
+      "id": "a6332b4d",
+      "prompt": "in their late forties",
+      "label": "in their late forties"
+    },
+    {
+      "id": "15a8b02d",
+      "prompt": "around forty years old",
+      "label": "around forty years old"
+    },
+    {
+      "id": "4b9d8f42",
+      "prompt": "around forty-five years old",
+      "label": "around forty-five years old"
+    },
+    {
+      "id": "49c5d711",
+      "prompt": "in their early fifties",
+      "label": "in their early fifties"
+    },
+    {
+      "id": "eac11528",
+      "prompt": "in their mid-fifties",
+      "label": "in their mid-fifties"
+    },
+    {
+      "id": "b4b8d44d",
+      "prompt": "in their late fifties",
+      "label": "in their late fifties"
+    },
+    {
+      "id": "7ae588ce",
+      "prompt": "around fifty years old",
+      "label": "around fifty years old"
+    },
+    {
+      "id": "a9cc3ac0",
+      "prompt": "around fifty-five years old",
+      "label": "around fifty-five years old"
+    },
+    {
+      "id": "201c2b12",
+      "prompt": "in their early sixties",
+      "label": "in their early sixties"
+    },
+    {
+      "id": "a974981d",
+      "prompt": "in their mid-sixties",
+      "label": "in their mid-sixties"
+    },
+    {
+      "id": "0d06dee0",
+      "prompt": "in their late sixties",
+      "label": "in their late sixties"
+    },
+    {
+      "id": "388138c6",
+      "prompt": "around sixty years old",
+      "label": "around sixty years old"
+    },
+    {
+      "id": "6d3b68cb",
+      "prompt": "around sixty-five years old",
+      "label": "around sixty-five years old"
+    },
+    {
+      "id": "a1808c86",
+      "prompt": "in their seventies",
+      "label": "in their seventies"
+    },
+    {
+      "id": "ed5ed539",
+      "prompt": "in their eighties",
+      "label": "in their eighties"
+    },
+    {
+      "id": "3f27632b",
+      "prompt": "in their nineties",
+      "label": "in their nineties"
+    },
+    {
+      "id": "bfa79e0c",
+      "prompt": "adult",
+      "label": "adult"
+    },
+    {
+      "id": "28eea85c",
+      "prompt": "mature adult",
+      "label": "mature adult"
+    },
+    {
+      "id": "d986a2ac",
+      "prompt": "middle-aged",
+      "label": "middle-aged"
+    },
+    {
+      "id": "0a75f95d",
+      "prompt": "late middle-aged",
+      "label": "late middle-aged"
+    },
+    {
+      "id": "44f8f971",
+      "prompt": "elderly",
+      "label": "elderly"
+    },
+    {
+      "id": "1878033b",
+      "prompt": "senior",
+      "label": "senior"
+    },
+    {
+      "id": "99b513bc",
+      "prompt": "very old",
+      "label": "very old"
+    },
+    {
+      "id": "b7f49d22",
+      "prompt": "youthful-looking adult",
+      "label": "youthful-looking adult"
+    },
+    {
+      "id": "a2779b08",
+      "prompt": "ageless-looking",
+      "label": "ageless-looking"
+    },
+    {
+      "id": "6213854e",
+      "prompt": "looks younger than their age",
+      "label": "looks younger than their age"
+    },
+    {
+      "id": "cab00037",
+      "prompt": "looks older than their age",
+      "label": "looks older than their age"
+    },
+    {
+      "id": "6a3dad7c",
+      "prompt": "silver-aged",
+      "label": "silver-aged"
+    },
+    {
+      "id": "bacceb07",
+      "prompt": "prime of life",
+      "label": "prime of life"
+    }
+  ]
+}

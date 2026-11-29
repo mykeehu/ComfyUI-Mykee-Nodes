@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "label": "Skirts",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "fe71d71d",
+      "prompt": "skirt",
+      "label": "skirt"
+    },
+    {
+      "id": "43f11f5c",
+      "prompt": "mini skirt",
+      "label": "mini skirt"
+    },
+    {
+      "id": "64cb4fe1",
+      "prompt": "micro mini skirt",
+      "label": "micro mini skirt"
+    },
+    {
+      "id": "35c32bc1",
+      "prompt": "knee-length skirt",
+      "label": "knee-length skirt"
+    },
+    {
+      "id": "cdc1f0b4",
+      "prompt": "midi skirt",
+      "label": "midi skirt"
+    },
+    {
+      "id": "748ce915",
+      "prompt": "maxi skirt",
+      "label": "maxi skirt"
+    },
+    {
+      "id": "933008ba",
+      "prompt": "floor-length skirt",
+      "label": "floor-length skirt"
+    },
+    {
+      "id": "00af0ee0",
+      "prompt": "a-line skirt",
+      "label": "a-line skirt"
+    },
+    {
+      "id": "ae82fab5",
+      "prompt": "pencil skirt",
+      "label": "pencil skirt"
+    },
+    {
+      "id": "f45268bf",
+      "prompt": "bodycon skirt",
+      "label": "bodycon skirt"
+    },
+    {
+      "id": "23eac3b7",
+      "prompt": "tube skirt",
+      "label": "tube skirt"
+    },
+    {
+      "id": "845cedac",
+      "prompt": "pleated skirt",
+      "label": "pleated skirt"
+    },
+    {
+      "id": "b61dc460",
+      "prompt": "tennis skirt",
+      "label": "tennis skirt"
+    },
+    {
+      "id": "75317b0d",
+      "prompt": "skater skirt",
+      "label": "skater skirt"
+    },
+    {
+      "id": "a9d46218",
+      "prompt": "circle skirt",
+      "label": "circle skirt"
+    },
+    {
+      "id": "fe97f98c",
+      "prompt": "wrap skirt",
+      "label": "wrap skirt"
+    },
+    {
+      "id": "6b59f7ba",
+      "prompt": "slit skirt",
+      "label": "slit skirt"
+    },
+    {
+      "id": "2d87f73b",
+      "prompt": "high-slit skirt",
+      "label": "high-slit skirt"
+    },
+    {
+      "id": "c7a3f8f6",
+      "prompt": "tiered skirt",
+      "label": "tiered skirt"
+    },
+    {
+      "id": "22022386",
+      "prompt": "ruffle skirt",
+      "label": "ruffle skirt"
+    },
+    {
+      "id": "7e8dcba1",
+      "prompt": "tulip skirt",
+      "label": "tulip skirt"
+    },
+    {
+      "id": "948e3561",
+      "prompt": "mermaid skirt",
+      "label": "mermaid skirt"
+    },
+    {
+      "id": "1d0bf169",
+      "prompt": "asymmetrical skirt",
+      "label": "asymmetrical skirt"
+    },
+    {
+      "id": "1ccd0b7f",
+      "prompt": "high-low skirt",
+      "label": "high-low skirt"
+    },
+    {
+      "id": "00dcabbe",
+      "prompt": "denim skirt",
+      "label": "denim skirt"
+    },
+    {
+      "id": "ccb174ef",
+      "prompt": "leather skirt",
+      "label": "leather skirt"
+    },
+    {
+      "id": "8fae7948",
+      "prompt": "tulle skirt",
+      "label": "tulle skirt"
+    },
+    {
+      "id": "e85f5bf9",
+      "prompt": "satin skirt",
+      "label": "satin skirt"
+    },
+    {
+      "id": "ce55d1f5",
+      "prompt": "slip skirt",
+      "label": "slip skirt"
+    },
+    {
+      "id": "f2eb013b",
+      "prompt": "plaid skirt",
+      "label": "plaid skirt"
+    },
+    {
+      "id": "f5f29b98",
+      "prompt": "cargo skirt",
+      "label": "cargo skirt"
+    }
+  ]
+}

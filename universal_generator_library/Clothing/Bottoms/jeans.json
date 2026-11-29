@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "label": "Jeans",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "8ebd6e18",
+      "prompt": "jeans",
+      "label": "jeans"
+    },
+    {
+      "id": "906a0425",
+      "prompt": "skinny jeans",
+      "label": "skinny jeans"
+    },
+    {
+      "id": "3f878d03",
+      "prompt": "slim-fit jeans",
+      "label": "slim-fit jeans"
+    },
+    {
+      "id": "9dcdd12e",
+      "prompt": "straight-leg jeans",
+      "label": "straight-leg jeans"
+    },
+    {
+      "id": "02719a94",
+      "prompt": "mom jeans",
+      "label": "mom jeans"
+    },
+    {
+      "id": "cb3946e0",
+      "prompt": "boyfriend jeans",
+      "label": "boyfriend jeans"
+    },
+    {
+      "id": "96a91d65",
+      "prompt": "dad jeans",
+      "label": "dad jeans"
+    },
+    {
+      "id": "c9063273",
+      "prompt": "baggy jeans",
+      "label": "baggy jeans"
+    },
+    {
+      "id": "c37bce4b",
+      "prompt": "wide-leg jeans",
+      "label": "wide-leg jeans"
+    },
+    {
+      "id": "2e0be954",
+      "prompt": "flared jeans",
+      "label": "flared jeans"
+    },
+    {
+      "id": "8778ab3c",
+      "prompt": "bootcut jeans",
+      "label": "bootcut jeans"
+    },
+    {
+      "id": "111ed856",
+      "prompt": "high-waisted jeans",
+      "label": "high-waisted jeans"
+    },
+    {
+      "id": "99ac6dd6",
+      "prompt": "mid-rise jeans",
+      "label": "mid-rise jeans"
+    },
+    {
+      "id": "8685838f",
+      "prompt": "low-rise jeans",
+      "label": "low-rise jeans"
+    },
+    {
+      "id": "a3afbc3b",
+      "prompt": "ripped jeans",
+      "label": "ripped jeans"
+    },
+    {
+      "id": "6beacf23",
+      "prompt": "distressed jeans",
+      "label": "distressed jeans"
+    },
+    {
+      "id": "98237442",
+      "prompt": "patched jeans",
+      "label": "patched jeans"
+    },
+    {
+      "id": "e39f3c10",
+      "prompt": "raw-hem jeans",
+      "label": "raw-hem jeans"
+    },
+    {
+      "id": "37195838",
+      "prompt": "cuffed jeans",
+      "label": "cuffed jeans"
+    },
+    {
+      "id": "71383959",
+      "prompt": "acid-wash jeans",
+      "label": "acid-wash jeans"
+    },
+    {
+      "id": "4babdb9c",
+      "prompt": "stone-wash jeans",
+      "label": "stone-wash jeans"
+    }
+  ]
+}

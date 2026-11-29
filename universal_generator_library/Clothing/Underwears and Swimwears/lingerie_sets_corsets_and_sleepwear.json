@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "label": "Lingerie Sets, Corsets and Sleepwear",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/sleeve_lengths_and_cuts",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "87973849",
+      "prompt": "lingerie",
+      "label": "lingerie"
+    },
+    {
+      "id": "f4a1878a",
+      "prompt": "lingerie set",
+      "label": "lingerie set"
+    },
+    {
+      "id": "86a3ec4b",
+      "prompt": "matching lingerie set",
+      "label": "matching lingerie set"
+    },
+    {
+      "id": "4ab530b0",
+      "prompt": "lace lingerie",
+      "label": "lace lingerie"
+    },
+    {
+      "id": "3e55e080",
+      "prompt": "sheer lingerie",
+      "label": "sheer lingerie"
+    },
+    {
+      "id": "2650c1cc",
+      "prompt": "mesh lingerie",
+      "label": "mesh lingerie"
+    },
+    {
+      "id": "37518fe5",
+      "prompt": "strappy lingerie",
+      "label": "strappy lingerie"
+    },
+    {
+      "id": "8c5a410c",
+      "prompt": "harness lingerie",
+      "label": "harness lingerie"
+    },
+    {
+      "id": "1804b44c",
+      "prompt": "bodysuit lingerie",
+      "label": "bodysuit lingerie"
+    },
+    {
+      "id": "9960610f",
+      "prompt": "teddy",
+      "label": "teddy"
+    },
+    {
+      "id": "7fc83e33",
+      "prompt": "lace teddy",
+      "label": "lace teddy"
+    },
+    {
+      "id": "511d7109",
+      "prompt": "babydoll",
+      "label": "babydoll"
+    },
+    {
+      "id": "c28956d2",
+      "prompt": "chemise",
+      "label": "chemise"
+    },
+    {
+      "id": "2bd9285f",
+      "prompt": "slip",
+      "label": "slip"
+    },
+    {
+      "id": "b508058a",
+      "prompt": "satin slip",
+      "label": "satin slip"
+    },
+    {
+      "id": "a32377eb",
+      "prompt": "silk slip",
+      "label": "silk slip"
+    },
+    {
+      "id": "1d9d183e",
+      "prompt": "nightgown",
+      "label": "nightgown"
+    },
+    {
+      "id": "cbc159bd",
+      "prompt": "negligee",
+      "label": "negligee"
+    },
+    {
+      "id": "fe2b28a6",
+      "prompt": "corset",
+      "label": "corset"
+    },
+    {
+      "id": "da46dcf7",
+      "prompt": "underbust corset",
+      "label": "underbust corset"
+    },
+    {
+      "id": "7e8de8d7",
+      "prompt": "overbust corset",
+      "label": "overbust corset"
+    },
+    {
+      "id": "f6a6a7d0",
+      "prompt": "lace-up corset",
+      "label": "lace-up corset"
+    },
+    {
+      "id": "4fd6989d",
+      "prompt": "waist cincher",
+      "label": "waist cincher"
+    },
+    {
+      "id": "4b0240aa",
+      "prompt": "garter belt",
+      "label": "garter belt"
+    },
+    {
+      "id": "1434737f",
+      "prompt": "suspender belt",
+      "label": "suspender belt"
+    },
+    {
+      "id": "ca2781ec",
+      "prompt": "robe",
+      "label": "robe"
+    },
+    {
+      "id": "493d3152",
+      "prompt": "silk robe",
+      "label": "silk robe"
+    },
+    {
+      "id": "240f6307",
+      "prompt": "satin robe",
+      "label": "satin robe"
+    },
+    {
+      "id": "2ff61b74",
+      "prompt": "lace robe",
+      "label": "lace robe"
+    },
+    {
+      "id": "76c88228",
+      "prompt": "kimono robe",
+      "label": "kimono robe"
+    },
+    {
+      "id": "40ac7815",
+      "prompt": "bathrobe",
+      "label": "bathrobe"
+    },
+    {
+      "id": "37867dd0",
+      "prompt": "pajamas",
+      "label": "pajamas"
+    },
+    {
+      "id": "8b2a663d",
+      "prompt": "silk pajamas",
+      "label": "silk pajamas"
+    },
+    {
+      "id": "ce387d46",
+      "prompt": "pajama set",
+      "label": "pajama set"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "label": "Pants and Trousers",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "f4c39a1f",
+      "prompt": "pants",
+      "label": "pants"
+    },
+    {
+      "id": "9ede68bc",
+      "prompt": "trousers",
+      "label": "trousers"
+    },
+    {
+      "id": "8c451598",
+      "prompt": "dress pants",
+      "label": "dress pants"
+    },
+    {
+      "id": "45a614ca",
+      "prompt": "slacks",
+      "label": "slacks"
+    },
+    {
+      "id": "fca2a7c3",
+      "prompt": "suit pants",
+      "label": "suit pants"
+    },
+    {
+      "id": "a677173e",
+      "prompt": "tailored trousers",
+      "label": "tailored trousers"
+    },
+    {
+      "id": "19492286",
+      "prompt": "pleated trousers",
+      "label": "pleated trousers"
+    },
+    {
+      "id": "07a95555",
+      "prompt": "wide-leg pants",
+      "label": "wide-leg pants"
+    },
+    {
+      "id": "e861d2c1",
+      "prompt": "palazzo pants",
+      "label": "palazzo pants"
+    },
+    {
+      "id": "d35a1ce9",
+      "prompt": "flared pants",
+      "label": "flared pants"
+    },
+    {
+      "id": "cf36a064",
+      "prompt": "bell-bottoms",
+      "label": "bell-bottoms"
+    },
+    {
+      "id": "aaad337a",
+      "prompt": "bootcut pants",
+      "label": "bootcut pants"
+    },
+    {
+      "id": "5bf1d50c",
+      "prompt": "straight-leg pants",
+      "label": "straight-leg pants"
+    },
+    {
+      "id": "5d04b4ca",
+      "prompt": "slim-fit pants",
+      "label": "slim-fit pants"
+    },
+    {
+      "id": "6cb8be95",
+      "prompt": "skinny pants",
+      "label": "skinny pants"
+    },
+    {
+      "id": "5d955661",
+      "prompt": "tapered pants",
+      "label": "tapered pants"
+    },
+    {
+      "id": "8324376d",
+      "prompt": "cigarette pants",
+      "label": "cigarette pants"
+    },
+    {
+      "id": "bb090184",
+      "prompt": "cropped pants",
+      "label": "cropped pants"
+    },
+    {
+      "id": "f2d360ff",
+      "prompt": "capri pants",
+      "label": "capri pants"
+    },
+    {
+      "id": "3fcad837",
+      "prompt": "culottes",
+      "label": "culottes"
+    },
+    {
+      "id": "54bb1864",
+      "prompt": "cargo pants",
+      "label": "cargo pants"
+    },
+    {
+      "id": "61a50f26",
+      "prompt": "utility pants",
+      "label": "utility pants"
+    },
+    {
+      "id": "f495d14d",
+      "prompt": "parachute pants",
+      "label": "parachute pants"
+    },
+    {
+      "id": "0ccb7bc9",
+      "prompt": "harem pants",
+      "label": "harem pants"
+    },
+    {
+      "id": "47b1dd19",
+      "prompt": "chinos",
+      "label": "chinos"
+    },
+    {
+      "id": "a4da5514",
+      "prompt": "khakis",
+      "label": "khakis"
+    },
+    {
+      "id": "42ce9487",
+      "prompt": "corduroy pants",
+      "label": "corduroy pants"
+    },
+    {
+      "id": "211f4712",
+      "prompt": "leather pants",
+      "label": "leather pants"
+    },
+    {
+      "id": "71a3aa31",
+      "prompt": "faux leather pants",
+      "label": "faux leather pants"
+    },
+    {
+      "id": "e17510f9",
+      "prompt": "latex pants",
+      "label": "latex pants"
+    },
+    {
+      "id": "75fd1caa",
+      "prompt": "vinyl pants",
+      "label": "vinyl pants"
+    },
+    {
+      "id": "c77205c2",
+      "prompt": "linen pants",
+      "label": "linen pants"
+    },
+    {
+      "id": "7df6cb39",
+      "prompt": "sweatpants",
+      "label": "sweatpants"
+    },
+    {
+      "id": "06050c4d",
+      "prompt": "joggers",
+      "label": "joggers"
+    },
+    {
+      "id": "43f38132",
+      "prompt": "track pants",
+      "label": "track pants"
+    },
+    {
+      "id": "7d8b39ee",
+      "prompt": "lounge pants",
+      "label": "lounge pants"
+    },
+    {
+      "id": "4431103a",
+      "prompt": "leggings",
+      "label": "leggings"
+    },
+    {
+      "id": "5b2cbc72",
+      "prompt": "faux leather leggings",
+      "label": "faux leather leggings"
+    },
+    {
+      "id": "ffe31c9b",
+      "prompt": "yoga pants",
+      "label": "yoga pants"
+    },
+    {
+      "id": "4b9f56fa",
+      "prompt": "biker shorts",
+      "label": "biker shorts"
+    },
+    {
+      "id": "49df6677",
+      "prompt": "cycling shorts",
+      "label": "cycling shorts"
+    }
+  ]
+}

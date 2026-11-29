@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "label": "Genitalia visible-hidden",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "4c2b0c50",
+      "prompt": "one nipple visible",
+      "label": "one nipple visible"
+    },
+    {
+      "id": "baaa8c7d",
+      "prompt": "both nipples visible",
+      "label": "both nipples visible"
+    },
+    {
+      "id": "5f843e45",
+      "prompt": "nipple visible",
+      "label": "nipple visible"
+    },
+    {
+      "id": "0e7a2a95",
+      "prompt": "nipples visible",
+      "label": "nipples visible"
+    },
+    {
+      "id": "adf52e7a",
+      "prompt": "nipple covered",
+      "label": "nipple covered"
+    },
+    {
+      "id": "97d4c474",
+      "prompt": "nipples covered",
+      "label": "nipples covered"
+    },
+    {
+      "id": "a234a091",
+      "prompt": "nipple hidden",
+      "label": "nipple hidden"
+    },
+    {
+      "id": "74f87792",
+      "prompt": "nipples hidden",
+      "label": "nipples hidden"
+    },
+    {
+      "id": "5990744f",
+      "prompt": "nipple peeking out",
+      "label": "nipple peeking out"
+    },
+    {
+      "id": "6192ee77",
+      "prompt": "nipples peeking out",
+      "label": "nipples peeking out"
+    },
+    {
+      "id": "73db496c",
+      "prompt": "areola visible",
+      "label": "areola visible"
+    },
+    {
+      "id": "73cef25a",
+      "prompt": "areolas visible",
+      "label": "areolas visible"
+    },
+    {
+      "id": "ef06aa6c",
+      "prompt": "areola covered",
+      "label": "areola covered"
+    },
+    {
+      "id": "67692834",
+      "prompt": "areolas covered",
+      "label": "areolas covered"
+    },
+    {
+      "id": "a1d347cf",
+      "prompt": "breast visible",
+      "label": "breast visible"
+    },
+    {
+      "id": "927b706b",
+      "prompt": "breasts visible",
+      "label": "breasts visible"
+    },
+    {
+      "id": "f512fac4",
+      "prompt": "one breast visible",
+      "label": "one breast visible"
+    },
+    {
+      "id": "e304c8d7",
+      "prompt": "both breasts visible",
+      "label": "both breasts visible"
+    },
+    {
+      "id": "9684e722",
+      "prompt": "breast covered",
+      "label": "breast covered"
+    },
+    {
+      "id": "800b391a",
+      "prompt": "breasts covered",
+      "label": "breasts covered"
+    },
+    {
+      "id": "bacae8c1",
+      "prompt": "breast hidden",
+      "label": "breast hidden"
+    },
+    {
+      "id": "36d3d000",
+      "prompt": "breasts hidden",
+      "label": "breasts hidden"
+    },
+    {
+      "id": "1d0588cc",
+      "prompt": "cleavage visible",
+      "label": "cleavage visible"
+    },
+    {
+      "id": "8c11bd50",
+      "prompt": "cleavage covered",
+      "label": "cleavage covered"
+    },
+    {
+      "id": "c85c3f91",
+      "prompt": "penis visible",
+      "label": "penis visible"
+    },
+    {
+      "id": "a2a9b629",
+      "prompt": "penis covered",
+      "label": "penis covered"
+    },
+    {
+      "id": "e47baffa",
+      "prompt": "penis hidden",
+      "label": "penis hidden"
+    },
+    {
+      "id": "cac77e60",
+      "prompt": "penis partially visible",
+      "label": "penis partially visible"
+    },
+    {
+      "id": "61c2afe1",
+      "prompt": "penis peeking out",
+      "label": "penis peeking out"
+    },
+    {
+      "id": "5c80dd1e",
+      "prompt": "tip visible",
+      "label": "tip visible"
+    },
+    {
+      "id": "02be786a",
+      "prompt": "penis tip visible",
+      "label": "penis tip visible"
+    },
+    {
+      "id": "ec15f003",
+      "prompt": "head visible",
+      "label": "head visible"
+    },
+    {
+      "id": "4326a798",
+      "prompt": "glans visible",
+      "label": "glans visible"
+    },
+    {
+      "id": "83d752a8",
+      "prompt": "penis head visible",
+      "label": "penis head visible"
+    },
+    {
+      "id": "c4d29c1f",
+      "prompt": "shaft visible",
+      "label": "shaft visible"
+    },
+    {
+      "id": "de94cc99",
+      "prompt": "penis shaft visible",
+      "label": "penis shaft visible"
+    },
+    {
+      "id": "76711fc3",
+      "prompt": "base visible",
+      "label": "base visible"
+    },
+    {
+      "id": "72a5472f",
+      "prompt": "penis base visible",
+      "label": "penis base visible"
+    },
+    {
+      "id": "dd7da231",
+      "prompt": "erection visible",
+      "label": "erection visible"
+    },
+    {
+      "id": "dc44c8fb",
+      "prompt": "bulge visible",
+      "label": "bulge visible"
+    },
+    {
+      "id": "26a8ba64",
+      "prompt": "crotch bulge visible",
+      "label": "crotch bulge visible"
+    },
+    {
+      "id": "8dbf9e84",
+      "prompt": "penis bulge visible",
+      "label": "penis bulge visible"
+    },
+    {
+      "id": "e3c53adf",
+      "prompt": "testicle visible",
+      "label": "testicle visible"
+    },
+    {
+      "id": "fd2dd36e",
+      "prompt": "testicles visible",
+      "label": "testicles visible"
+    },
+    {
+      "id": "cfb05f2d",
+      "prompt": "ball visible",
+      "label": "ball visible"
+    },
+    {
+      "id": "a64ae91e",
+      "prompt": "balls visible",
+      "label": "balls visible"
+    },
+    {
+      "id": "55aa02e0",
+      "prompt": "testicle covered",
+      "label": "testicle covered"
+    },
+    {
+      "id": "204717c7",
+      "prompt": "testicles covered",
+      "label": "testicles covered"
+    },
+    {
+      "id": "e0d32a94",
+      "prompt": "ball covered",
+      "label": "ball covered"
+    },
+    {
+      "id": "6ef421a0",
+      "prompt": "balls covered",
+      "label": "balls covered"
+    },
+    {
+      "id": "0943a1c9",
+      "prompt": "testicle hidden",
+      "label": "testicle hidden"
+    },
+    {
+      "id": "34339a46",
+      "prompt": "testicles hidden",
+      "label": "testicles hidden"
+    },
+    {
+      "id": "534f7355",
+      "prompt": "ball hidden",
+      "label": "ball hidden"
+    },
+    {
+      "id": "5b9213f4",
+      "prompt": "balls hidden",
+      "label": "balls hidden"
+    },
+    {
+      "id": "948bc72f",
+      "prompt": "scrotum visible",
+      "label": "scrotum visible"
+    },
+    {
+      "id": "743f85ca",
+      "prompt": "scrotum covered",
+      "label": "scrotum covered"
+    },
+    {
+      "id": "6fbd51a3",
+      "prompt": "scrotum hidden",
+      "label": "scrotum hidden"
+    },
+    {
+      "id": "ada9d44e",
+      "prompt": "pubic hair visible",
+      "label": "pubic hair visible"
+    },
+    {
+      "id": "0642189d",
+      "prompt": "pubic hair covered",
+      "label": "pubic hair covered"
+    },
+    {
+      "id": "9737da83",
+      "prompt": "pubic hair hidden",
+      "label": "pubic hair hidden"
+    },
+    {
+      "id": "cb9b47e6",
+      "prompt": "vulva visible",
+      "label": "vulva visible"
+    },
+    {
+      "id": "e601c4de",
+      "prompt": "vulva covered",
+      "label": "vulva covered"
+    },
+    {
+      "id": "3c4f3ad5",
+      "prompt": "vulva hidden",
+      "label": "vulva hidden"
+    },
+    {
+      "id": "aaaaa8b4",
+      "prompt": "labia visible",
+      "label": "labia visible"
+    },
+    {
+      "id": "314fcc5f",
+      "prompt": "labia covered",
+      "label": "labia covered"
+    },
+    {
+      "id": "863dda17",
+      "prompt": "labia hidden",
+      "label": "labia hidden"
+    },
+    {
+      "id": "30306c8d",
+      "prompt": "clitoris visible",
+      "label": "clitoris visible"
+    },
+    {
+      "id": "89ccaae2",
+      "prompt": "clitoris covered",
+      "label": "clitoris covered"
+    },
+    {
+      "id": "5cc659e5",
+      "prompt": "clitoris hidden",
+      "label": "clitoris hidden"
+    },
+    {
+      "id": "49777206",
+      "prompt": "vagina visible",
+      "label": "vagina visible"
+    },
+    {
+      "id": "f1e44fb1",
+      "prompt": "vagina covered",
+      "label": "vagina covered"
+    },
+    {
+      "id": "2f2afced",
+      "prompt": "vagina hidden",
+      "label": "vagina hidden"
+    },
+    {
+      "id": "05ffb1a2",
+      "prompt": "anus visible",
+      "label": "anus visible"
+    },
+    {
+      "id": "5dba4366",
+      "prompt": "anus covered",
+      "label": "anus covered"
+    },
+    {
+      "id": "8801bc80",
+      "prompt": "anus hidden",
+      "label": "anus hidden"
+    },
+    {
+      "id": "e8cfddd0",
+      "prompt": "buttocks visible",
+      "label": "buttocks visible"
+    },
+    {
+      "id": "01ca34cd",
+      "prompt": "buttocks covered",
+      "label": "buttocks covered"
+    },
+    {
+      "id": "fd112a00",
+      "prompt": "buttocks hidden",
+      "label": "buttocks hidden"
+    },
+    {
+      "id": "cd97e8b4",
+      "prompt": "one buttock visible",
+      "label": "one buttock visible"
+    },
+    {
+      "id": "31a4bdc9",
+      "prompt": "both buttocks visible",
+      "label": "both buttocks visible"
+    },
+    {
+      "id": "35694da9",
+      "prompt": "cheek visible",
+      "label": "cheek visible"
+    },
+    {
+      "id": "c88e11d6",
+      "prompt": "butt cheek visible",
+      "label": "butt cheek visible"
+    },
+    {
+      "id": "9edfcbe6",
+      "prompt": "butt cheeks visible",
+      "label": "butt cheeks visible"
+    },
+    {
+      "id": "e8b379d1",
+      "prompt": "underboob visible",
+      "label": "underboob visible"
+    },
+    {
+      "id": "d2871860",
+      "prompt": "sideboob visible",
+      "label": "sideboob visible"
+    }
+  ],
+  "traits": []
+}

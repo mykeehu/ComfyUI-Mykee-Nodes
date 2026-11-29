@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "label": "Eyebrows",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "9ce8a50c",
+      "prompt": "thick eyebrows",
+      "label": "thick eyebrows"
+    },
+    {
+      "id": "ee13b1aa",
+      "prompt": "bushy eyebrows",
+      "label": "bushy eyebrows"
+    },
+    {
+      "id": "4960e6de",
+      "prompt": "high-arched eyebrows",
+      "label": "high-arched eyebrows"
+    },
+    {
+      "id": "d6c2965d",
+      "prompt": "soft-arched eyebrows",
+      "label": "soft-arched eyebrows"
+    },
+    {
+      "id": "eeaa149d",
+      "prompt": "straight eyebrows",
+      "label": "straight eyebrows"
+    },
+    {
+      "id": "07d99ef9",
+      "prompt": "flat brows",
+      "label": "flat brows"
+    },
+    {
+      "id": "c87d50ed",
+      "prompt": "rounded eyebrows",
+      "label": "rounded eyebrows"
+    },
+    {
+      "id": "b080e87f",
+      "prompt": "angled eyebrows",
+      "label": "angled eyebrows"
+    },
+    {
+      "id": "38016824",
+      "prompt": "s-shaped eyebrows",
+      "label": "s-shaped eyebrows"
+    },
+    {
+      "id": "308fa942",
+      "prompt": "laminated brows",
+      "label": "laminated brows"
+    },
+    {
+      "id": "2c2711f9",
+      "prompt": "fluffy brows",
+      "label": "fluffy brows"
+    },
+    {
+      "id": "3fac11df",
+      "prompt": "groomed eyebrows",
+      "label": "groomed eyebrows"
+    },
+    {
+      "id": "6be1ecb5",
+      "prompt": "sharp defined eyebrows",
+      "label": "sharp defined eyebrows"
+    },
+    {
+      "id": "c21ea3b2",
+      "prompt": "natural eyebrows",
+      "label": "natural eyebrows"
+    },
+    {
+      "id": "ac52dbcf",
+      "prompt": "sparse eyebrows",
+      "label": "sparse eyebrows"
+    },
+    {
+      "id": "55eb380d",
+      "prompt": "full eyebrows",
+      "label": "full eyebrows"
+    },
+    {
+      "id": "f28a7f0a",
+      "prompt": "pencil-thin eyebrows",
+      "label": "pencil-thin eyebrows"
+    },
+    {
+      "id": "2ac0a5f5",
+      "prompt": "unibrow",
+      "label": "unibrow"
+    },
+    {
+      "id": "099403d1",
+      "prompt": "monobrow",
+      "label": "monobrow"
+    },
+    {
+      "id": "fc3119ff",
+      "prompt": "eyebrow slit",
+      "label": "eyebrow slit"
+    },
+    {
+      "id": "51044952",
+      "prompt": "eyebrow scar",
+      "label": "eyebrow scar"
+    },
+    {
+      "id": "dd50125a",
+      "prompt": "dark eyebrows",
+      "label": "dark eyebrows"
+    },
+    {
+      "id": "5d03e4c6",
+      "prompt": "light blonde eyebrows",
+      "label": "light blonde eyebrows"
+    },
+    {
+      "id": "5c622e4d",
+      "prompt": "red eyebrows",
+      "label": "red eyebrows"
+    },
+    {
+      "id": "bda2aa5b",
+      "prompt": "grey eyebrows",
+      "label": "grey eyebrows"
+    },
+    {
+      "id": "fc3a013c",
+      "prompt": "white eyebrows",
+      "label": "white eyebrows"
+    },
+    {
+      "id": "ff5472c5",
+      "prompt": "furrowed brows",
+      "label": "furrowed brows"
+    },
+    {
+      "id": "01903586",
+      "prompt": "raised brows",
+      "label": "raised brows"
+    },
+    {
+      "id": "01150375",
+      "prompt": "asymmetrical eyebrows",
+      "label": "asymmetrical eyebrows"
+    },
+    {
+      "id": "b2d411bd",
+      "prompt": "tapered eyebrows",
+      "label": "tapered eyebrows"
+    },
+    {
+      "id": "8d471467",
+      "prompt": "bold brows",
+      "label": "bold brows"
+    }
+  ]
+}

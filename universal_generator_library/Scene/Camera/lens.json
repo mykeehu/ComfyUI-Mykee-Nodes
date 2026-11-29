@@ -5,6 +5,10 @@
   "max": 0,
   "order": 82,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "d5202176",
@@ -35,6 +39,201 @@
       "id": "49e9e151",
       "prompt": "macro lens",
       "label": "macro lens"
+    },
+    {
+      "id": "b9d03e23",
+      "prompt": "ultra-wide-angle lens",
+      "label": "ultra-wide-angle lens"
+    },
+    {
+      "id": "1878920d",
+      "prompt": "fisheye lens",
+      "label": "fisheye lens"
+    },
+    {
+      "id": "c3ed980b",
+      "prompt": "circular fisheye",
+      "label": "circular fisheye"
+    },
+    {
+      "id": "42aff632",
+      "prompt": "standard lens",
+      "label": "standard lens"
+    },
+    {
+      "id": "4bd9eee5",
+      "prompt": "prime lens",
+      "label": "prime lens"
+    },
+    {
+      "id": "c12a31ab",
+      "prompt": "zoom lens",
+      "label": "zoom lens"
+    },
+    {
+      "id": "6c15a7d7",
+      "prompt": "super-telephoto lens",
+      "label": "super-telephoto lens"
+    },
+    {
+      "id": "a0b09d53",
+      "prompt": "micro lens",
+      "label": "micro lens"
+    },
+    {
+      "id": "a8636a60",
+      "prompt": "portrait lens",
+      "label": "portrait lens"
+    },
+    {
+      "id": "5478d50b",
+      "prompt": "anamorphic lens",
+      "label": "anamorphic lens"
+    },
+    {
+      "id": "5668d1e1",
+      "prompt": "anamorphic widescreen",
+      "label": "anamorphic widescreen"
+    },
+    {
+      "id": "d28a8ce2",
+      "prompt": "tilt-shift lens",
+      "label": "tilt-shift lens"
+    },
+    {
+      "id": "0c4681c3",
+      "prompt": "petzval lens",
+      "label": "petzval lens"
+    },
+    {
+      "id": "0d8b9fc0",
+      "prompt": "vintage lens",
+      "label": "vintage lens"
+    },
+    {
+      "id": "6c786398",
+      "prompt": "helios 44-2 lens",
+      "label": "helios 44-2 lens"
+    },
+    {
+      "id": "5487ea19",
+      "prompt": "leica lens",
+      "label": "leica lens"
+    },
+    {
+      "id": "5fd6d928",
+      "prompt": "zeiss lens",
+      "label": "zeiss lens"
+    },
+    {
+      "id": "d7f5c87d",
+      "prompt": "canon lens",
+      "label": "canon lens"
+    },
+    {
+      "id": "2c2a02b0",
+      "prompt": "nikon lens",
+      "label": "nikon lens"
+    },
+    {
+      "id": "5329a31e",
+      "prompt": "sony g master lens",
+      "label": "sony g master lens"
+    },
+    {
+      "id": "5675471f",
+      "prompt": "14mm lens",
+      "label": "14mm lens"
+    },
+    {
+      "id": "bf482444",
+      "prompt": "16mm lens",
+      "label": "16mm lens"
+    },
+    {
+      "id": "788d7c1b",
+      "prompt": "24mm lens",
+      "label": "24mm lens"
+    },
+    {
+      "id": "aaadfaa3",
+      "prompt": "28mm lens",
+      "label": "28mm lens"
+    },
+    {
+      "id": "e5bcaa7a",
+      "prompt": "85mm lens",
+      "label": "85mm lens"
+    },
+    {
+      "id": "602a94e7",
+      "prompt": "105mm lens",
+      "label": "105mm lens"
+    },
+    {
+      "id": "589009e7",
+      "prompt": "135mm lens",
+      "label": "135mm lens"
+    },
+    {
+      "id": "04ff36f7",
+      "prompt": "200mm lens",
+      "label": "200mm lens"
+    },
+    {
+      "id": "3474d3dd",
+      "prompt": "300mm lens",
+      "label": "300mm lens"
+    },
+    {
+      "id": "8702ce4c",
+      "prompt": "400mm lens",
+      "label": "400mm lens"
+    },
+    {
+      "id": "bb9c481c",
+      "prompt": "600mm lens",
+      "label": "600mm lens"
+    },
+    {
+      "id": "daedb5ea",
+      "prompt": "soft-focus lens",
+      "label": "soft-focus lens"
+    },
+    {
+      "id": "52d09b1c",
+      "prompt": "pinhole lens",
+      "label": "pinhole lens"
+    },
+    {
+      "id": "896e9e5a",
+      "prompt": "bifocal lens",
+      "label": "bifocal lens"
+    },
+    {
+      "id": "de9ae959",
+      "prompt": "split diopter lens",
+      "label": "split diopter lens"
+    },
+    {
+      "id": "32001222",
+      "prompt": "reflective lens",
+      "label": "reflective lens"
+    },
+    {
+      "id": "68ada450",
+      "prompt": "mirror lens",
+      "label": "mirror lens"
+    },
+    {
+      "id": "ff0d6ad2",
+      "prompt": "cine lens",
+      "label": "cine lens"
+    },
+    {
+      "id": "c7edab77",
+      "prompt": "cinema lens",
+      "label": "cinema lens"
     }
   ]
 }

@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "label": "Camera types",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "ec9b6c16",
+      "prompt": "dslr camera",
+      "label": "dslr camera"
+    },
+    {
+      "id": "f0626867",
+      "prompt": "mirrorless camera",
+      "label": "mirrorless camera"
+    },
+    {
+      "id": "54995163",
+      "prompt": "point-and-shoot camera",
+      "label": "point-and-shoot camera"
+    },
+    {
+      "id": "bda9d61a",
+      "prompt": "compact camera",
+      "label": "compact camera"
+    },
+    {
+      "id": "11d5c017",
+      "prompt": "rangefinder camera",
+      "label": "rangefinder camera"
+    },
+    {
+      "id": "9ed5f3b3",
+      "prompt": "slr camera",
+      "label": "slr camera"
+    },
+    {
+      "id": "f6eb7b42",
+      "prompt": "twin-lens reflex camera",
+      "label": "twin-lens reflex camera"
+    },
+    {
+      "id": "34939add",
+      "prompt": "tlr camera",
+      "label": "tlr camera"
+    },
+    {
+      "id": "284f3670",
+      "prompt": "medium format camera",
+      "label": "medium format camera"
+    },
+    {
+      "id": "faa0e1f6",
+      "prompt": "large format camera",
+      "label": "large format camera"
+    },
+    {
+      "id": "b2b833bb",
+      "prompt": "view camera",
+      "label": "view camera"
+    },
+    {
+      "id": "bc3fc4f5",
+      "prompt": "pinhole camera",
+      "label": "pinhole camera"
+    },
+    {
+      "id": "61e51cf3",
+      "prompt": "disposable camera",
+      "label": "disposable camera"
+    },
+    {
+      "id": "e5b0d2df",
+      "prompt": "toy camera",
+      "label": "toy camera"
+    },
+    {
+      "id": "2cbe7651",
+      "prompt": "holga camera",
+      "label": "holga camera"
+    },
+    {
+      "id": "0bca7546",
+      "prompt": "diana camera",
+      "label": "diana camera"
+    },
+    {
+      "id": "1ec0d793",
+      "prompt": "lomo camera",
+      "label": "lomo camera"
+    },
+    {
+      "id": "a7b2f6c2",
+      "prompt": "polaroid camera",
+      "label": "polaroid camera"
+    },
+    {
+      "id": "d7c59fb7",
+      "prompt": "instant camera",
+      "label": "instant camera"
+    },
+    {
+      "id": "b7791dc4",
+      "prompt": "instax camera",
+      "label": "instax camera"
+    },
+    {
+      "id": "81b60a7c",
+      "prompt": "cinema camera",
+      "label": "cinema camera"
+    },
+    {
+      "id": "c7cf470b",
+      "prompt": "arri alexa",
+      "label": "arri alexa"
+    },
+    {
+      "id": "a25fa7fb",
+      "prompt": "red digital cinema camera",
+      "label": "red digital cinema camera"
+    },
+    {
+      "id": "89cc6c87",
+      "prompt": "sony venice",
+      "label": "sony venice"
+    },
+    {
+      "id": "fcdf8aa7",
+      "prompt": "blackmagic cinema camera",
+      "label": "blackmagic cinema camera"
+    },
+    {
+      "id": "f38b01f7",
+      "prompt": "panavision camera",
+      "label": "panavision camera"
+    },
+    {
+      "id": "6fb98810",
+      "prompt": "imax camera",
+      "label": "imax camera"
+    },
+    {
+      "id": "81840188",
+      "prompt": "super 8 camera",
+      "label": "super 8 camera"
+    },
+    {
+      "id": "be0fbfcc",
+      "prompt": "16mm film camera",
+      "label": "16mm film camera"
+    },
+    {
+      "id": "b46d8170",
+      "prompt": "camcorder",
+      "label": "camcorder"
+    },
+    {
+      "id": "1f374e5b",
+      "prompt": "vhs camcorder",
+      "label": "vhs camcorder"
+    },
+    {
+      "id": "c9aba538",
+      "prompt": "hi8 camcorder",
+      "label": "hi8 camcorder"
+    },
+    {
+      "id": "84c80c62",
+      "prompt": "minidv camcorder",
+      "label": "minidv camcorder"
+    },
+    {
+      "id": "017abc62",
+      "prompt": "webcam",
+      "label": "webcam"
+    },
+    {
+      "id": "4f1df4f1",
+      "prompt": "cctv camera",
+      "label": "cctv camera"
+    },
+    {
+      "id": "0e9e26a5",
+      "prompt": "security camera",
+      "label": "security camera"
+    },
+    {
+      "id": "8ceb772b",
+      "prompt": "bodycam",
+      "label": "bodycam"
+    },
+    {
+      "id": "0127f012",
+      "prompt": "dashcam",
+      "label": "dashcam"
+    },
+    {
+      "id": "7bb4496a",
+      "prompt": "action camera",
+      "label": "action camera"
+    },
+    {
+      "id": "8103dacb",
+      "prompt": "gopro",
+      "label": "gopro"
+    },
+    {
+      "id": "19179a60",
+      "prompt": "drone camera",
+      "label": "drone camera"
+    },
+    {
+      "id": "2c0abd4f",
+      "prompt": "smartphone camera",
+      "label": "smartphone camera"
+    },
+    {
+      "id": "a14a8191",
+      "prompt": "iphone photography",
+      "label": "iphone photography"
+    },
+    {
+      "id": "a1a96d42",
+      "prompt": "vintage camera",
+      "label": "vintage camera"
+    },
+    {
+      "id": "4e491cc6",
+      "prompt": "antique camera",
+      "label": "antique camera"
+    },
+    {
+      "id": "c1611750",
+      "prompt": "box camera",
+      "label": "box camera"
+    },
+    {
+      "id": "a5a91fbc",
+      "prompt": "folding camera",
+      "label": "folding camera"
+    },
+    {
+      "id": "658ab524",
+      "prompt": "leica m3",
+      "label": "leica m3"
+    },
+    {
+      "id": "9027f60f",
+      "prompt": "leica m6",
+      "label": "leica m6"
+    },
+    {
+      "id": "6cae881f",
+      "prompt": "leica q2",
+      "label": "leica q2"
+    },
+    {
+      "id": "a28cf9a5",
+      "prompt": "hasselblad 500c",
+      "label": "hasselblad 500c"
+    },
+    {
+      "id": "6ebf3392",
+      "prompt": "mamiya rb67",
+      "label": "mamiya rb67"
+    },
+    {
+      "id": "1f73c0c5",
+      "prompt": "mamiya rz67",
+      "label": "mamiya rz67"
+    },
+    {
+      "id": "4ba6305d",
+      "prompt": "pentax 67",
+      "label": "pentax 67"
+    },
+    {
+      "id": "87a31014",
+      "prompt": "rolleiflex",
+      "label": "rolleiflex"
+    },
+    {
+      "id": "23a49578",
+      "prompt": "contax g2",
+      "label": "contax g2"
+    },
+    {
+      "id": "e9ff8830",
+      "prompt": "contax t2",
+      "label": "contax t2"
+    },
+    {
+      "id": "63e9ee62",
+      "prompt": "canon ae-1",
+      "label": "canon ae-1"
+    },
+    {
+      "id": "dc362f3e",
+      "prompt": "nikon fm2",
+      "label": "nikon fm2"
+    }
+  ]
+}

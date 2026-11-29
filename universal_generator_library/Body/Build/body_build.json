@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "label": "Body build",
+  "type": "single",
+  "max": 0,
+  "order": 5,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "e95e1582",
+      "prompt": "slim build",
+      "label": "slim build"
+    },
+    {
+      "id": "1b6ae3e1",
+      "prompt": "athletic build",
+      "label": "athletic build"
+    },
+    {
+      "id": "9ecbf114",
+      "prompt": "muscular build",
+      "label": "muscular build"
+    },
+    {
+      "id": "3f172127",
+      "prompt": "average build",
+      "label": "average build"
+    },
+    {
+      "id": "650db516",
+      "prompt": "medium build",
+      "label": "medium build"
+    },
+    {
+      "id": "f67e4b81",
+      "prompt": "curvy build",
+      "label": "curvy build"
+    },
+    {
+      "id": "86bf245e",
+      "prompt": "stocky build",
+      "label": "stocky build"
+    },
+    {
+      "id": "5dd1281c",
+      "prompt": "petite build",
+      "label": "petite build"
+    },
+    {
+      "id": "6df65b3d",
+      "prompt": "tall and lanky build",
+      "label": "tall and lanky build"
+    },
+    {
+      "id": "91cfd0ae",
+      "prompt": "slender build",
+      "label": "slender build"
+    },
+    {
+      "id": "2725dbfd",
+      "prompt": "lean build",
+      "label": "lean build"
+    },
+    {
+      "id": "304c53f3",
+      "prompt": "fit build",
+      "label": "fit build"
+    },
+    {
+      "id": "515ad62c",
+      "prompt": "toned build",
+      "label": "toned build"
+    },
+    {
+      "id": "fbb1eb21",
+      "prompt": "broad-shouldered build",
+      "label": "broad-shouldered build"
+    },
+    {
+      "id": "c61f4b10",
+      "prompt": "heavy build",
+      "label": "heavy build"
+    },
+    {
+      "id": "4749cd74",
+      "prompt": "solid build",
+      "label": "solid build"
+    },
+    {
+      "id": "ecedc9e5",
+      "prompt": "robust build",
+      "label": "robust build"
+    },
+    {
+      "id": "26b76687",
+      "prompt": "compact build",
+      "label": "compact build"
+    },
+    {
+      "id": "5e02672f",
+      "prompt": "wiry build",
+      "label": "wiry build"
+    },
+    {
+      "id": "ab8db1f4",
+      "prompt": "lanky build",
+      "label": "lanky build"
+    },
+    {
+      "id": "3bcf6005",
+      "prompt": "ectomorph build",
+      "label": "ectomorph build"
+    },
+    {
+      "id": "2bca2a3e",
+      "prompt": "mesomorph build",
+      "label": "mesomorph build"
+    },
+    {
+      "id": "de560384",
+      "prompt": "endomorph build",
+      "label": "endomorph build"
+    }
+  ],
+  "traits": []
+}

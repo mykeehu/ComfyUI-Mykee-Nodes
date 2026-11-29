@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "label": "Heels and Dress Shoes",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/metals_and_hard_materials"
+  ],
+  "items": [
+    {
+      "id": "e1747778",
+      "prompt": "heels",
+      "label": "heels"
+    },
+    {
+      "id": "004f9a39",
+      "prompt": "high heels",
+      "label": "high heels"
+    },
+    {
+      "id": "46283dbf",
+      "prompt": "pumps",
+      "label": "pumps"
+    },
+    {
+      "id": "1975982f",
+      "prompt": "stiletto heels",
+      "label": "stiletto heels"
+    },
+    {
+      "id": "e109bbe0",
+      "prompt": "stilettos",
+      "label": "stilettos"
+    },
+    {
+      "id": "78ba3ec8",
+      "prompt": "kitten heels",
+      "label": "kitten heels"
+    },
+    {
+      "id": "34700fff",
+      "prompt": "block heels",
+      "label": "block heels"
+    },
+    {
+      "id": "a459f416",
+      "prompt": "chunky heels",
+      "label": "chunky heels"
+    },
+    {
+      "id": "0f344a00",
+      "prompt": "cone heels",
+      "label": "cone heels"
+    },
+    {
+      "id": "992b497f",
+      "prompt": "spool heels",
+      "label": "spool heels"
+    },
+    {
+      "id": "20ec539e",
+      "prompt": "wedge heels",
+      "label": "wedge heels"
+    },
+    {
+      "id": "db6fd653",
+      "prompt": "wedges",
+      "label": "wedges"
+    },
+    {
+      "id": "4cbfb11c",
+      "prompt": "platform heels",
+      "label": "platform heels"
+    },
+    {
+      "id": "d6caa76b",
+      "prompt": "sky-high heels",
+      "label": "sky-high heels"
+    },
+    {
+      "id": "df44a8a0",
+      "prompt": "slingback heels",
+      "label": "slingback heels"
+    },
+    {
+      "id": "671fae45",
+      "prompt": "d'orsay pumps",
+      "label": "d'orsay pumps"
+    },
+    {
+      "id": "5cac14ef",
+      "prompt": "peep-toe heels",
+      "label": "peep-toe heels"
+    },
+    {
+      "id": "dc0aaedf",
+      "prompt": "open-toe heels",
+      "label": "open-toe heels"
+    },
+    {
+      "id": "76772531",
+      "prompt": "closed-toe heels",
+      "label": "closed-toe heels"
+    },
+    {
+      "id": "e988a116",
+      "prompt": "mary janes",
+      "label": "mary janes"
+    },
+    {
+      "id": "a2eebecb",
+      "prompt": "t-strap heels",
+      "label": "t-strap heels"
+    },
+    {
+      "id": "9e2127b8",
+      "prompt": "ankle-strap heels",
+      "label": "ankle-strap heels"
+    },
+    {
+      "id": "3112963b",
+      "prompt": "lace-up heels",
+      "label": "lace-up heels"
+    },
+    {
+      "id": "2a8ddb1f",
+      "prompt": "strappy heels",
+      "label": "strappy heels"
+    },
+    {
+      "id": "0c398743",
+      "prompt": "dress shoes",
+      "label": "dress shoes"
+    },
+    {
+      "id": "fa75f643",
+      "prompt": "oxford shoes",
+      "label": "oxford shoes"
+    },
+    {
+      "id": "dc016a84",
+      "prompt": "brogues",
+      "label": "brogues"
+    },
+    {
+      "id": "6d68870e",
+      "prompt": "derby shoes",
+      "label": "derby shoes"
+    },
+    {
+      "id": "f2e4fadd",
+      "prompt": "monk strap shoes",
+      "label": "monk strap shoes"
+    },
+    {
+      "id": "9d597ffd",
+      "prompt": "loafers",
+      "label": "loafers"
+    },
+    {
+      "id": "08c8d74b",
+      "prompt": "penny loafers",
+      "label": "penny loafers"
+    },
+    {
+      "id": "8197f6db",
+      "prompt": "tassel loafers",
+      "label": "tassel loafers"
+    },
+    {
+      "id": "ccbb2ed8",
+      "prompt": "horsebit loafers",
+      "label": "horsebit loafers"
+    },
+    {
+      "id": "00350824",
+      "prompt": "dress loafers",
+      "label": "dress loafers"
+    },
+    {
+      "id": "84927f93",
+      "prompt": "boat shoes",
+      "label": "boat shoes"
+    },
+    {
+      "id": "76fe3cb0",
+      "prompt": "driving shoes",
+      "label": "driving shoes"
+    },
+    {
+      "id": "e7bca533",
+      "prompt": "moccasins",
+      "label": "moccasins"
+    }
+  ]
+}

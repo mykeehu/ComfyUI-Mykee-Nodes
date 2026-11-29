@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "label": "Fabrics and Textiles",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "d51687bd",
+      "prompt": "cotton",
+      "label": "cotton"
+    },
+    {
+      "id": "99f970c2",
+      "prompt": "linen",
+      "label": "linen"
+    },
+    {
+      "id": "3ae926d3",
+      "prompt": "silk",
+      "label": "silk"
+    },
+    {
+      "id": "24b22c58",
+      "prompt": "satin",
+      "label": "satin"
+    },
+    {
+      "id": "205d9133",
+      "prompt": "velvet",
+      "label": "velvet"
+    },
+    {
+      "id": "d4dac00e",
+      "prompt": "crushed velvet",
+      "label": "crushed velvet"
+    },
+    {
+      "id": "ad5a1f15",
+      "prompt": "chiffon",
+      "label": "chiffon"
+    },
+    {
+      "id": "7bc531b2",
+      "prompt": "organza",
+      "label": "organza"
+    },
+    {
+      "id": "36a1ec8d",
+      "prompt": "tulle",
+      "label": "tulle"
+    },
+    {
+      "id": "895b2141",
+      "prompt": "lace",
+      "label": "lace"
+    },
+    {
+      "id": "605aa237",
+      "prompt": "mesh",
+      "label": "mesh"
+    },
+    {
+      "id": "92c15c74",
+      "prompt": "fishnet",
+      "label": "fishnet"
+    },
+    {
+      "id": "a4e389fc",
+      "prompt": "denim",
+      "label": "denim"
+    },
+    {
+      "id": "50f9ab59",
+      "prompt": "raw denim",
+      "label": "raw denim"
+    },
+    {
+      "id": "c113f169",
+      "prompt": "distressed denim",
+      "label": "distressed denim"
+    },
+    {
+      "id": "9d634841",
+      "prompt": "wool",
+      "label": "wool"
+    },
+    {
+      "id": "b387bc92",
+      "prompt": "cashmere",
+      "label": "cashmere"
+    },
+    {
+      "id": "f628bbed",
+      "prompt": "fleece",
+      "label": "fleece"
+    },
+    {
+      "id": "a009cb58",
+      "prompt": "flannel",
+      "label": "flannel"
+    },
+    {
+      "id": "3473c4ed",
+      "prompt": "tweed",
+      "label": "tweed"
+    },
+    {
+      "id": "10401167",
+      "prompt": "corduroy",
+      "label": "corduroy"
+    },
+    {
+      "id": "81b2dc82",
+      "prompt": "knit",
+      "label": "knit"
+    },
+    {
+      "id": "cc474d5b",
+      "prompt": "ribbed knit",
+      "label": "ribbed knit"
+    },
+    {
+      "id": "9a7144d6",
+      "prompt": "chunky knit",
+      "label": "chunky knit"
+    },
+    {
+      "id": "56ba4769",
+      "prompt": "crochet",
+      "label": "crochet"
+    },
+    {
+      "id": "a7417049",
+      "prompt": "jersey",
+      "label": "jersey"
+    },
+    {
+      "id": "8b48f6c1",
+      "prompt": "spandex",
+      "label": "spandex"
+    },
+    {
+      "id": "e88acd23",
+      "prompt": "lycra",
+      "label": "lycra"
+    },
+    {
+      "id": "8f12106c",
+      "prompt": "polyester",
+      "label": "polyester"
+    },
+    {
+      "id": "9dae2609",
+      "prompt": "nylon",
+      "label": "nylon"
+    },
+    {
+      "id": "00be6f77",
+      "prompt": "rayon",
+      "label": "rayon"
+    },
+    {
+      "id": "2c7afc30",
+      "prompt": "viscose",
+      "label": "viscose"
+    },
+    {
+      "id": "943e98c6",
+      "prompt": "brocade",
+      "label": "brocade"
+    },
+    {
+      "id": "22bf66cd",
+      "prompt": "damask",
+      "label": "damask"
+    },
+    {
+      "id": "f8f2b555",
+      "prompt": "jacquard",
+      "label": "jacquard"
+    },
+    {
+      "id": "8c723273",
+      "prompt": "taffeta",
+      "label": "taffeta"
+    },
+    {
+      "id": "b9060b1f",
+      "prompt": "muslin",
+      "label": "muslin"
+    },
+    {
+      "id": "c8037645",
+      "prompt": "chambray",
+      "label": "chambray"
+    },
+    {
+      "id": "3bae78ac",
+      "prompt": "felt",
+      "label": "felt"
+    },
+    {
+      "id": "b365d5a6",
+      "prompt": "terry cloth",
+      "label": "terry cloth"
+    }
+  ]
+}

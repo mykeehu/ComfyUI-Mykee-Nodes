@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "label": "Swimwear and Beachwear",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "f66f80b9",
+      "prompt": "swimsuit",
+      "label": "swimsuit"
+    },
+    {
+      "id": "070ce052",
+      "prompt": "bikini",
+      "label": "bikini"
+    },
+    {
+      "id": "f3512a6e",
+      "prompt": "two-piece bikini",
+      "label": "two-piece bikini"
+    },
+    {
+      "id": "f7f48db6",
+      "prompt": "triangle bikini",
+      "label": "triangle bikini"
+    },
+    {
+      "id": "2f954b3b",
+      "prompt": "string bikini",
+      "label": "string bikini"
+    },
+    {
+      "id": "4dc9fd32",
+      "prompt": "bandeau bikini",
+      "label": "bandeau bikini"
+    },
+    {
+      "id": "a3cd5c81",
+      "prompt": "halter bikini",
+      "label": "halter bikini"
+    },
+    {
+      "id": "ec7962d7",
+      "prompt": "underwire bikini",
+      "label": "underwire bikini"
+    },
+    {
+      "id": "c8adec2c",
+      "prompt": "high-waisted bikini",
+      "label": "high-waisted bikini"
+    },
+    {
+      "id": "cab9caef",
+      "prompt": "cheeky bikini",
+      "label": "cheeky bikini"
+    },
+    {
+      "id": "44ebe42f",
+      "prompt": "thong bikini",
+      "label": "thong bikini"
+    },
+    {
+      "id": "45793913",
+      "prompt": "micro bikini",
+      "label": "micro bikini"
+    },
+    {
+      "id": "6ef6351a",
+      "prompt": "brazilian bikini",
+      "label": "brazilian bikini"
+    },
+    {
+      "id": "06e1c3dd",
+      "prompt": "sporty bikini",
+      "label": "sporty bikini"
+    },
+    {
+      "id": "c0dc1d73",
+      "prompt": "one-piece swimsuit",
+      "label": "one-piece swimsuit"
+    },
+    {
+      "id": "78e263ad",
+      "prompt": "monokini",
+      "label": "monokini"
+    },
+    {
+      "id": "012e9cdc",
+      "prompt": "cutout swimsuit",
+      "label": "cutout swimsuit"
+    },
+    {
+      "id": "fe7f2f87",
+      "prompt": "high-cut swimsuit",
+      "label": "high-cut swimsuit"
+    },
+    {
+      "id": "b2144bfe",
+      "prompt": "plunge swimsuit",
+      "label": "plunge swimsuit"
+    },
+    {
+      "id": "cac013b6",
+      "prompt": "strapless swimsuit",
+      "label": "strapless swimsuit"
+    },
+    {
+      "id": "97e2a40c",
+      "prompt": "rash guard",
+      "label": "rash guard"
+    },
+    {
+      "id": "94c37257",
+      "prompt": "swim trunks",
+      "label": "swim trunks"
+    },
+    {
+      "id": "2e73071d",
+      "prompt": "boardshorts",
+      "label": "boardshorts"
+    },
+    {
+      "id": "5b845496",
+      "prompt": "swim briefs",
+      "label": "swim briefs"
+    },
+    {
+      "id": "c300bb40",
+      "prompt": "speedo",
+      "label": "speedo"
+    },
+    {
+      "id": "3b30f3ef",
+      "prompt": "sarong",
+      "label": "sarong"
+    },
+    {
+      "id": "3ff09b4a",
+      "prompt": "pareo",
+      "label": "pareo"
+    },
+    {
+      "id": "dc3c09c9",
+      "prompt": "beach cover-up",
+      "label": "beach cover-up"
+    },
+    {
+      "id": "58461f08",
+      "prompt": "kaftan",
+      "label": "kaftan"
+    }
+  ]
+}

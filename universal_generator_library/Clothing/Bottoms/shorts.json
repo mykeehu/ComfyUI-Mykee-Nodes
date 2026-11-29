@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "label": "Shorts",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "d78e848b",
+      "prompt": "shorts",
+      "label": "shorts"
+    },
+    {
+      "id": "2a98b413",
+      "prompt": "denim shorts",
+      "label": "denim shorts"
+    },
+    {
+      "id": "fb280570",
+      "prompt": "jean shorts",
+      "label": "jean shorts"
+    },
+    {
+      "id": "caf9d9dd",
+      "prompt": "cut-off shorts",
+      "label": "cut-off shorts"
+    },
+    {
+      "id": "53108627",
+      "prompt": "high-waisted shorts",
+      "label": "high-waisted shorts"
+    },
+    {
+      "id": "38580784",
+      "prompt": "low-rise shorts",
+      "label": "low-rise shorts"
+    },
+    {
+      "id": "9bf1cd9b",
+      "prompt": "booty shorts",
+      "label": "booty shorts"
+    },
+    {
+      "id": "eca7a2c2",
+      "prompt": "short shorts",
+      "label": "short shorts"
+    },
+    {
+      "id": "fb64641d",
+      "prompt": "dolphin shorts",
+      "label": "dolphin shorts"
+    },
+    {
+      "id": "bb67f4b2",
+      "prompt": "bermuda shorts",
+      "label": "bermuda shorts"
+    },
+    {
+      "id": "5e748917",
+      "prompt": "cargo shorts",
+      "label": "cargo shorts"
+    },
+    {
+      "id": "38219960",
+      "prompt": "chino shorts",
+      "label": "chino shorts"
+    },
+    {
+      "id": "a0c98492",
+      "prompt": "tailored shorts",
+      "label": "tailored shorts"
+    },
+    {
+      "id": "e91103e9",
+      "prompt": "pleated shorts",
+      "label": "pleated shorts"
+    },
+    {
+      "id": "18d74280",
+      "prompt": "sweatshorts",
+      "label": "sweatshorts"
+    },
+    {
+      "id": "0103cbe0",
+      "prompt": "athletic shorts",
+      "label": "athletic shorts"
+    },
+    {
+      "id": "a11c8784",
+      "prompt": "running shorts",
+      "label": "running shorts"
+    },
+    {
+      "id": "f84c73a3",
+      "prompt": "basketball shorts",
+      "label": "basketball shorts"
+    },
+    {
+      "id": "9293e383",
+      "prompt": "boardshorts",
+      "label": "boardshorts"
+    },
+    {
+      "id": "dfefe7f6",
+      "prompt": "leather shorts",
+      "label": "leather shorts"
+    },
+    {
+      "id": "f6c237e6",
+      "prompt": "linen shorts",
+      "label": "linen shorts"
+    },
+    {
+      "id": "57c11bfb",
+      "prompt": "skort",
+      "label": "skort"
+    }
+  ]
+}

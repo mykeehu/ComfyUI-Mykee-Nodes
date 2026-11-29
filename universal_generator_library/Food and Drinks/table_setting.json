@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "label": "Table Setting",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "f7dda93d",
+      "prompt": "candlelit dinner table",
+      "label": "candlelit dinner table"
+    },
+    {
+      "id": "a25e10b2",
+      "prompt": "romantic table for two",
+      "label": "romantic table for two"
+    },
+    {
+      "id": "a4f596c0",
+      "prompt": "elegant table setting",
+      "label": "elegant table setting"
+    },
+    {
+      "id": "7b622751",
+      "prompt": "formal dinner setting",
+      "label": "formal dinner setting"
+    },
+    {
+      "id": "79297d73",
+      "prompt": "banquet table",
+      "label": "banquet table"
+    },
+    {
+      "id": "58e115f7",
+      "prompt": "feast table",
+      "label": "feast table"
+    },
+    {
+      "id": "647afac0",
+      "prompt": "set dining table",
+      "label": "set dining table"
+    },
+    {
+      "id": "22a521cb",
+      "prompt": "breakfast table",
+      "label": "breakfast table"
+    },
+    {
+      "id": "5e8c86dd",
+      "prompt": "breakfast in bed tray",
+      "label": "breakfast in bed tray"
+    },
+    {
+      "id": "a0bc75cd",
+      "prompt": "brunch spread",
+      "label": "brunch spread"
+    },
+    {
+      "id": "f2718e5b",
+      "prompt": "buffet spread",
+      "label": "buffet spread"
+    },
+    {
+      "id": "2770882c",
+      "prompt": "picnic blanket",
+      "label": "picnic blanket"
+    },
+    {
+      "id": "e7d0241d",
+      "prompt": "picnic basket",
+      "label": "picnic basket"
+    },
+    {
+      "id": "d880226c",
+      "prompt": "garden party table",
+      "label": "garden party table"
+    },
+    {
+      "id": "e13a959d",
+      "prompt": "outdoor café table",
+      "label": "outdoor café table"
+    },
+    {
+      "id": "0e9a2fb7",
+      "prompt": "bistro table",
+      "label": "bistro table"
+    },
+    {
+      "id": "d405f4cf",
+      "prompt": "bar counter",
+      "label": "bar counter"
+    },
+    {
+      "id": "426e5076",
+      "prompt": "kitchen counter",
+      "label": "kitchen counter"
+    },
+    {
+      "id": "d92d4c5d",
+      "prompt": "kitchen table",
+      "label": "kitchen table"
+    },
+    {
+      "id": "029aa449",
+      "prompt": "coffee table spread",
+      "label": "coffee table spread"
+    },
+    {
+      "id": "d90566e2",
+      "prompt": "tea party setting",
+      "label": "tea party setting"
+    },
+    {
+      "id": "b61d5eea",
+      "prompt": "afternoon tea set",
+      "label": "afternoon tea set"
+    },
+    {
+      "id": "1c3a2cce",
+      "prompt": "high tea tiers",
+      "label": "high tea tiers"
+    },
+    {
+      "id": "90c4dba7",
+      "prompt": "sushi bar counter",
+      "label": "sushi bar counter"
+    },
+    {
+      "id": "f02434a1",
+      "prompt": "restaurant table",
+      "label": "restaurant table"
+    },
+    {
+      "id": "d4f0dd48",
+      "prompt": "fine dining plating",
+      "label": "fine dining plating"
+    },
+    {
+      "id": "8f57098b",
+      "prompt": "rustic farmhouse table",
+      "label": "rustic farmhouse table"
+    },
+    {
+      "id": "c236b04b",
+      "prompt": "messy table after dinner",
+      "label": "messy table after dinner"
+    },
+    {
+      "id": "c72d5b0a",
+      "prompt": "empty plates",
+      "label": "empty plates"
+    },
+    {
+      "id": "ea747b5f",
+      "prompt": "half-eaten meal",
+      "label": "half-eaten meal"
+    },
+    {
+      "id": "55d30622",
+      "prompt": "birthday party table",
+      "label": "birthday party table"
+    },
+    {
+      "id": "8de30811",
+      "prompt": "holiday dinner table",
+      "label": "holiday dinner table"
+    },
+    {
+      "id": "67453e8e",
+      "prompt": "christmas dinner table",
+      "label": "christmas dinner table"
+    },
+    {
+      "id": "bc90bd63",
+      "prompt": "thanksgiving table",
+      "label": "thanksgiving table"
+    },
+    {
+      "id": "f131dfec",
+      "prompt": "wedding banquet",
+      "label": "wedding banquet"
+    },
+    {
+      "id": "e5c1616e",
+      "prompt": "room service cart",
+      "label": "room service cart"
+    },
+    {
+      "id": "0a80c108",
+      "prompt": "barbecue grill",
+      "label": "barbecue grill"
+    },
+    {
+      "id": "16eb271c",
+      "prompt": "campfire cooking",
+      "label": "campfire cooking"
+    },
+    {
+      "id": "561088bb",
+      "prompt": "food truck counter",
+      "label": "food truck counter"
+    },
+    {
+      "id": "2f7be05c",
+      "prompt": "street food stall",
+      "label": "street food stall"
+    },
+    {
+      "id": "1da76815",
+      "prompt": "fast food tray",
+      "label": "fast food tray"
+    },
+    {
+      "id": "9c54ed7b",
+      "prompt": "lunch box",
+      "label": "lunch box"
+    },
+    {
+      "id": "9069a2dc",
+      "prompt": "bento box",
+      "label": "bento box"
+    },
+    {
+      "id": "2b5703d3",
+      "prompt": "takeout boxes",
+      "label": "takeout boxes"
+    },
+    {
+      "id": "4cec6f9f",
+      "prompt": "pizza boxes on the floor",
+      "label": "pizza boxes on the floor"
+    }
+  ]
+}

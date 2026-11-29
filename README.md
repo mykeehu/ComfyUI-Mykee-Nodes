@@ -27,6 +27,27 @@ and use the following command to install them as needed:
 pip install -r requirements.txt
 ```
 
+### Updating the Universal Generator library (optional)
+
+The first time **Mykee Universal Generator** is used, its starter library is
+copied from `ComfyUI/custom_nodes/ComfyUI-Mykee-Nodes/universal_generator_library/`
+to `ComfyUI/user/default/Mykee Universal Generator/library/`. From then on
+that folder is yours, and updating the node pack never overwrites it - so
+your own lists and edits are safe.
+
+If a new version of the pack brings new or extended lists and you want them,
+copy them over by hand:
+
+- **Only the new lists**: copy the new category folders / `.json` files from
+  `universal_generator_library/` into your `library/` folder, and skip the
+  files you already have (otherwise your own changes to them are lost).
+- **The complete new library**: close ComfyUI, rename your `library/` folder
+  (e.g. to `library_old`) as a backup, and start ComfyUI - the node copies
+  the new starter library again on first use.
+
+Then press ⟳ in the node's library window (or reopen it). Your saved recipes
+(`recipes/`) are not affected either way.
+
 ## Documentation
 
 Every node has its own page with a screenshot, inputs/outputs and notes in the
@@ -122,7 +143,7 @@ The Mykee Universal Edit node (training-free edit and reference composition with
 | [Mykee Prompt Advanced](documents/prompt-advanced.md) | LLM chat/instruction node with editable system prompt and optional image input. |
 | [Mykee Prompt Advanced - Prompt Modifier](documents/prompt-modifier.md) | Rewrites only the details an edit instruction addresses. |
 | [Mykee Prompt Advanced Ultimate](documents/prompt-advanced-ultimate.md) | Two-stage version: describe first, then answer/edit from the text. |
-| [Mykee Universal Generator](documents/universal-generator.md) | Builds a prompt from a library of attribute lists (JSON files in category folders): pick, randomize, edit, save recipes; tag list or LLM-written description. |
+| [Mykee Universal Generator](documents/universal-generator.md) | Builds a prompt from a library of attribute lists (JSON files in category folders): pick, randomize, edit, save recipes; persons per tab; tag list, LLM-written image prompt or roleplay character card. |
 | [Mykee JSON Captioner](documents/json-captioner.md) | Captions images as MOSS-Image layout JSON (bounding boxes) or plain captions. |
 | [Mykee JSON BBOX Resizer](documents/json-bbox-resizer.md) | Re-maps the boxes of a MOSS layout JSON from one canvas size to another. |
 | [Mykee Text Switch/Batch](documents/text-switch-batch.md) | Up to 49 text fields with switch or batch output. |

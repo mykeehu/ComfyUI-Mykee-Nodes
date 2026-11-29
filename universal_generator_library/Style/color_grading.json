@@ -5,6 +5,10 @@
   "max": 0,
   "order": 92,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "7b851135",
@@ -45,6 +49,286 @@
       "id": "dc45d0fa",
       "prompt": "vintage faded colors",
       "label": "vintage faded colors"
+    },
+    {
+      "id": "0aac80a2",
+      "prompt": "warm tones",
+      "label": "warm tones"
+    },
+    {
+      "id": "5214af01",
+      "prompt": "cool tones",
+      "label": "cool tones"
+    },
+    {
+      "id": "0fae08da",
+      "prompt": "neutral tones",
+      "label": "neutral tones"
+    },
+    {
+      "id": "e9ade18e",
+      "prompt": "pastel tones",
+      "label": "pastel tones"
+    },
+    {
+      "id": "ff0b523d",
+      "prompt": "muted colors",
+      "label": "muted colors"
+    },
+    {
+      "id": "d1fa24e8",
+      "prompt": "desaturated colors",
+      "label": "desaturated colors"
+    },
+    {
+      "id": "95f6f63d",
+      "prompt": "vibrant colors",
+      "label": "vibrant colors"
+    },
+    {
+      "id": "249122a3",
+      "prompt": "saturated colors",
+      "label": "saturated colors"
+    },
+    {
+      "id": "71155af0",
+      "prompt": "high saturation",
+      "label": "high saturation"
+    },
+    {
+      "id": "ecc28c99",
+      "prompt": "low saturation",
+      "label": "low saturation"
+    },
+    {
+      "id": "f28141a3",
+      "prompt": "monochromatic",
+      "label": "monochromatic"
+    },
+    {
+      "id": "c0ab68f5",
+      "prompt": "grayscale",
+      "label": "grayscale"
+    },
+    {
+      "id": "45de72ce",
+      "prompt": "sepia tone",
+      "label": "sepia tone"
+    },
+    {
+      "id": "c52a0fa1",
+      "prompt": "duotone",
+      "label": "duotone"
+    },
+    {
+      "id": "0b548833",
+      "prompt": "tritone",
+      "label": "tritone"
+    },
+    {
+      "id": "55ac1e9d",
+      "prompt": "split toning",
+      "label": "split toning"
+    },
+    {
+      "id": "dd6aff88",
+      "prompt": "teal and orange",
+      "label": "teal and orange"
+    },
+    {
+      "id": "323714f7",
+      "prompt": "cinematic color grading",
+      "label": "cinematic color grading"
+    },
+    {
+      "id": "63456834",
+      "prompt": "film color grading",
+      "label": "film color grading"
+    },
+    {
+      "id": "a185a8eb",
+      "prompt": "vintage color grading",
+      "label": "vintage color grading"
+    },
+    {
+      "id": "2acd8942",
+      "prompt": "retro color palette",
+      "label": "retro color palette"
+    },
+    {
+      "id": "47784e14",
+      "prompt": "faded colors",
+      "label": "faded colors"
+    },
+    {
+      "id": "427a7faf",
+      "prompt": "washed-out colors",
+      "label": "washed-out colors"
+    },
+    {
+      "id": "94a0d5b2",
+      "prompt": "milky blacks",
+      "label": "milky blacks"
+    },
+    {
+      "id": "d69a7f48",
+      "prompt": "crushed blacks",
+      "label": "crushed blacks"
+    },
+    {
+      "id": "459bb7e9",
+      "prompt": "low contrast",
+      "label": "low contrast"
+    },
+    {
+      "id": "f660673e",
+      "prompt": "soft contrast",
+      "label": "soft contrast"
+    },
+    {
+      "id": "02408c69",
+      "prompt": "punchy contrast",
+      "label": "punchy contrast"
+    },
+    {
+      "id": "ca6d43b0",
+      "prompt": "earthy tones",
+      "label": "earthy tones"
+    },
+    {
+      "id": "d172b033",
+      "prompt": "true-to-life colors",
+      "label": "true-to-life colors"
+    },
+    {
+      "id": "93596f25",
+      "prompt": "neon color palette",
+      "label": "neon color palette"
+    },
+    {
+      "id": "ebb53dfa",
+      "prompt": "cyberpunk color palette",
+      "label": "cyberpunk color palette"
+    },
+    {
+      "id": "a3ccd0b4",
+      "prompt": "synthwave color palette",
+      "label": "synthwave color palette"
+    },
+    {
+      "id": "efd063e8",
+      "prompt": "vaporwave color palette",
+      "label": "vaporwave color palette"
+    },
+    {
+      "id": "985e9aa6",
+      "prompt": "moody color palette",
+      "label": "moody color palette"
+    },
+    {
+      "id": "ea507292",
+      "prompt": "dark and moody",
+      "label": "dark and moody"
+    },
+    {
+      "id": "34a59062",
+      "prompt": "airy and bright",
+      "label": "airy and bright"
+    },
+    {
+      "id": "21026b9f",
+      "prompt": "creamy tones",
+      "label": "creamy tones"
+    },
+    {
+      "id": "c4012601",
+      "prompt": "golden tones",
+      "label": "golden tones"
+    },
+    {
+      "id": "dbd2c6d0",
+      "prompt": "amber tones",
+      "label": "amber tones"
+    },
+    {
+      "id": "b0945b8b",
+      "prompt": "honey tones",
+      "label": "honey tones"
+    },
+    {
+      "id": "8a3ed670",
+      "prompt": "emerald tones",
+      "label": "emerald tones"
+    },
+    {
+      "id": "8edfd47b",
+      "prompt": "cyan tint",
+      "label": "cyan tint"
+    },
+    {
+      "id": "f0406914",
+      "prompt": "magenta tint",
+      "label": "magenta tint"
+    },
+    {
+      "id": "e935fa88",
+      "prompt": "greenish tint",
+      "label": "greenish tint"
+    },
+    {
+      "id": "7119b32e",
+      "prompt": "warm highlights",
+      "label": "warm highlights"
+    },
+    {
+      "id": "e20fb65a",
+      "prompt": "cool shadows",
+      "label": "cool shadows"
+    },
+    {
+      "id": "8adf4c14",
+      "prompt": "bleach bypass",
+      "label": "bleach bypass"
+    },
+    {
+      "id": "8e3adf0c",
+      "prompt": "cross-processed colors",
+      "label": "cross-processed colors"
+    },
+    {
+      "id": "608fb4c4",
+      "prompt": "technicolor",
+      "label": "technicolor"
+    },
+    {
+      "id": "28ddaa83",
+      "prompt": "kodachrome colors",
+      "label": "kodachrome colors"
+    },
+    {
+      "id": "60264ea4",
+      "prompt": "agfacolor",
+      "label": "agfacolor"
+    },
+    {
+      "id": "bf241f70",
+      "prompt": "hdr color",
+      "label": "hdr color"
+    },
+    {
+      "id": "c5216507",
+      "prompt": "iridescent tones",
+      "label": "iridescent tones"
+    },
+    {
+      "id": "7e6dd921",
+      "prompt": "metallic tones",
+      "label": "metallic tones"
+    },
+    {
+      "id": "133c994b",
+      "prompt": "luminous colors",
+      "label": "luminous colors"
     }
   ]
 }

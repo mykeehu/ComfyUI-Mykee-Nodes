@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "label": "Shirts and Blouses",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Clothing/Garment Properties/sleeve_lengths_and_cuts",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "3d913560",
+      "prompt": "shirt",
+      "label": "shirt"
+    },
+    {
+      "id": "6d64c96b",
+      "prompt": "button-down shirt",
+      "label": "button-down shirt"
+    },
+    {
+      "id": "28797cc9",
+      "prompt": "button-up shirt",
+      "label": "button-up shirt"
+    },
+    {
+      "id": "d53a3a01",
+      "prompt": "dress shirt",
+      "label": "dress shirt"
+    },
+    {
+      "id": "52d25079",
+      "prompt": "oxford shirt",
+      "label": "oxford shirt"
+    },
+    {
+      "id": "4bea3aae",
+      "prompt": "flannel shirt",
+      "label": "flannel shirt"
+    },
+    {
+      "id": "25e8220e",
+      "prompt": "plaid shirt",
+      "label": "plaid shirt"
+    },
+    {
+      "id": "4ab53975",
+      "prompt": "denim shirt",
+      "label": "denim shirt"
+    },
+    {
+      "id": "445487ee",
+      "prompt": "chambray shirt",
+      "label": "chambray shirt"
+    },
+    {
+      "id": "46ae1300",
+      "prompt": "oversized shirt",
+      "label": "oversized shirt"
+    },
+    {
+      "id": "04d43243",
+      "prompt": "cropped shirt",
+      "label": "cropped shirt"
+    },
+    {
+      "id": "fa1867e7",
+      "prompt": "blouse",
+      "label": "blouse"
+    },
+    {
+      "id": "36a0fd5f",
+      "prompt": "silk blouse",
+      "label": "silk blouse"
+    },
+    {
+      "id": "8226da63",
+      "prompt": "satin blouse",
+      "label": "satin blouse"
+    },
+    {
+      "id": "66ca8deb",
+      "prompt": "chiffon blouse",
+      "label": "chiffon blouse"
+    },
+    {
+      "id": "20a5a3e9",
+      "prompt": "ruffle blouse",
+      "label": "ruffle blouse"
+    },
+    {
+      "id": "a2dcb283",
+      "prompt": "pussy-bow blouse",
+      "label": "pussy-bow blouse"
+    },
+    {
+      "id": "0b91c0d3",
+      "prompt": "peasant blouse",
+      "label": "peasant blouse"
+    },
+    {
+      "id": "6a8594e4",
+      "prompt": "tunic",
+      "label": "tunic"
+    }
+  ]
+}

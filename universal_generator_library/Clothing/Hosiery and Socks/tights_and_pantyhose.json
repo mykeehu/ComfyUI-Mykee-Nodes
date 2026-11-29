@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "label": "Tights and Pantyhose",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials"
+  ],
+  "items": [
+    {
+      "id": "6913f002",
+      "prompt": "pantyhose",
+      "label": "pantyhose"
+    },
+    {
+      "id": "abc6bd3a",
+      "prompt": "tights",
+      "label": "tights"
+    },
+    {
+      "id": "144b079a",
+      "prompt": "sheer pantyhose",
+      "label": "sheer pantyhose"
+    },
+    {
+      "id": "bc67c4f6",
+      "prompt": "sheer tights",
+      "label": "sheer tights"
+    },
+    {
+      "id": "682a817c",
+      "prompt": "opaque tights",
+      "label": "opaque tights"
+    },
+    {
+      "id": "065e3b1d",
+      "prompt": "semi-opaque tights",
+      "label": "semi-opaque tights"
+    },
+    {
+      "id": "a7f21448",
+      "prompt": "control-top tights",
+      "label": "control-top tights"
+    },
+    {
+      "id": "462cedaa",
+      "prompt": "glossy tights",
+      "label": "glossy tights"
+    },
+    {
+      "id": "c6dc06bc",
+      "prompt": "shiny pantyhose",
+      "label": "shiny pantyhose"
+    },
+    {
+      "id": "4634f0e3",
+      "prompt": "matte tights",
+      "label": "matte tights"
+    },
+    {
+      "id": "dd4050e2",
+      "prompt": "fishnet tights",
+      "label": "fishnet tights"
+    },
+    {
+      "id": "1b16914b",
+      "prompt": "micro-fishnet tights",
+      "label": "micro-fishnet tights"
+    },
+    {
+      "id": "533c480b",
+      "prompt": "patterned tights",
+      "label": "patterned tights"
+    },
+    {
+      "id": "b34f18bc",
+      "prompt": "lace tights",
+      "label": "lace tights"
+    },
+    {
+      "id": "42ce7276",
+      "prompt": "polka-dot tights",
+      "label": "polka-dot tights"
+    },
+    {
+      "id": "669eff5d",
+      "prompt": "seamed tights",
+      "label": "seamed tights"
+    },
+    {
+      "id": "4d23670b",
+      "prompt": "back-seam pantyhose",
+      "label": "back-seam pantyhose"
+    },
+    {
+      "id": "5bf5a9b3",
+      "prompt": "ribbed tights",
+      "label": "ribbed tights"
+    },
+    {
+      "id": "6f35a903",
+      "prompt": "cable-knit tights",
+      "label": "cable-knit tights"
+    },
+    {
+      "id": "1eedcb3d",
+      "prompt": "fleece-lined tights",
+      "label": "fleece-lined tights"
+    },
+    {
+      "id": "9a1bdde1",
+      "prompt": "footless tights",
+      "label": "footless tights"
+    },
+    {
+      "id": "63b2b872",
+      "prompt": "stirrup tights",
+      "label": "stirrup tights"
+    },
+    {
+      "id": "52951823",
+      "prompt": "crotchless pantyhose",
+      "label": "crotchless pantyhose"
+    },
+    {
+      "id": "eac080ea",
+      "prompt": "ripped tights",
+      "label": "ripped tights"
+    },
+    {
+      "id": "c523f5d0",
+      "prompt": "torn pantyhose",
+      "label": "torn pantyhose"
+    }
+  ]
+}

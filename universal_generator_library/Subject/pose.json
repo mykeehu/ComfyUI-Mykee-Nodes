@@ -5,6 +5,10 @@
   "max": 0,
   "order": 2,
   "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "b01afbb2",
@@ -15,11 +19,6 @@
       "id": "fe60e4d4",
       "prompt": "sitting",
       "label": "sitting"
-    },
-    {
-      "id": "206a0e94",
-      "prompt": "walking",
-      "label": "walking"
     },
     {
       "id": "440755ed",
@@ -42,9 +41,289 @@
       "label": "crouching"
     },
     {
-      "id": "586671a8",
-      "prompt": "running",
-      "label": "running"
+      "id": "8fdb3dfc",
+      "prompt": "standing straight",
+      "label": "standing straight"
+    },
+    {
+      "id": "c255a479",
+      "prompt": "standing contrapposto",
+      "label": "standing contrapposto"
+    },
+    {
+      "id": "c677e541",
+      "prompt": "leaning against wall",
+      "label": "leaning against wall"
+    },
+    {
+      "id": "894ad32b",
+      "prompt": "leaning forward",
+      "label": "leaning forward"
+    },
+    {
+      "id": "84bd2c42",
+      "prompt": "leaning back",
+      "label": "leaning back"
+    },
+    {
+      "id": "846deee1",
+      "prompt": "slouching",
+      "label": "slouching"
+    },
+    {
+      "id": "e5642c4f",
+      "prompt": "hunched over",
+      "label": "hunched over"
+    },
+    {
+      "id": "f8880a79",
+      "prompt": "sitting upright",
+      "label": "sitting upright"
+    },
+    {
+      "id": "80695679",
+      "prompt": "sitting cross-legged",
+      "label": "sitting cross-legged"
+    },
+    {
+      "id": "1e7212bf",
+      "prompt": "sitting on floor",
+      "label": "sitting on floor"
+    },
+    {
+      "id": "202a4ef2",
+      "prompt": "sitting on chair",
+      "label": "sitting on chair"
+    },
+    {
+      "id": "f2fd328f",
+      "prompt": "sitting on edge of bed",
+      "label": "sitting on edge of bed"
+    },
+    {
+      "id": "6ee6c691",
+      "prompt": "sitting on stairs",
+      "label": "sitting on stairs"
+    },
+    {
+      "id": "2104e2c5",
+      "prompt": "perched",
+      "label": "perched"
+    },
+    {
+      "id": "34ff94d7",
+      "prompt": "lounging",
+      "label": "lounging"
+    },
+    {
+      "id": "98622d2e",
+      "prompt": "reclining",
+      "label": "reclining"
+    },
+    {
+      "id": "539a317b",
+      "prompt": "sprawled",
+      "label": "sprawled"
+    },
+    {
+      "id": "e3d88fd5",
+      "prompt": "lying on back",
+      "label": "lying on back"
+    },
+    {
+      "id": "2b89bf3d",
+      "prompt": "supine",
+      "label": "supine"
+    },
+    {
+      "id": "193f6794",
+      "prompt": "lying on stomach",
+      "label": "lying on stomach"
+    },
+    {
+      "id": "7f4c80d6",
+      "prompt": "prone",
+      "label": "prone"
+    },
+    {
+      "id": "b71b935e",
+      "prompt": "lying on side",
+      "label": "lying on side"
+    },
+    {
+      "id": "202b9ff0",
+      "prompt": "curled up",
+      "label": "curled up"
+    },
+    {
+      "id": "644ce676",
+      "prompt": "fetal position",
+      "label": "fetal position"
+    },
+    {
+      "id": "2b887229",
+      "prompt": "kneeling on one knee",
+      "label": "kneeling on one knee"
+    },
+    {
+      "id": "bd96574d",
+      "prompt": "on all fours",
+      "label": "on all fours"
+    },
+    {
+      "id": "7028cd3e",
+      "prompt": "crawling",
+      "label": "crawling"
+    },
+    {
+      "id": "19c6fccb",
+      "prompt": "squatting",
+      "label": "squatting"
+    },
+    {
+      "id": "789b5247",
+      "prompt": "tiptoeing",
+      "label": "tiptoeing"
+    },
+    {
+      "id": "12bdc58a",
+      "prompt": "walking toward camera",
+      "label": "walking toward camera"
+    },
+    {
+      "id": "a256718a",
+      "prompt": "walking away",
+      "label": "walking away"
+    },
+    {
+      "id": "90218368",
+      "prompt": "striding",
+      "label": "striding"
+    },
+    {
+      "id": "d0e17522",
+      "prompt": "jumping",
+      "label": "jumping"
+    },
+    {
+      "id": "ce45612e",
+      "prompt": "mid-air",
+      "label": "mid-air"
+    },
+    {
+      "id": "872c1d3d",
+      "prompt": "leaping",
+      "label": "leaping"
+    },
+    {
+      "id": "1fb2cb27",
+      "prompt": "floating",
+      "label": "floating"
+    },
+    {
+      "id": "d47c96ed",
+      "prompt": "levitating",
+      "label": "levitating"
+    },
+    {
+      "id": "063c3cd4",
+      "prompt": "falling",
+      "label": "falling"
+    },
+    {
+      "id": "5024f295",
+      "prompt": "twirling",
+      "label": "twirling"
+    },
+    {
+      "id": "e5046467",
+      "prompt": "spinning",
+      "label": "spinning"
+    },
+    {
+      "id": "fa5c7a06",
+      "prompt": "stretching",
+      "label": "stretching"
+    },
+    {
+      "id": "2d5b7ff4",
+      "prompt": "arching back",
+      "label": "arching back"
+    },
+    {
+      "id": "29ecf251",
+      "prompt": "bending over",
+      "label": "bending over"
+    },
+    {
+      "id": "fc2f78ec",
+      "prompt": "twisting torso",
+      "label": "twisting torso"
+    },
+    {
+      "id": "c27c0410",
+      "prompt": "looking over shoulder",
+      "label": "looking over shoulder"
+    },
+    {
+      "id": "1a8677e1",
+      "prompt": "turning around",
+      "label": "turning around"
+    },
+    {
+      "id": "a9890a9c",
+      "prompt": "head tilted",
+      "label": "head tilted"
+    },
+    {
+      "id": "245cdd73",
+      "prompt": "chin resting on hand",
+      "label": "chin resting on hand"
+    },
+    {
+      "id": "ce2b0fed",
+      "prompt": "arms crossed",
+      "label": "arms crossed"
+    },
+    {
+      "id": "14a8f327",
+      "prompt": "hands on hips",
+      "label": "hands on hips"
+    },
+    {
+      "id": "25a70197",
+      "prompt": "hands in pockets",
+      "label": "hands in pockets"
+    },
+    {
+      "id": "1950291d",
+      "prompt": "hands behind back",
+      "label": "hands behind back"
+    },
+    {
+      "id": "6c19e9e8",
+      "prompt": "hands behind head",
+      "label": "hands behind head"
+    },
+    {
+      "id": "8354bbf1",
+      "prompt": "arms raised",
+      "label": "arms raised"
+    },
+    {
+      "id": "f3cd4d05",
+      "prompt": "reaching out",
+      "label": "reaching out"
+    },
+    {
+      "id": "22484f66",
+      "prompt": "embracing",
+      "label": "embracing"
+    },
+    {
+      "id": "397a4478",
+      "prompt": "hugging self",
+      "label": "hugging self"
     }
   ]
 }

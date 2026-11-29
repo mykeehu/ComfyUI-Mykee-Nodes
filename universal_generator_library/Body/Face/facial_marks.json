@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "label": "Facial Marks",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "f31916ae",
+      "prompt": "freckles across the nose",
+      "label": "freckles across the nose"
+    },
+    {
+      "id": "e29702eb",
+      "prompt": "freckles across the cheeks",
+      "label": "freckles across the cheeks"
+    },
+    {
+      "id": "19e55618",
+      "prompt": "dense freckles",
+      "label": "dense freckles"
+    },
+    {
+      "id": "5d9826b5",
+      "prompt": "light dusting of freckles",
+      "label": "light dusting of freckles"
+    },
+    {
+      "id": "9bdbed8f",
+      "prompt": "sun freckles",
+      "label": "sun freckles"
+    },
+    {
+      "id": "8995f6f8",
+      "prompt": "mole above the lip",
+      "label": "mole above the lip"
+    },
+    {
+      "id": "51addfa1",
+      "prompt": "mole on the cheek",
+      "label": "mole on the cheek"
+    },
+    {
+      "id": "e63892aa",
+      "prompt": "mole under the eye",
+      "label": "mole under the eye"
+    },
+    {
+      "id": "e1740707",
+      "prompt": "mole on the chin",
+      "label": "mole on the chin"
+    },
+    {
+      "id": "ab66c623",
+      "prompt": "beauty spot on the cheek",
+      "label": "beauty spot on the cheek"
+    },
+    {
+      "id": "695e52aa",
+      "prompt": "beauty spot near the eye",
+      "label": "beauty spot near the eye"
+    },
+    {
+      "id": "44dd2b64",
+      "prompt": "chin dimple",
+      "label": "chin dimple"
+    },
+    {
+      "id": "1851d63a",
+      "prompt": "dimple on one cheek",
+      "label": "dimple on one cheek"
+    },
+    {
+      "id": "6b60a968",
+      "prompt": "scar across the cheek",
+      "label": "scar across the cheek"
+    },
+    {
+      "id": "0328913a",
+      "prompt": "scar over the eye",
+      "label": "scar over the eye"
+    },
+    {
+      "id": "c28f42da",
+      "prompt": "scar on the lip",
+      "label": "scar on the lip"
+    },
+    {
+      "id": "ab610ec2",
+      "prompt": "scar on the forehead",
+      "label": "scar on the forehead"
+    },
+    {
+      "id": "2e203624",
+      "prompt": "scar on the chin",
+      "label": "scar on the chin"
+    },
+    {
+      "id": "40f86c8e",
+      "prompt": "thin facial scar",
+      "label": "thin facial scar"
+    },
+    {
+      "id": "0ef044d2",
+      "prompt": "burn scar on the face",
+      "label": "burn scar on the face"
+    },
+    {
+      "id": "9f49806a",
+      "prompt": "faded acne scars",
+      "label": "faded acne scars"
+    },
+    {
+      "id": "e55846e1",
+      "prompt": "birthmark on the face",
+      "label": "birthmark on the face"
+    },
+    {
+      "id": "43bf5718",
+      "prompt": "forehead wrinkles",
+      "label": "forehead wrinkles"
+    },
+    {
+      "id": "a6036352",
+      "prompt": "deep wrinkles",
+      "label": "deep wrinkles"
+    },
+    {
+      "id": "f8934a8e",
+      "prompt": "under-eye bags",
+      "label": "under-eye bags"
+    },
+    {
+      "id": "4b532af2",
+      "prompt": "dark circles under the eyes",
+      "label": "dark circles under the eyes"
+    },
+    {
+      "id": "ec699ab8",
+      "prompt": "rosy cheeks",
+      "label": "rosy cheeks"
+    },
+    {
+      "id": "8bc1d22c",
+      "prompt": "flushed cheeks",
+      "label": "flushed cheeks"
+    },
+    {
+      "id": "cd6789c6",
+      "prompt": "vitiligo patches on the face",
+      "label": "vitiligo patches on the face"
+    },
+    {
+      "id": "e0b6151e",
+      "prompt": "facial piercing scar",
+      "label": "facial piercing scar"
+    },
+    {
+      "id": "125f0eae",
+      "prompt": "eye bags",
+      "label": "eye bags"
+    },
+    {
+      "id": "2d60b97e",
+      "prompt": "nose bridge bump",
+      "label": "nose bridge bump"
+    }
+  ]
+}

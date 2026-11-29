@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "label": "Hand Gestures and Finger Positions",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "cd94df99",
+      "prompt": "open palms",
+      "label": "open palms"
+    },
+    {
+      "id": "0452f807",
+      "prompt": "palms up",
+      "label": "palms up"
+    },
+    {
+      "id": "af6c75e3",
+      "prompt": "palms down",
+      "label": "palms down"
+    },
+    {
+      "id": "cd2fb51a",
+      "prompt": "palms together",
+      "label": "palms together"
+    },
+    {
+      "id": "650b6278",
+      "prompt": "prayer hands",
+      "label": "prayer hands"
+    },
+    {
+      "id": "7161b43b",
+      "prompt": "clasped hands",
+      "label": "clasped hands"
+    },
+    {
+      "id": "f1632baf",
+      "prompt": "interlaced fingers",
+      "label": "interlaced fingers"
+    },
+    {
+      "id": "7eb8fd43",
+      "prompt": "folded hands",
+      "label": "folded hands"
+    },
+    {
+      "id": "1447830f",
+      "prompt": "clenched fist",
+      "label": "clenched fist"
+    },
+    {
+      "id": "4a47f63f",
+      "prompt": "clenched fists",
+      "label": "clenched fists"
+    },
+    {
+      "id": "23c4efee",
+      "prompt": "tightly gripping",
+      "label": "tightly gripping"
+    },
+    {
+      "id": "80d4fa9e",
+      "prompt": "loose grip",
+      "label": "loose grip"
+    },
+    {
+      "id": "92669bce",
+      "prompt": "fingers spread",
+      "label": "fingers spread"
+    },
+    {
+      "id": "d6117f78",
+      "prompt": "splayed fingers",
+      "label": "splayed fingers"
+    },
+    {
+      "id": "0e3cd01b",
+      "prompt": "curved fingers",
+      "label": "curved fingers"
+    },
+    {
+      "id": "1af7d751",
+      "prompt": "graceful hand gesture",
+      "label": "graceful hand gesture"
+    },
+    {
+      "id": "515ed96f",
+      "prompt": "delicate hand placement",
+      "label": "delicate hand placement"
+    },
+    {
+      "id": "428917ea",
+      "prompt": "pointing finger",
+      "label": "pointing finger"
+    },
+    {
+      "id": "8e33006d",
+      "prompt": "index finger raised",
+      "label": "index finger raised"
+    },
+    {
+      "id": "090848eb",
+      "prompt": "finger to lips",
+      "label": "finger to lips"
+    },
+    {
+      "id": "d4975839",
+      "prompt": "shushing gesture",
+      "label": "shushing gesture"
+    },
+    {
+      "id": "58b7dae7",
+      "prompt": "touching lips",
+      "label": "touching lips"
+    },
+    {
+      "id": "a8e3556d",
+      "prompt": "finger on chin",
+      "label": "finger on chin"
+    },
+    {
+      "id": "068bf583",
+      "prompt": "resting chin on fingers",
+      "label": "resting chin on fingers"
+    },
+    {
+      "id": "f92fdad8",
+      "prompt": "cupping face",
+      "label": "cupping face"
+    },
+    {
+      "id": "b00bb1e4",
+      "prompt": "hand on cheek",
+      "label": "hand on cheek"
+    },
+    {
+      "id": "ecce44cc",
+      "prompt": "hand on neck",
+      "label": "hand on neck"
+    },
+    {
+      "id": "8b7f4d63",
+      "prompt": "hand on collarbone",
+      "label": "hand on collarbone"
+    },
+    {
+      "id": "af7c6604",
+      "prompt": "hand on chest",
+      "label": "hand on chest"
+    },
+    {
+      "id": "6b47302a",
+      "prompt": "hand over heart",
+      "label": "hand over heart"
+    },
+    {
+      "id": "de959b3e",
+      "prompt": "hand on hip",
+      "label": "hand on hip"
+    },
+    {
+      "id": "4ceea267",
+      "prompt": "hands on waist",
+      "label": "hands on waist"
+    },
+    {
+      "id": "8c5db745",
+      "prompt": "hands in pockets",
+      "label": "hands in pockets"
+    },
+    {
+      "id": "09f93844",
+      "prompt": "thumbs in pockets",
+      "label": "thumbs in pockets"
+    },
+    {
+      "id": "e8e471af",
+      "prompt": "thumbs up",
+      "label": "thumbs up"
+    },
+    {
+      "id": "032a7f4e",
+      "prompt": "thumbs down",
+      "label": "thumbs down"
+    },
+    {
+      "id": "75883304",
+      "prompt": "peace sign",
+      "label": "peace sign"
+    },
+    {
+      "id": "7203cbe5",
+      "prompt": "victory sign",
+      "label": "victory sign"
+    },
+    {
+      "id": "c0663208",
+      "prompt": "ok sign",
+      "label": "ok sign"
+    },
+    {
+      "id": "1529af5b",
+      "prompt": "snapping fingers",
+      "label": "snapping fingers"
+    },
+    {
+      "id": "3c644cb4",
+      "prompt": "crossing fingers",
+      "label": "crossing fingers"
+    },
+    {
+      "id": "120d8732",
+      "prompt": "beckoning gesture",
+      "label": "beckoning gesture"
+    },
+    {
+      "id": "5f2d9c1c",
+      "prompt": "come-hither hand gesture",
+      "label": "come-hither hand gesture"
+    },
+    {
+      "id": "90f83514",
+      "prompt": "waving hand",
+      "label": "waving hand"
+    },
+    {
+      "id": "ce093632",
+      "prompt": "raised hand",
+      "label": "raised hand"
+    },
+    {
+      "id": "84048391",
+      "prompt": "reaching hand",
+      "label": "reaching hand"
+    },
+    {
+      "id": "94c89b88",
+      "prompt": "outstretched hand",
+      "label": "outstretched hand"
+    },
+    {
+      "id": "afbe9be4",
+      "prompt": "reaching toward camera",
+      "label": "reaching toward camera"
+    },
+    {
+      "id": "f151f83f",
+      "prompt": "palm against glass",
+      "label": "palm against glass"
+    },
+    {
+      "id": "4ed3e6dd",
+      "prompt": "hand shielding eyes",
+      "label": "hand shielding eyes"
+    },
+    {
+      "id": "89e6c633",
+      "prompt": "rubbing temples",
+      "label": "rubbing temples"
+    },
+    {
+      "id": "8b732d8e",
+      "prompt": "hand running through hair",
+      "label": "hand running through hair"
+    },
+    {
+      "id": "2968c38e",
+      "prompt": "tucking hair behind ear",
+      "label": "tucking hair behind ear"
+    },
+    {
+      "id": "4b46b4d6",
+      "prompt": "tugging collar",
+      "label": "tugging collar"
+    },
+    {
+      "id": "51d4b2e1",
+      "prompt": "adjusting glasses",
+      "label": "adjusting glasses"
+    },
+    {
+      "id": "50d8b337",
+      "prompt": "covering mouth",
+      "label": "covering mouth"
+    },
+    {
+      "id": "eea893c7",
+      "prompt": "covering eyes",
+      "label": "covering eyes"
+    },
+    {
+      "id": "4149ed06",
+      "prompt": "covering face with hands",
+      "label": "covering face with hands"
+    },
+    {
+      "id": "5e87d8e1",
+      "prompt": "fingers interlaced behind head",
+      "label": "fingers interlaced behind head"
+    },
+    {
+      "id": "15706b04",
+      "prompt": "wrists crossed",
+      "label": "wrists crossed"
+    },
+    {
+      "id": "410e63db",
+      "prompt": "limp wrists",
+      "label": "limp wrists"
+    },
+    {
+      "id": "778e81c2",
+      "prompt": "relaxed hands",
+      "label": "relaxed hands"
+    },
+    {
+      "id": "9aff4655",
+      "prompt": "dangling hands",
+      "label": "dangling hands"
+    }
+  ]
+}

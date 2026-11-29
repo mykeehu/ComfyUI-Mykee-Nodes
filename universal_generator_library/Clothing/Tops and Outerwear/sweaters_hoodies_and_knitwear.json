@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "label": "Sweaters, Hoodies and Knitwear",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Clothing/Garment Properties/sleeve_lengths_and_cuts",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "d06b19cd",
+      "prompt": "sweater",
+      "label": "sweater"
+    },
+    {
+      "id": "717a3f94",
+      "prompt": "knit sweater",
+      "label": "knit sweater"
+    },
+    {
+      "id": "b250b829",
+      "prompt": "cable-knit sweater",
+      "label": "cable-knit sweater"
+    },
+    {
+      "id": "b4198905",
+      "prompt": "chunky sweater",
+      "label": "chunky sweater"
+    },
+    {
+      "id": "63a93190",
+      "prompt": "turtleneck sweater",
+      "label": "turtleneck sweater"
+    },
+    {
+      "id": "9752113b",
+      "prompt": "mock-neck sweater",
+      "label": "mock-neck sweater"
+    },
+    {
+      "id": "f6834ed7",
+      "prompt": "cowl-neck sweater",
+      "label": "cowl-neck sweater"
+    },
+    {
+      "id": "6b2e8efb",
+      "prompt": "v-neck sweater",
+      "label": "v-neck sweater"
+    },
+    {
+      "id": "78f19a3f",
+      "prompt": "crew-neck sweater",
+      "label": "crew-neck sweater"
+    },
+    {
+      "id": "4c941a0f",
+      "prompt": "cardigan",
+      "label": "cardigan"
+    },
+    {
+      "id": "da976f75",
+      "prompt": "cropped cardigan",
+      "label": "cropped cardigan"
+    },
+    {
+      "id": "8c05fde7",
+      "prompt": "oversized cardigan",
+      "label": "oversized cardigan"
+    },
+    {
+      "id": "7bf2cdc0",
+      "prompt": "long cardigan",
+      "label": "long cardigan"
+    },
+    {
+      "id": "50c031a0",
+      "prompt": "sweater vest",
+      "label": "sweater vest"
+    },
+    {
+      "id": "3f6a423f",
+      "prompt": "hoodie",
+      "label": "hoodie"
+    },
+    {
+      "id": "d7a8b121",
+      "prompt": "zip-up hoodie",
+      "label": "zip-up hoodie"
+    },
+    {
+      "id": "9bef3350",
+      "prompt": "cropped hoodie",
+      "label": "cropped hoodie"
+    },
+    {
+      "id": "376eb34e",
+      "prompt": "oversized hoodie",
+      "label": "oversized hoodie"
+    },
+    {
+      "id": "cb4ec6cd",
+      "prompt": "sweatshirt",
+      "label": "sweatshirt"
+    },
+    {
+      "id": "74408081",
+      "prompt": "pullover",
+      "label": "pullover"
+    },
+    {
+      "id": "70ad3b6b",
+      "prompt": "fleece pullover",
+      "label": "fleece pullover"
+    }
+  ]
+}

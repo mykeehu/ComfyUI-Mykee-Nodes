@@ -5,6 +5,10 @@
   "max": 0,
   "order": 70,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "c56cc7de",
@@ -55,6 +59,451 @@
       "id": "38812af8",
       "prompt": "dramatic chiaroscuro lighting",
       "label": "dramatic chiaroscuro lighting"
+    },
+    {
+      "id": "ac9081eb",
+      "prompt": "natural light",
+      "label": "natural light"
+    },
+    {
+      "id": "8549b77a",
+      "prompt": "sunlight",
+      "label": "sunlight"
+    },
+    {
+      "id": "b96926bd",
+      "prompt": "direct sunlight",
+      "label": "direct sunlight"
+    },
+    {
+      "id": "de75b305",
+      "prompt": "harsh sunlight",
+      "label": "harsh sunlight"
+    },
+    {
+      "id": "6f5b4e01",
+      "prompt": "diffused sunlight",
+      "label": "diffused sunlight"
+    },
+    {
+      "id": "d17e0a8e",
+      "prompt": "dappled sunlight",
+      "label": "dappled sunlight"
+    },
+    {
+      "id": "b0407c56",
+      "prompt": "golden hour lighting",
+      "label": "golden hour lighting"
+    },
+    {
+      "id": "ba065219",
+      "prompt": "blue hour lighting",
+      "label": "blue hour lighting"
+    },
+    {
+      "id": "67ab4823",
+      "prompt": "magic hour lighting",
+      "label": "magic hour lighting"
+    },
+    {
+      "id": "db4733b4",
+      "prompt": "morning light",
+      "label": "morning light"
+    },
+    {
+      "id": "faaa1917",
+      "prompt": "midday sun",
+      "label": "midday sun"
+    },
+    {
+      "id": "6af36d83",
+      "prompt": "afternoon light",
+      "label": "afternoon light"
+    },
+    {
+      "id": "15e8e057",
+      "prompt": "sunset lighting",
+      "label": "sunset lighting"
+    },
+    {
+      "id": "9c7522ee",
+      "prompt": "sunrise lighting",
+      "label": "sunrise lighting"
+    },
+    {
+      "id": "64e76934",
+      "prompt": "twilight",
+      "label": "twilight"
+    },
+    {
+      "id": "cb5c6188",
+      "prompt": "dusk lighting",
+      "label": "dusk lighting"
+    },
+    {
+      "id": "6bb60b42",
+      "prompt": "overcast lighting",
+      "label": "overcast lighting"
+    },
+    {
+      "id": "f5e3ad05",
+      "prompt": "cloudy day lighting",
+      "label": "cloudy day lighting"
+    },
+    {
+      "id": "188c12d8",
+      "prompt": "shade lighting",
+      "label": "shade lighting"
+    },
+    {
+      "id": "4ae21b43",
+      "prompt": "window light",
+      "label": "window light"
+    },
+    {
+      "id": "c811ebae",
+      "prompt": "starlight",
+      "label": "starlight"
+    },
+    {
+      "id": "a405405f",
+      "prompt": "ambient light",
+      "label": "ambient light"
+    },
+    {
+      "id": "d0cca472",
+      "prompt": "soft light",
+      "label": "soft light"
+    },
+    {
+      "id": "ccbd7366",
+      "prompt": "hard light",
+      "label": "hard light"
+    },
+    {
+      "id": "a3451130",
+      "prompt": "harsh light",
+      "label": "harsh light"
+    },
+    {
+      "id": "ee4886a2",
+      "prompt": "diffused light",
+      "label": "diffused light"
+    },
+    {
+      "id": "ea0e7dbe",
+      "prompt": "directional light",
+      "label": "directional light"
+    },
+    {
+      "id": "d5ceceb5",
+      "prompt": "backlighting",
+      "label": "backlighting"
+    },
+    {
+      "id": "32e015d2",
+      "prompt": "rim light",
+      "label": "rim light"
+    },
+    {
+      "id": "aa84f26b",
+      "prompt": "edge light",
+      "label": "edge light"
+    },
+    {
+      "id": "19574122",
+      "prompt": "hair light",
+      "label": "hair light"
+    },
+    {
+      "id": "b1f281a6",
+      "prompt": "side lighting",
+      "label": "side lighting"
+    },
+    {
+      "id": "1098fc13",
+      "prompt": "split lighting",
+      "label": "split lighting"
+    },
+    {
+      "id": "1658a269",
+      "prompt": "front lighting",
+      "label": "front lighting"
+    },
+    {
+      "id": "b372f85e",
+      "prompt": "flat lighting",
+      "label": "flat lighting"
+    },
+    {
+      "id": "c1205296",
+      "prompt": "top lighting",
+      "label": "top lighting"
+    },
+    {
+      "id": "2482c54e",
+      "prompt": "overhead lighting",
+      "label": "overhead lighting"
+    },
+    {
+      "id": "276772bd",
+      "prompt": "underlighting",
+      "label": "underlighting"
+    },
+    {
+      "id": "b48758a8",
+      "prompt": "low-key lighting",
+      "label": "low-key lighting"
+    },
+    {
+      "id": "b1b16854",
+      "prompt": "high-key lighting",
+      "label": "high-key lighting"
+    },
+    {
+      "id": "83a0705d",
+      "prompt": "chiaroscuro lighting",
+      "label": "chiaroscuro lighting"
+    },
+    {
+      "id": "49999657",
+      "prompt": "rembrandt lighting",
+      "label": "rembrandt lighting"
+    },
+    {
+      "id": "8b5a74d2",
+      "prompt": "butterfly lighting",
+      "label": "butterfly lighting"
+    },
+    {
+      "id": "3d9e513a",
+      "prompt": "loop lighting",
+      "label": "loop lighting"
+    },
+    {
+      "id": "835344fb",
+      "prompt": "clamshell lighting",
+      "label": "clamshell lighting"
+    },
+    {
+      "id": "f8b36a90",
+      "prompt": "studio lighting",
+      "label": "studio lighting"
+    },
+    {
+      "id": "e9763406",
+      "prompt": "three-point lighting",
+      "label": "three-point lighting"
+    },
+    {
+      "id": "4ccc0a94",
+      "prompt": "key light",
+      "label": "key light"
+    },
+    {
+      "id": "99d0b7db",
+      "prompt": "fill light",
+      "label": "fill light"
+    },
+    {
+      "id": "94f96457",
+      "prompt": "softbox lighting",
+      "label": "softbox lighting"
+    },
+    {
+      "id": "3798a195",
+      "prompt": "ring light",
+      "label": "ring light"
+    },
+    {
+      "id": "6075d045",
+      "prompt": "strobe light",
+      "label": "strobe light"
+    },
+    {
+      "id": "a0549f1a",
+      "prompt": "flash photography",
+      "label": "flash photography"
+    },
+    {
+      "id": "88bc0d0f",
+      "prompt": "direct flash",
+      "label": "direct flash"
+    },
+    {
+      "id": "0aa6eaf9",
+      "prompt": "on-camera flash",
+      "label": "on-camera flash"
+    },
+    {
+      "id": "7fe07e97",
+      "prompt": "bounce flash",
+      "label": "bounce flash"
+    },
+    {
+      "id": "52fc075f",
+      "prompt": "fluorescent lighting",
+      "label": "fluorescent lighting"
+    },
+    {
+      "id": "4774f0a6",
+      "prompt": "led lighting",
+      "label": "led lighting"
+    },
+    {
+      "id": "eec7eaac",
+      "prompt": "tungsten lighting",
+      "label": "tungsten lighting"
+    },
+    {
+      "id": "99e462ec",
+      "prompt": "incandescent lighting",
+      "label": "incandescent lighting"
+    },
+    {
+      "id": "491bf849",
+      "prompt": "warm lighting",
+      "label": "warm lighting"
+    },
+    {
+      "id": "287f3097",
+      "prompt": "cool lighting",
+      "label": "cool lighting"
+    },
+    {
+      "id": "9613e5f9",
+      "prompt": "firelight",
+      "label": "firelight"
+    },
+    {
+      "id": "b0374fbf",
+      "prompt": "torchlight",
+      "label": "torchlight"
+    },
+    {
+      "id": "2ead7d03",
+      "prompt": "lantern light",
+      "label": "lantern light"
+    },
+    {
+      "id": "7a0c5223",
+      "prompt": "streetlamp light",
+      "label": "streetlamp light"
+    },
+    {
+      "id": "deabbfc6",
+      "prompt": "headlights",
+      "label": "headlights"
+    },
+    {
+      "id": "dbcf0960",
+      "prompt": "stage lighting",
+      "label": "stage lighting"
+    },
+    {
+      "id": "54573849",
+      "prompt": "spotlight",
+      "label": "spotlight"
+    },
+    {
+      "id": "830e843b",
+      "prompt": "volumetric lighting",
+      "label": "volumetric lighting"
+    },
+    {
+      "id": "044db9e7",
+      "prompt": "god rays",
+      "label": "god rays"
+    },
+    {
+      "id": "0fef40de",
+      "prompt": "sunbeams",
+      "label": "sunbeams"
+    },
+    {
+      "id": "7a9007e2",
+      "prompt": "crepuscular rays",
+      "label": "crepuscular rays"
+    },
+    {
+      "id": "5e93c753",
+      "prompt": "cinematic lighting",
+      "label": "cinematic lighting"
+    },
+    {
+      "id": "b8789ffc",
+      "prompt": "dramatic lighting",
+      "label": "dramatic lighting"
+    },
+    {
+      "id": "a2b7c5aa",
+      "prompt": "moody lighting",
+      "label": "moody lighting"
+    },
+    {
+      "id": "573a3148",
+      "prompt": "ethereal lighting",
+      "label": "ethereal lighting"
+    },
+    {
+      "id": "3a6c7695",
+      "prompt": "bioluminescent lighting",
+      "label": "bioluminescent lighting"
+    },
+    {
+      "id": "b02c0636",
+      "prompt": "blacklight",
+      "label": "blacklight"
+    },
+    {
+      "id": "96281e93",
+      "prompt": "uv light",
+      "label": "uv light"
+    },
+    {
+      "id": "ac3ed855",
+      "prompt": "colored lighting",
+      "label": "colored lighting"
+    },
+    {
+      "id": "02334edb",
+      "prompt": "gel lighting",
+      "label": "gel lighting"
+    },
+    {
+      "id": "c0e82a56",
+      "prompt": "bi-color lighting",
+      "label": "bi-color lighting"
+    },
+    {
+      "id": "3a0dbcc3",
+      "prompt": "split-tone lighting",
+      "label": "split-tone lighting"
+    },
+    {
+      "id": "5ded4732",
+      "prompt": "silhouette lighting",
+      "label": "silhouette lighting"
+    },
+    {
+      "id": "1f32c568",
+      "prompt": "contrasty lighting",
+      "label": "contrasty lighting"
+    },
+    {
+      "id": "59cf75bb",
+      "prompt": "shadow play",
+      "label": "shadow play"
+    },
+    {
+      "id": "7054d95d",
+      "prompt": "gobo lighting",
+      "label": "gobo lighting"
+    },
+    {
+      "id": "308948cf",
+      "prompt": "venetian blind shadows",
+      "label": "venetian blind shadows"
     }
   ]
 }

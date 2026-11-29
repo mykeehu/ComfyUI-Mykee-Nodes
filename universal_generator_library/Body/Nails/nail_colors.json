@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "label": "Nail colors",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "1c033b3c",
+      "prompt": "red nails",
+      "label": "red nails"
+    },
+    {
+      "id": "c01c1d4a",
+      "prompt": "bright red nails",
+      "label": "bright red nails"
+    },
+    {
+      "id": "2ae7eacd",
+      "prompt": "dark red nails",
+      "label": "dark red nails"
+    },
+    {
+      "id": "e87d6f60",
+      "prompt": "crimson nails",
+      "label": "crimson nails"
+    },
+    {
+      "id": "f55c2ea0",
+      "prompt": "burgundy nails",
+      "label": "burgundy nails"
+    },
+    {
+      "id": "0855ab1d",
+      "prompt": "wine red nails",
+      "label": "wine red nails"
+    },
+    {
+      "id": "feca2eb6",
+      "prompt": "cherry red nails",
+      "label": "cherry red nails"
+    },
+    {
+      "id": "580fa116",
+      "prompt": "coral red nails",
+      "label": "coral red nails"
+    },
+    {
+      "id": "17176ceb",
+      "prompt": "pink nails",
+      "label": "pink nails"
+    },
+    {
+      "id": "84c72d3d",
+      "prompt": "pastel pink nails",
+      "label": "pastel pink nails"
+    },
+    {
+      "id": "58fe0d6e",
+      "prompt": "baby pink nails",
+      "label": "baby pink nails"
+    },
+    {
+      "id": "d8eacb53",
+      "prompt": "hot pink nails",
+      "label": "hot pink nails"
+    },
+    {
+      "id": "b7c573f4",
+      "prompt": "neon pink nails",
+      "label": "neon pink nails"
+    },
+    {
+      "id": "1de66e7f",
+      "prompt": "rose pink nails",
+      "label": "rose pink nails"
+    },
+    {
+      "id": "8030c213",
+      "prompt": "dusty rose nails",
+      "label": "dusty rose nails"
+    },
+    {
+      "id": "16f00f40",
+      "prompt": "mauve nails",
+      "label": "mauve nails"
+    },
+    {
+      "id": "0547c409",
+      "prompt": "nude nails",
+      "label": "nude nails"
+    },
+    {
+      "id": "246eea0a",
+      "prompt": "beige nails",
+      "label": "beige nails"
+    },
+    {
+      "id": "3f63bc30",
+      "prompt": "peachy nude nails",
+      "label": "peachy nude nails"
+    },
+    {
+      "id": "5029606f",
+      "prompt": "brown nails",
+      "label": "brown nails"
+    },
+    {
+      "id": "cbec12b7",
+      "prompt": "chocolate brown nails",
+      "label": "chocolate brown nails"
+    },
+    {
+      "id": "8b2f4a13",
+      "prompt": "coffee brown nails",
+      "label": "coffee brown nails"
+    },
+    {
+      "id": "08fc15e8",
+      "prompt": "caramel nails",
+      "label": "caramel nails"
+    },
+    {
+      "id": "cbe42670",
+      "prompt": "black nails",
+      "label": "black nails"
+    },
+    {
+      "id": "d8f90305",
+      "prompt": "matte black nails",
+      "label": "matte black nails"
+    },
+    {
+      "id": "6b87ba98",
+      "prompt": "glossy black nails",
+      "label": "glossy black nails"
+    },
+    {
+      "id": "20e87160",
+      "prompt": "white nails",
+      "label": "white nails"
+    },
+    {
+      "id": "108064fb",
+      "prompt": "chalk white nails",
+      "label": "chalk white nails"
+    },
+    {
+      "id": "a834fcb2",
+      "prompt": "milky white nails",
+      "label": "milky white nails"
+    },
+    {
+      "id": "a82d2413",
+      "prompt": "off-white nails",
+      "label": "off-white nails"
+    },
+    {
+      "id": "9d743f51",
+      "prompt": "ivory nails",
+      "label": "ivory nails"
+    },
+    {
+      "id": "9f46e0bc",
+      "prompt": "gray nails",
+      "label": "gray nails"
+    },
+    {
+      "id": "5f1b3235",
+      "prompt": "light gray nails",
+      "label": "light gray nails"
+    },
+    {
+      "id": "7b9384fd",
+      "prompt": "charcoal gray nails",
+      "label": "charcoal gray nails"
+    },
+    {
+      "id": "69f0027f",
+      "prompt": "blue nails",
+      "label": "blue nails"
+    },
+    {
+      "id": "bc564ab9",
+      "prompt": "baby blue nails",
+      "label": "baby blue nails"
+    },
+    {
+      "id": "eef39cca",
+      "prompt": "sky blue nails",
+      "label": "sky blue nails"
+    },
+    {
+      "id": "3e630dcd",
+      "prompt": "royal blue nails",
+      "label": "royal blue nails"
+    },
+    {
+      "id": "7e2addfc",
+      "prompt": "navy blue nails",
+      "label": "navy blue nails"
+    },
+    {
+      "id": "90ae432e",
+      "prompt": "teal nails",
+      "label": "teal nails"
+    },
+    {
+      "id": "38909548",
+      "prompt": "turquoise nails",
+      "label": "turquoise nails"
+    },
+    {
+      "id": "6b9319d3",
+      "prompt": "green nails",
+      "label": "green nails"
+    },
+    {
+      "id": "179e7354",
+      "prompt": "mint green nails",
+      "label": "mint green nails"
+    },
+    {
+      "id": "e4f60acf",
+      "prompt": "sage green nails",
+      "label": "sage green nails"
+    },
+    {
+      "id": "3b95e3f5",
+      "prompt": "emerald green nails",
+      "label": "emerald green nails"
+    },
+    {
+      "id": "448dc514",
+      "prompt": "olive green nails",
+      "label": "olive green nails"
+    },
+    {
+      "id": "d3891c9d",
+      "prompt": "neon green nails",
+      "label": "neon green nails"
+    },
+    {
+      "id": "e2c36054",
+      "prompt": "yellow nails",
+      "label": "yellow nails"
+    },
+    {
+      "id": "88fd8d11",
+      "prompt": "pastel yellow nails",
+      "label": "pastel yellow nails"
+    },
+    {
+      "id": "3aa99e29",
+      "prompt": "neon yellow nails",
+      "label": "neon yellow nails"
+    },
+    {
+      "id": "82b98e1e",
+      "prompt": "orange nails",
+      "label": "orange nails"
+    },
+    {
+      "id": "32f630f3",
+      "prompt": "tangerine nails",
+      "label": "tangerine nails"
+    },
+    {
+      "id": "ebfa1d0a",
+      "prompt": "neon orange nails",
+      "label": "neon orange nails"
+    },
+    {
+      "id": "37572d1a",
+      "prompt": "purple nails",
+      "label": "purple nails"
+    },
+    {
+      "id": "ed4e1c8e",
+      "prompt": "lavender nails",
+      "label": "lavender nails"
+    },
+    {
+      "id": "c3c73fe5",
+      "prompt": "lilac nails",
+      "label": "lilac nails"
+    },
+    {
+      "id": "3fb24186",
+      "prompt": "plum nails",
+      "label": "plum nails"
+    },
+    {
+      "id": "3fa05425",
+      "prompt": "violet nails",
+      "label": "violet nails"
+    },
+    {
+      "id": "18299088",
+      "prompt": "gold nails",
+      "label": "gold nails"
+    },
+    {
+      "id": "ffc1cafe",
+      "prompt": "silver nails",
+      "label": "silver nails"
+    },
+    {
+      "id": "5f8ee337",
+      "prompt": "bronze nails",
+      "label": "bronze nails"
+    },
+    {
+      "id": "91156ec2",
+      "prompt": "rose gold nails",
+      "label": "rose gold nails"
+    }
+  ],
+  "traits": []
+}

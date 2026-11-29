@@ -1,0 +1,582 @@
+{
+  "version": 1,
+  "label": "Props and Objects",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/metals_and_hard_materials",
+    "Colors/Materials and Textures/gems_pearls_and_minerals"
+  ],
+  "items": [
+    {
+      "id": "75916292",
+      "prompt": "smartphone",
+      "label": "smartphone"
+    },
+    {
+      "id": "ee676eb5",
+      "prompt": "tablet",
+      "label": "tablet"
+    },
+    {
+      "id": "564a3250",
+      "prompt": "laptop",
+      "label": "laptop"
+    },
+    {
+      "id": "3dff07c1",
+      "prompt": "notebook",
+      "label": "notebook"
+    },
+    {
+      "id": "fbf4ff23",
+      "prompt": "journal",
+      "label": "journal"
+    },
+    {
+      "id": "085ac217",
+      "prompt": "book",
+      "label": "book"
+    },
+    {
+      "id": "a91d3b1f",
+      "prompt": "open book",
+      "label": "open book"
+    },
+    {
+      "id": "627affc8",
+      "prompt": "stack of books",
+      "label": "stack of books"
+    },
+    {
+      "id": "3bbac33c",
+      "prompt": "newspaper",
+      "label": "newspaper"
+    },
+    {
+      "id": "6ae18de7",
+      "prompt": "magazine",
+      "label": "magazine"
+    },
+    {
+      "id": "2f2b8f06",
+      "prompt": "pen",
+      "label": "pen"
+    },
+    {
+      "id": "c6519c3b",
+      "prompt": "fountain pen",
+      "label": "fountain pen"
+    },
+    {
+      "id": "60009183",
+      "prompt": "pencil",
+      "label": "pencil"
+    },
+    {
+      "id": "bac8e86f",
+      "prompt": "coffee mug",
+      "label": "coffee mug"
+    },
+    {
+      "id": "03ff34f9",
+      "prompt": "espresso cup",
+      "label": "espresso cup"
+    },
+    {
+      "id": "d6b756a9",
+      "prompt": "wine glass",
+      "label": "wine glass"
+    },
+    {
+      "id": "a4223441",
+      "prompt": "cocktail glass",
+      "label": "cocktail glass"
+    },
+    {
+      "id": "417245f3",
+      "prompt": "water bottle",
+      "label": "water bottle"
+    },
+    {
+      "id": "059a9fc7",
+      "prompt": "flask",
+      "label": "flask"
+    },
+    {
+      "id": "60d8a39d",
+      "prompt": "teapot",
+      "label": "teapot"
+    },
+    {
+      "id": "9525e53e",
+      "prompt": "plate",
+      "label": "plate"
+    },
+    {
+      "id": "a6b36045",
+      "prompt": "cutlery",
+      "label": "cutlery"
+    },
+    {
+      "id": "42a9d285",
+      "prompt": "fork",
+      "label": "fork"
+    },
+    {
+      "id": "c436a2fd",
+      "prompt": "knife",
+      "label": "knife"
+    },
+    {
+      "id": "176b59cd",
+      "prompt": "spoon",
+      "label": "spoon"
+    },
+    {
+      "id": "b0621eba",
+      "prompt": "bowl",
+      "label": "bowl"
+    },
+    {
+      "id": "6e41e222",
+      "prompt": "candle",
+      "label": "candle"
+    },
+    {
+      "id": "c30970e8",
+      "prompt": "candlestick",
+      "label": "candlestick"
+    },
+    {
+      "id": "79719108",
+      "prompt": "lantern",
+      "label": "lantern"
+    },
+    {
+      "id": "3d2dfbaa",
+      "prompt": "flashlight",
+      "label": "flashlight"
+    },
+    {
+      "id": "5d4ef543",
+      "prompt": "oil lamp",
+      "label": "oil lamp"
+    },
+    {
+      "id": "8491b7aa",
+      "prompt": "lighter",
+      "label": "lighter"
+    },
+    {
+      "id": "e31a8e42",
+      "prompt": "cigarette",
+      "label": "cigarette"
+    },
+    {
+      "id": "10c25bca",
+      "prompt": "ashtray",
+      "label": "ashtray"
+    },
+    {
+      "id": "0e0e7ced",
+      "prompt": "pipe",
+      "label": "pipe"
+    },
+    {
+      "id": "9e097339",
+      "prompt": "vape",
+      "label": "vape"
+    },
+    {
+      "id": "2530daf8",
+      "prompt": "keys",
+      "label": "keys"
+    },
+    {
+      "id": "b8d65cb4",
+      "prompt": "keychain",
+      "label": "keychain"
+    },
+    {
+      "id": "5fb406fd",
+      "prompt": "wallet",
+      "label": "wallet"
+    },
+    {
+      "id": "def5c7a1",
+      "prompt": "handbag",
+      "label": "handbag"
+    },
+    {
+      "id": "d370a426",
+      "prompt": "tote bag",
+      "label": "tote bag"
+    },
+    {
+      "id": "a4b00b2c",
+      "prompt": "backpack",
+      "label": "backpack"
+    },
+    {
+      "id": "b252b126",
+      "prompt": "suitcase",
+      "label": "suitcase"
+    },
+    {
+      "id": "a1cbb34e",
+      "prompt": "luggage",
+      "label": "luggage"
+    },
+    {
+      "id": "694e5d36",
+      "prompt": "umbrella",
+      "label": "umbrella"
+    },
+    {
+      "id": "32bb72d0",
+      "prompt": "sunglasses",
+      "label": "sunglasses"
+    },
+    {
+      "id": "e654dd14",
+      "prompt": "eyeglasses",
+      "label": "eyeglasses"
+    },
+    {
+      "id": "49d23493",
+      "prompt": "watch",
+      "label": "watch"
+    },
+    {
+      "id": "5396e3bb",
+      "prompt": "pocket watch",
+      "label": "pocket watch"
+    },
+    {
+      "id": "26f05e90",
+      "prompt": "ring",
+      "label": "ring"
+    },
+    {
+      "id": "a6377755",
+      "prompt": "necklace",
+      "label": "necklace"
+    },
+    {
+      "id": "343f4c9c",
+      "prompt": "bracelet",
+      "label": "bracelet"
+    },
+    {
+      "id": "d8513905",
+      "prompt": "earrings",
+      "label": "earrings"
+    },
+    {
+      "id": "ff9b582c",
+      "prompt": "crown",
+      "label": "crown"
+    },
+    {
+      "id": "87aca9c9",
+      "prompt": "tiara",
+      "label": "tiara"
+    },
+    {
+      "id": "2864e7ef",
+      "prompt": "mask",
+      "label": "mask"
+    },
+    {
+      "id": "5b07ef16",
+      "prompt": "masquerade mask",
+      "label": "masquerade mask"
+    },
+    {
+      "id": "7847805b",
+      "prompt": "mirror",
+      "label": "mirror"
+    },
+    {
+      "id": "992c9f58",
+      "prompt": "hand mirror",
+      "label": "hand mirror"
+    },
+    {
+      "id": "2cad74fd",
+      "prompt": "camera",
+      "label": "camera"
+    },
+    {
+      "id": "20b89696",
+      "prompt": "vintage camera",
+      "label": "vintage camera"
+    },
+    {
+      "id": "e5307bd8",
+      "prompt": "film reel",
+      "label": "film reel"
+    },
+    {
+      "id": "fc5f198d",
+      "prompt": "vinyl record",
+      "label": "vinyl record"
+    },
+    {
+      "id": "0d4c0e15",
+      "prompt": "headphones",
+      "label": "headphones"
+    },
+    {
+      "id": "b1741658",
+      "prompt": "microphone",
+      "label": "microphone"
+    },
+    {
+      "id": "2dac01ea",
+      "prompt": "guitar",
+      "label": "guitar"
+    },
+    {
+      "id": "6995c596",
+      "prompt": "acoustic guitar",
+      "label": "acoustic guitar"
+    },
+    {
+      "id": "c262e2b5",
+      "prompt": "electric guitar",
+      "label": "electric guitar"
+    },
+    {
+      "id": "d2dfc621",
+      "prompt": "violin",
+      "label": "violin"
+    },
+    {
+      "id": "88b6ba1d",
+      "prompt": "piano",
+      "label": "piano"
+    },
+    {
+      "id": "79e5d07b",
+      "prompt": "drum",
+      "label": "drum"
+    },
+    {
+      "id": "478f99b7",
+      "prompt": "sword",
+      "label": "sword"
+    },
+    {
+      "id": "856f4da9",
+      "prompt": "dagger",
+      "label": "dagger"
+    },
+    {
+      "id": "978ecc9d",
+      "prompt": "knife weapon",
+      "label": "knife weapon"
+    },
+    {
+      "id": "2c55af17",
+      "prompt": "gun",
+      "label": "gun"
+    },
+    {
+      "id": "003f3ddf",
+      "prompt": "revolver",
+      "label": "revolver"
+    },
+    {
+      "id": "46ed9708",
+      "prompt": "rifle",
+      "label": "rifle"
+    },
+    {
+      "id": "2a03027c",
+      "prompt": "shield",
+      "label": "shield"
+    },
+    {
+      "id": "aeeb1f19",
+      "prompt": "bow and arrow",
+      "label": "bow and arrow"
+    },
+    {
+      "id": "b60ff0b5",
+      "prompt": "wand",
+      "label": "wand"
+    },
+    {
+      "id": "95f11385",
+      "prompt": "staff",
+      "label": "staff"
+    },
+    {
+      "id": "e4cca711",
+      "prompt": "cane",
+      "label": "cane"
+    },
+    {
+      "id": "4aafcd4b",
+      "prompt": "walking stick",
+      "label": "walking stick"
+    },
+    {
+      "id": "5924cc07",
+      "prompt": "hourglass",
+      "label": "hourglass"
+    },
+    {
+      "id": "4a51c115",
+      "prompt": "compass",
+      "label": "compass"
+    },
+    {
+      "id": "ad44d2ba",
+      "prompt": "map",
+      "label": "map"
+    },
+    {
+      "id": "de488b82",
+      "prompt": "scroll",
+      "label": "scroll"
+    },
+    {
+      "id": "0c115d79",
+      "prompt": "letter",
+      "label": "letter"
+    },
+    {
+      "id": "779ef18b",
+      "prompt": "envelope",
+      "label": "envelope"
+    },
+    {
+      "id": "9fc5335f",
+      "prompt": "gift box",
+      "label": "gift box"
+    },
+    {
+      "id": "96d8432e",
+      "prompt": "flower bouquet",
+      "label": "flower bouquet"
+    },
+    {
+      "id": "41ef29f2",
+      "prompt": "rose",
+      "label": "rose"
+    },
+    {
+      "id": "4c40a7ef",
+      "prompt": "single flower",
+      "label": "single flower"
+    },
+    {
+      "id": "f8cef9af",
+      "prompt": "potted plant",
+      "label": "potted plant"
+    },
+    {
+      "id": "34fa1b6b",
+      "prompt": "chessboard",
+      "label": "chessboard"
+    },
+    {
+      "id": "a064fddc",
+      "prompt": "playing cards",
+      "label": "playing cards"
+    },
+    {
+      "id": "3409c504",
+      "prompt": "dice",
+      "label": "dice"
+    },
+    {
+      "id": "80819872",
+      "prompt": "ball",
+      "label": "ball"
+    },
+    {
+      "id": "39f806a0",
+      "prompt": "skateboard",
+      "label": "skateboard"
+    },
+    {
+      "id": "5bb57a36",
+      "prompt": "bicycle",
+      "label": "bicycle"
+    },
+    {
+      "id": "f1a77067",
+      "prompt": "motorcycle",
+      "label": "motorcycle"
+    },
+    {
+      "id": "9a9d4a25",
+      "prompt": "car",
+      "label": "car"
+    },
+    {
+      "id": "7a7aa6f8",
+      "prompt": "vintage car",
+      "label": "vintage car"
+    },
+    {
+      "id": "02063fdd",
+      "prompt": "chair",
+      "label": "chair"
+    },
+    {
+      "id": "fd08d2e9",
+      "prompt": "stool",
+      "label": "stool"
+    },
+    {
+      "id": "395cf5ca",
+      "prompt": "armchair",
+      "label": "armchair"
+    },
+    {
+      "id": "e1f6a30f",
+      "prompt": "sofa",
+      "label": "sofa"
+    },
+    {
+      "id": "4cc070ef",
+      "prompt": "bed",
+      "label": "bed"
+    },
+    {
+      "id": "2c75cb6e",
+      "prompt": "table",
+      "label": "table"
+    },
+    {
+      "id": "39be3c7e",
+      "prompt": "desk",
+      "label": "desk"
+    },
+    {
+      "id": "a253008a",
+      "prompt": "lamp",
+      "label": "lamp"
+    },
+    {
+      "id": "28f2c6bb",
+      "prompt": "desk lamp",
+      "label": "desk lamp"
+    }
+  ]
+}

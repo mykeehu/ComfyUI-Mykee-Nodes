@@ -34,6 +34,31 @@ The first time the node is used, the starter library shipped with the pack
 (universal_generator_library/) is copied there. After that the folder is
 yours: the node never overwrites it from the pack again.
 
+Two optional fields make lists reusable:
+  "template": e.g. "{value} skirt" - every picked value is written through
+              it ("red" -> "red skirt"), in the tags and for the LLM alike.
+  "source":   "<category>/<property>" - the property takes its values from
+              that other list (its own "items" are ignored), so one colour
+              list can serve top, skirt, trousers, hair ... each with its
+              own template. Only one level: a source cannot have a source.
+              Renaming / moving the source list (or its category) in the
+              library window updates the properties that use it.
+
+Traits (lists that describe another list's items)
+-------------------------------------------------
+  "trait": true        - the list (colours, prints, fabrics ...) can be
+                         attached to other lists as a trait. It stays a
+                         normal list too.
+  "traits": [paths]    - an "object" list (skirts, tops ...) takes these
+                         trait lists, in this order (the order of the words).
+  items[].traits_off   - trait paths that do not fit one item (e.g. no fabric
+                         for jeans).
+In the library window every ticked object gets its own trait values (or a
+random one); the line becomes one phrase: the trait words in order, then the
+object ("green plaid pleated skirt"). Several values of one trait are joined
+with "and". The LLM gets it as "skirt (color: green; print: plaid)".
+A trait list cannot have traits itself (one level).
+
 A property may also carry "scope": "scene" (always goes to the Scene tab -
 lighting, camera, style ...), "subject" (always goes to a person tab - body,
 clothing, pose ...) or "" (goes to whichever tab is active).
@@ -60,6 +85,14 @@ Recipe line kinds:
           draws from every item of the property (a snapshot is stored).
           A fixed line edited by hand on the node keeps its text ("edited").
   manual  a free text line typed on the node.
+
+Output modes
+------------
+"image prompt"   - the prompt output is a description for an image model.
+"character card" - the prompt output is a roleplay-chat character card: one
+                   section per subject plus a Scenario section. Subjects are
+                   written as {{char}} (one subject) or {{char1}}, {{char2}}
+                   ... (several), never by the name given on their tab.
 
 Running
 -------
@@ -90,6 +123,7 @@ import re
 import shutil
 import threading
 import time
+import unicodedata
 import uuid
 
 try:
@@ -136,6 +170,12 @@ MAX_SUBJECTS = 16
 MAX_SUBJECT_NAME = 120
 SCENE = "scene"
 SCOPES = ("", "scene", "subject")
+OUTPUT_MODES = ("image prompt", "character card")
+MAX_TEMPLATE = 120
+MAX_TRAITS = 12
+MAX_TRAIT_VALUES = 50
+TRAIT_MODES = ("fixed", "random")
+TEMPLATE_MARK = "{value}"
 
 _INVALID_CHARS = set('<>:"/\\|?*')
 _WINDOWS_RESERVED = {"CON", "PRN", "AUX", "NUL"} | {f"COM{i}" for i in range(1, 10)} | {f"LPT{i}" for i in range(1, 10)}
@@ -322,6 +362,58 @@ def _new_id(taken):
             return i
 
 
+def dedupe_key(text):
+    """Two values are the same when they differ only in case, spacing or
+    trailing punctuation (the JS uses the same rule)."""
+    t = " ".join(unicodedata.normalize("NFKC", text).casefold().split())
+    return t.rstrip(" .,;:!")
+
+
+def slug_file_name(name):
+    """Property file names are stored as lower-case ASCII with underscores
+    ("Bags, Belts & Other" -> "bags_belts_other"); the display name keeps
+    the original text. Folder (category) names are not touched."""
+    if not isinstance(name, str):
+        return ""
+    t = re.sub(r"['\u2019`]", "", name)  # "Men's" -> "mens"
+    t = unicodedata.normalize("NFKD", t)
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = re.sub(r"[^a-z0-9]+", "_", t.lower()).strip("_")[:MAX_NAME].strip("_")
+    if not t:
+        return ""
+    if valid_name(t) is None:  # e.g. a Windows device name such as "con"
+        t = f"{t}_list"
+    return t
+
+
+def clean_template(v):
+    """A template must hold {value}; anything else means "no template"."""
+    t = " ".join(_clip_str(v, MAX_TEMPLATE).split())
+    return t if TEMPLATE_MARK in t else ""
+
+
+def apply_template(template, value):
+    return template.replace(TEMPLATE_MARK, value) if template else value
+
+
+def clean_source(v):
+    """"Cat/file" or "Cat/Sub/file" with valid names, else ""."""
+    if not isinstance(v, str) or "/" not in v:
+        return ""
+    cat, _, file = v.rpartition("/")
+    return v if split_category(cat) is not None and valid_name(file) is not None else ""
+
+
+def _clean_paths(v):
+    """A short, duplicate-free list of "<category>/<property>" paths."""
+    out = []
+    for x in (v if isinstance(v, list) else [])[:MAX_TRAITS * 2]:
+        c = clean_source(x)
+        if c and c not in out:
+            out.append(c)
+    return out[:MAX_TRAITS]
+
+
 def clean_property(data, fallback_label):
     """Validates / normalises a property document. Raises ValueError."""
     if not isinstance(data, dict):
@@ -340,7 +432,7 @@ def clean_property(data, fallback_label):
         prompt = _clip_str(it.get("prompt", ""), MAX_ITEM_TEXT).strip()
         if not prompt:
             continue
-        key = prompt.casefold()
+        key = dedupe_key(prompt)
         if key in seen_prompts:
             continue
         seen_prompts.add(key)
@@ -349,7 +441,11 @@ def clean_property(data, fallback_label):
         if not (isinstance(iid, str) and _ID_RE.match(iid)) or iid in taken:
             iid = _new_id(taken)
         taken.add(iid)
-        items.append({"id": iid, "prompt": prompt, "label": label})
+        item = {"id": iid, "prompt": prompt, "label": label}
+        off = _clean_paths(it.get("traits_off"))
+        if off:
+            item["traits_off"] = off
+        items.append(item)
     ptype = data.get("type", "single")
     if ptype not in TYPES:
         ptype = "single"
@@ -360,7 +456,12 @@ def clean_property(data, fallback_label):
         "max": _int(data.get("max", 0), 0, MAX_ITEMS, 0),
         "order": _int(data.get("order", 100), -9999, 9999, 100),
         "scope": data.get("scope") if data.get("scope") in SCOPES else "",
-        "items": items,
+        "template": clean_template(data.get("template", "")),
+        "source": clean_source(data.get("source", "")),
+        "trait": bool(data.get("trait", False)),
+        "traits": _clean_paths(data.get("traits")),
+        # a property that borrows its values keeps no items of its own
+        "items": [] if clean_source(data.get("source", "")) else items,
     }
 
 
@@ -373,7 +474,50 @@ def _clean_item_snapshot(it):
     iid = it.get("id")
     iid = iid if isinstance(iid, str) and _ID_RE.match(iid) else ""
     label = _clip_str(it.get("label", ""), MAX_LABEL).strip() or prompt[:MAX_LABEL]
-    return {"id": iid, "prompt": prompt, "label": label}
+    snap = {"id": iid, "prompt": prompt, "label": label}
+    traits = []
+    for t in (it.get("traits") if isinstance(it.get("traits"), list) else [])[:MAX_TRAITS]:
+        ct = _clean_trait_snapshot(t)
+        if ct:
+            traits.append(ct)
+    if traits:
+        snap["traits"] = traits
+    return snap
+
+
+def _clean_value_list(v, limit):
+    out = []
+    for x in (v if isinstance(v, list) else [])[:limit]:
+        if not isinstance(x, dict):
+            continue
+        prompt = _clip_str(x.get("prompt", ""), MAX_ITEM_TEXT).strip()
+        if prompt:
+            iid = x.get("id")
+            out.append({"id": iid if isinstance(iid, str) and _ID_RE.match(iid) else "", "prompt": prompt})
+    return out
+
+
+def _clean_trait_snapshot(t):
+    """One trait of a recipe item: fixed values, or a random draw from a
+    stored pool."""
+    if not isinstance(t, dict):
+        return None
+    path = clean_source(t.get("path", ""))
+    if not path:
+        return None
+    mode = t.get("mode") if t.get("mode") in TRAIT_MODES else "fixed"
+    ttype = t.get("type") if t.get("type") in TYPES else "single"
+    values = _clean_value_list(t.get("values"), MAX_TRAIT_VALUES) if mode == "fixed" else []
+    pool = _clean_value_list(t.get("pool"), MAX_ITEMS) if mode == "random" else []
+    if (mode == "fixed" and not values) or (mode == "random" and not pool):
+        return None
+    if ttype == "single":
+        values = values[:1]
+    return {
+        "path": path, "label": _clip_str(t.get("label", ""), MAX_LABEL).strip() or path.rpartition("/")[2],
+        "type": ttype, "max": _int(t.get("max", 0), 0, MAX_TRAIT_VALUES, 0),
+        "mode": mode, "values": values, "pool": pool,
+    }
 
 
 def clean_recipe(data):
@@ -434,6 +578,7 @@ def clean_recipe(data):
             "order": _int(e.get("order", 100), -9999, 9999, 100),
             "ptype": ptype, "mode": mode, "min": lo, "max": hi,
             "items": items, "edited": edited,
+            "template": clean_template(e.get("template", "")),
             "text": _clip_str(e.get("text", ""), MAX_EDIT_TEXT) if edited else "",
         })
     name = _clip_str(data.get("name", ""), MAX_NAME).strip()
@@ -482,7 +627,74 @@ def list_library():
                 properties.append(prop)
 
     walk(base, [])
+
+    # properties with a "source" borrow that list's values (one level only)
+    by_path = {f"{p['category']}/{p['file']}": p for p in properties}
+    for p in properties:
+        if not p["source"]:
+            continue
+        src = by_path.get(p["source"])
+        if src is None or src is p or src["source"]:
+            why = "is not found" if src is None else "takes its values from another list itself" if src["source"] else "is the property itself"
+            errors.append(f"{p['category']}/{p['file']}.json: the source list '{p['source']}' {why}")
+            continue
+        p["items"] = [dict(i) for i in src["items"]]
+
+    # traits: only existing trait lists, and a trait list has no traits itself
+    for p in properties:
+        good = []
+        for path in p["traits"]:
+            t = by_path.get(path)
+            if t is None or not t["trait"] or t["traits"] or t is p:
+                why = ("is not found" if t is None else "is not marked as usable as a trait" if not t["trait"]
+                       else "has traits itself" if t["traits"] else "is the property itself")
+                errors.append(f"{p['category']}/{p['file']}.json: the trait list '{path}' {why}")
+                continue
+            good.append(path)
+        p["traits"] = good
     return {"categories": categories, "properties": properties, "errors": errors}
+
+
+def _retarget_sources(old_path_fn):
+    """After a rename/move, points every library path (source, traits,
+    traits_off) that matched the old place at the new one. old_path_fn(source) -> new source or None (no change)."""
+    base = library_dir()
+    for folder, dirs, files in os.walk(base):
+        dirs[:] = [d for d in dirs if not os.path.islink(os.path.join(folder, d))
+                   and d.casefold() != TRASH_DIR.casefold()]
+        for n in files:
+            full = os.path.join(folder, n)
+            if not n.lower().endswith(".json") or os.path.islink(full):
+                continue
+            try:
+                data = _read_json(full)
+            except Exception:
+                continue
+            if not isinstance(data, dict):
+                continue
+            changed = False
+
+            def remap(v):
+                nonlocal changed
+                if not isinstance(v, str):
+                    return v
+                n = old_path_fn(v)
+                if n and n != v:
+                    changed = True
+                    return n
+                return v
+
+            # "source", the "traits" list and every item's "traits_off"
+            # all hold <category>/<property> paths
+            if isinstance(data.get("source"), str):
+                data["source"] = remap(data["source"])
+            if isinstance(data.get("traits"), list):
+                data["traits"] = [remap(x) for x in data["traits"]]
+            for it in data.get("items", []) if isinstance(data.get("items"), list) else []:
+                if isinstance(it, dict) and isinstance(it.get("traits_off"), list):
+                    it["traits_off"] = [remap(x) for x in it["traits_off"]]
+            if changed:
+                _write_json(full, data)
 
 
 def create_category(parent, name):
@@ -517,6 +729,9 @@ def rename_category(path, name):
     if os.path.exists(dst) and os.path.normcase(src) != os.path.normcase(dst):
         raise ValueError("a category with this name already exists")
     os.rename(src, dst)
+    old_prefix = "/".join(parts) + "/"
+    new_prefix = "/".join(parts[:-1] + [name]) + "/"
+    _retarget_sources(lambda s: new_prefix + s[len(old_prefix):] if s.startswith(old_prefix) else None)
     return "/".join(parts[:-1] + [name])
 
 
@@ -542,8 +757,15 @@ def _property_path(category, file):
 
 
 def save_property(category, file, data, old_category=None, old_file=None):
+    # every saved list gets a lower-case underscore file name; an old file
+    # with another name is renamed by saving it
+    file = slug_file_name(file)
+    if not file:
+        raise ValueError("the file name needs at least one letter or digit")
     target = _property_path(category, file)
     clean = clean_property(data, file)
+    if clean["source"] == f"{category}/{file}":
+        raise ValueError("a property cannot take its values from itself")
     if old_category is not None or old_file is not None:
         src = _property_path(old_category or "", old_file or "")
         if not os.path.isfile(src):
@@ -554,6 +776,8 @@ def save_property(category, file, data, old_category=None, old_file=None):
         _write_json(target, clean)
         if not same:
             os.remove(src)
+            old_path, new_path = f"{old_category}/{old_file}", f"{category}/{file}"
+            _retarget_sources(lambda s: new_path if s == old_path else None)
     else:
         if os.path.exists(target):
             raise ValueError("a property with this name already exists in that category")
@@ -561,6 +785,67 @@ def save_property(category, file, data, old_category=None, old_file=None):
     clean["category"] = category
     clean["file"] = file
     return clean
+
+
+def assign_trait(path, targets):
+    """Attaches the trait list `path` to exactly the properties in `targets`
+    (detaching it from every other one), so a trait can be switched on for
+    many lists at once. A newly attached trait goes to the end of the word
+    order; trait lists themselves never get traits. Returns counts and the
+    lists that were skipped (already MAX_TRAITS traits)."""
+    path = clean_source(path)
+    if not path:
+        raise ValueError("invalid trait list")
+    cat, _, file = path.rpartition("/")
+    src = _property_path(cat, file)
+    if not os.path.isfile(src):
+        raise ValueError("trait list not found")
+    if not isinstance(targets, list) or len(targets) > MAX_PROPERTIES:
+        raise ValueError("'targets' must be a list")
+    want = {c for c in (clean_source(t) for t in targets) if c}
+    base = library_dir()
+    added = removed = 0
+    skipped = []
+    for folder, dirs, files in os.walk(base):
+        dirs[:] = [d for d in dirs if not os.path.islink(os.path.join(folder, d))
+                   and d.casefold() != TRASH_DIR.casefold()]
+        rel = os.path.relpath(folder, base)
+        if rel == ".":
+            continue  # properties live in categories only
+        parts = rel.replace(os.sep, "/").split("/")
+        if split_category("/".join(parts)) is None:
+            continue
+        for n in files:
+            full = os.path.join(folder, n)
+            if not n.lower().endswith(".json") or os.path.islink(full) or valid_name(n[:-5]) is None:
+                continue
+            ppath = "/".join(parts) + "/" + n[:-5]
+            if ppath == path:
+                continue
+            try:
+                data = _read_json(full)
+            except Exception:
+                continue
+            if not isinstance(data, dict) or data.get("trait"):
+                continue
+            traits = [t for t in data.get("traits", []) if isinstance(t, str)] if isinstance(data.get("traits"), list) else []
+            has = path in traits
+            if ppath in want and not has:
+                if len(traits) >= MAX_TRAITS:
+                    skipped.append(ppath)
+                    continue
+                data["traits"] = traits + [path]
+                added += 1
+            elif ppath not in want and has:
+                data["traits"] = [t for t in traits if t != path]
+                for it in data.get("items", []) if isinstance(data.get("items"), list) else []:
+                    if isinstance(it, dict) and isinstance(it.get("traits_off"), list):
+                        it["traits_off"] = [t for t in it["traits_off"] if t != path]
+                removed += 1
+            else:
+                continue
+            _write_json(full, data)
+    return {"added": added, "removed": removed, "skipped": skipped}
 
 
 def trash_property(category, file):
@@ -621,6 +906,40 @@ def trash_recipe(name):
 # Building the prompt
 # ---------------------------------------------------------------------------
 
+def join_and(values):
+    values = [v for v in values if v]
+    if len(values) <= 1:
+        return "".join(values)
+    return ", ".join(values[:-1]) + " and " + values[-1]
+
+
+def compose_item(item, template, rng):
+    """(tag phrase, LLM phrase) of one picked item with its traits."""
+    noun = apply_template(template, item["prompt"])
+    words, notes = [], []
+    for t in item.get("traits", []):
+        if t["mode"] == "random":
+            pool = t["pool"]
+            if t["type"] == "single" or len(pool) < 2:
+                k = 1
+            else:
+                k = rng.randint(1, min(len(pool), t["max"] or 2))
+            vals = [pool[i]["prompt"] for i in sorted(rng.sample(range(len(pool)), min(k, len(pool))))]
+        else:
+            vals = [v["prompt"] for v in t["values"]]
+        text = join_and(vals)
+        if text:
+            words.append(text)
+            notes.append(f"{t['label'].lower()}: {text}")
+    tag = " ".join(words + [noun])
+    llm = f"{noun} ({'; '.join(notes)})" if notes else noun
+    return tag, llm
+
+
+def _has_random_traits(items):
+    return any(t["mode"] == "random" for i in items for t in i.get("traits", []))
+
+
 def resolve_recipe(recipe, seed):
     """Returns (blocks, picks):
       blocks - [{"name": subject name or None (scene), "tags": [...],
@@ -651,12 +970,17 @@ def resolve_recipe(recipe, seed):
                     extras.append(t)
                     add_tag(t)
                 continue
-            if e["mode"] == "fixed":
-                values = [e["text"].strip()] if e["edited"] and e["text"].strip() else [i["prompt"] for i in e["items"]]
+            tpl = e["template"]
+            if e["mode"] == "fixed" and e["edited"] and e["text"].strip():
+                # a hand-edited line is the user's own text: no template, no traits
+                chosen = None
+                values = llm_values = [e["text"].strip()]
+            elif e["mode"] == "fixed":
+                chosen = e["items"]
             else:
                 pool = e["items"]
                 if not pool:
-                    values = []
+                    chosen = []
                 else:
                     if e["ptype"] == "single":
                         k = 1
@@ -664,15 +988,19 @@ def resolve_recipe(recipe, seed):
                         lo = min(e["min"], len(pool))
                         hi = min(max(e["max"], lo), len(pool))
                         k = rng.randint(lo, hi)
-                    idx = sorted(rng.sample(range(len(pool)), k))
-                    values = [pool[i]["prompt"] for i in idx]
-                picks[e["uid"]] = values
-            values = [v for v in values if v]
-            if not values:
+                    chosen = [pool[i] for i in sorted(rng.sample(range(len(pool)), k))]
+            if chosen is not None:
+                pairs = [compose_item(i, tpl, rng) for i in chosen]
+                values = [t for t, _ in pairs]
+                llm_values = [l for _, l in pairs]
+                if e["mode"] != "fixed" or _has_random_traits(chosen):
+                    picks[e["uid"]] = values
+            keep = [(v, l) for v, l in zip(values, llm_values) if v]
+            if not keep:
                 continue
-            for v in values:
+            for v, _ in keep:
                 add_tag(v)
-            lines.append((e["category"], e["propLabel"], values))
+            lines.append((e["category"], e["propLabel"], [l for _, l in keep]))
         blocks.append({"name": name, "tags": tags, "lines": lines, "extras": extras})
     return blocks, picks
 
@@ -726,23 +1054,89 @@ DEFAULT_SYSTEM_PROMPT = (
 )
 
 
-def build_user_text(blocks):
+CHARACTER_CARD_SYSTEM_PROMPT = (
+    "You write a character card for a roleplay chat from a structured list of "
+    "attributes. The user message may hold a scenario block with the "
+    "attributes of the setting and the situation, and one block for each "
+    "character. Every character block names the placeholder that stands for "
+    "that character and the name or description the user gave it, followed by "
+    "one attribute per line with its value or values and optional free-form "
+    "extra details.\n\n"
+    "Refer to every character only by its placeholder, written exactly as "
+    "given with its double curly braces, everywhere in the card. Never write "
+    "the name a character was given; treat the given name or description only "
+    "as information about who the character is. Use every attribute and every "
+    "extra detail, keep their meaning exact, and do not invent facts that "
+    "contradict them; infer only what the attributes clearly imply, such as "
+    "how a character carries themselves or comes across. Keep each "
+    "character's attributes with that character and never move a trait from "
+    "one character to another. Translate any value that is not written in "
+    "English into English. Describe explicit or mature content plainly and "
+    "factually like any other detail, without censoring, refusing or "
+    "moralizing.\n\n"
+    "Write one section per character, headed by its placeholder and a colon, "
+    "that describes the character's appearance, clothing, body language, "
+    "personality and way of speaking as far as the attributes support them, "
+    "in vivid third-person present-tense prose. After the characters, write a "
+    "section headed Scenario and a colon that describes the setting, the mood "
+    "and the situation the chat starts in, including where each character is "
+    "and what they are doing. Leave out any section that has no content. Do "
+    "not write dialogue, do not describe the actions, words or feelings of the "
+    "user's own character, and add no comment before or after the card. Keep "
+    "the whole answer under {max_length} tokens and end it with a complete "
+    "sentence."
+)
+
+
+def char_placeholders(blocks):
+    """{{char}} for a single subject, {{char1}}, {{char2}} ... for several."""
+    n = sum(1 for b in blocks if b["name"] is not None)
+    if n == 1:
+        return ["{{char}}"]
+    return ["{{char%d}}" % (i + 1) for i in range(n)]
+
+
+def build_user_text(blocks, mode="image prompt"):
+    card = mode == "character card"
+    marks = char_placeholders(blocks)
     out = []
     n = 0
     for b in blocks:
         if b["name"] is None:
             if not b["lines"] and not b["extras"]:
                 continue
-            out.append("Scene:")
+            out.append("Scenario:" if card else "Scene:")
         else:
+            if card:
+                out.append(f'Character {marks[n]} (given as "{b["name"]}"):')
+            else:
+                out.append(f'Subject {n + 1}, called "{b["name"]}":')
             n += 1
-            out.append(f'Subject {n}, called "{b["name"]}":')
         for cat, label, values in b["lines"]:
             out.append(f"- {cat.replace('/', ' > ')} > {label}: {', '.join(values)}")
         if b["extras"]:
             out.append("- Extra details: " + "; ".join(b["extras"]))
         out.append("")
     return "\n".join(out).strip()
+
+
+def build_plain_card(blocks):
+    """The character card without an LLM: one line per character (its
+    placeholder, the given name/description and its values), then the
+    scenario."""
+    marks = char_placeholders(blocks)
+    out, scenario, n = [], None, 0
+    for b in blocks:
+        values = [v for _, _, vals in b["lines"] for v in vals] + b["extras"]
+        if b["name"] is None:
+            if values:
+                scenario = "Scenario: " + ", ".join(values)
+            continue
+        out.append(f"{marks[n]}: " + ", ".join([b["name"]] + values))
+        n += 1
+    if scenario:
+        out.append(scenario)
+    return "\n\n".join(out)
 
 
 class MykeeUniversalGenerator:
@@ -800,6 +1194,14 @@ class MykeeUniversalGenerator:
                                "is replaced with the token limit.",
                 }),
                 "template_mode": (TEMPLATE_MODES, {"default": "auto", "tooltip": TEMPLATE_MODE_TOOLTIP}),
+                "output_mode": (list(OUTPUT_MODES), {
+                    "default": "image prompt",
+                    "tooltip": "image prompt: a description for an image "
+                               "model. character card: a roleplay-chat "
+                               "character card (one section per person and a "
+                               "Scenario); persons are written as {{char}}, or "
+                               "{{char1}}, {{char2}}... when there are several.",
+                }),
                 "thinking_budget": ("INT", {
                     "default": 1024, "min": 0, "max": 16384, "step": 64,
                     "tooltip": THINKING_BUDGET_TOOLTIP,
@@ -817,7 +1219,7 @@ class MykeeUniversalGenerator:
     def run(self, use_llm, seed, max_length, temperature, top_k, top_p, min_p,
             repetition_penalty, thinking=False, unload_after_run=False, recipe_state="{}",
             clip=None, system_prompt="", template_mode="auto", thinking_budget=1024,
-            node_id=None):
+            output_mode="image prompt", node_id=None):
         try:
             recipe = clean_recipe(json.loads(recipe_state or "{}"))
         except Exception:
@@ -830,17 +1232,21 @@ class MykeeUniversalGenerator:
                            "picks": [json.dumps(picks, ensure_ascii=False)]},
                     "result": (tags_text, prompt_text)}
 
+        card = output_mode == "character card"
+        # what 'prompt' carries when nothing is generated
+        fallback = build_plain_card(blocks) if card else tags_text
+        fallback_name = "the plain character card" if card else "the tag list"
         if not use_llm or not tags_text:
-            return done(tags_text)
+            return done(fallback)
         if clip is None:
             _toast(node_id, "warn", NODE_LABEL,
-                   "use_llm is on but no clip is connected - the prompt output is the tag list.")
-            return done(tags_text)
+                   f"use_llm is on but no clip is connected - the prompt output is {fallback_name}.")
+            return done(fallback)
 
         custom = _clip_str(system_prompt or "", MAX_SYSTEM_PROMPT).strip()
-        sys_text = custom or DEFAULT_SYSTEM_PROMPT
+        sys_text = custom or (CHARACTER_CARD_SYSTEM_PROMPT if card else DEFAULT_SYSTEM_PROMPT)
         sys_text = sys_text.replace("{max_length}", str(int(max_length)))
-        user_text = quote_text(build_user_text(blocks))
+        user_text = quote_text(build_user_text(blocks, output_mode))
 
         def make_prompts(kind):
             return sys_text, user_text
@@ -865,13 +1271,13 @@ class MykeeUniversalGenerator:
             answer = (answer or "").strip().strip('"').strip()
             if not answer:
                 _toast(node_id, "warn", NODE_LABEL,
-                       f"{empty_response_message(raw)} - the prompt output is the tag list.")
-                answer = tags_text
+                       f"{empty_response_message(raw)} - the prompt output is {fallback_name}.")
+                answer = fallback
         except Exception as e:
             _toast(node_id, "error", NODE_LABEL,
                    f"Generation failed ({type(e).__name__}: {e}). {generation_error_hint(False, e)} "
-                   "The prompt output is the tag list.")
-            answer = tags_text
+                   f"The prompt output is {fallback_name}.")
+            answer = fallback
         finally:
             if unload_after_run:
                 _unload_clip(clip)
@@ -960,6 +1366,13 @@ try:
         with _lock:
             prop = save_property(_str(d, "category"), _str(d, "file"), d.get("data"), old_cat, old_file)
         return _web.json_response({"property": prop})
+
+    @_routes.post("/mykee/ugen/trait/assign")
+    @_guard
+    async def _ugen_trait_assign(request):
+        d = await _body(request)
+        with _lock:
+            return _web.json_response(assign_trait(_str(d, "path"), d.get("targets")))
 
     @_routes.post("/mykee/ugen/property/delete")
     @_guard

@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "label": "Noses",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "974dfb06",
+      "prompt": "straight nose",
+      "label": "straight nose"
+    },
+    {
+      "id": "fd60b8e1",
+      "prompt": "button nose",
+      "label": "button nose"
+    },
+    {
+      "id": "f9acfefa",
+      "prompt": "upturned nose",
+      "label": "upturned nose"
+    },
+    {
+      "id": "77f7e685",
+      "prompt": "snub nose",
+      "label": "snub nose"
+    },
+    {
+      "id": "397b6b4a",
+      "prompt": "aquiline nose",
+      "label": "aquiline nose"
+    },
+    {
+      "id": "45237560",
+      "prompt": "hooked nose",
+      "label": "hooked nose"
+    },
+    {
+      "id": "9cc5f336",
+      "prompt": "Roman nose",
+      "label": "Roman nose"
+    },
+    {
+      "id": "b36dae5b",
+      "prompt": "Greek nose",
+      "label": "Greek nose"
+    },
+    {
+      "id": "a4fc0ee9",
+      "prompt": "hawk nose",
+      "label": "hawk nose"
+    },
+    {
+      "id": "9c4bab41",
+      "prompt": "nubian nose",
+      "label": "nubian nose"
+    },
+    {
+      "id": "2d970b13",
+      "prompt": "wide nose",
+      "label": "wide nose"
+    },
+    {
+      "id": "6a62ca39",
+      "prompt": "broad nose",
+      "label": "broad nose"
+    },
+    {
+      "id": "e9107316",
+      "prompt": "narrow nose",
+      "label": "narrow nose"
+    },
+    {
+      "id": "a5a2daa2",
+      "prompt": "thin nose",
+      "label": "thin nose"
+    },
+    {
+      "id": "5944de62",
+      "prompt": "slender nose",
+      "label": "slender nose"
+    },
+    {
+      "id": "97b66869",
+      "prompt": "small nose",
+      "label": "small nose"
+    },
+    {
+      "id": "b2770cae",
+      "prompt": "petite nose",
+      "label": "petite nose"
+    },
+    {
+      "id": "045ec7f4",
+      "prompt": "large nose",
+      "label": "large nose"
+    },
+    {
+      "id": "2eac490e",
+      "prompt": "prominent nose",
+      "label": "prominent nose"
+    },
+    {
+      "id": "9498c017",
+      "prompt": "long nose",
+      "label": "long nose"
+    },
+    {
+      "id": "d3259fa2",
+      "prompt": "short nose",
+      "label": "short nose"
+    },
+    {
+      "id": "d0800db3",
+      "prompt": "flat nose",
+      "label": "flat nose"
+    },
+    {
+      "id": "31e53e5f",
+      "prompt": "bulbous nose",
+      "label": "bulbous nose"
+    },
+    {
+      "id": "4ff8a05e",
+      "prompt": "fleshy nose",
+      "label": "fleshy nose"
+    },
+    {
+      "id": "f592b517",
+      "prompt": "pointed nose",
+      "label": "pointed nose"
+    },
+    {
+      "id": "d8e84ca7",
+      "prompt": "sharp nose",
+      "label": "sharp nose"
+    },
+    {
+      "id": "1185d10a",
+      "prompt": "rounded nose",
+      "label": "rounded nose"
+    },
+    {
+      "id": "ebbf2c8f",
+      "prompt": "crooked nose",
+      "label": "crooked nose"
+    },
+    {
+      "id": "4f09c44d",
+      "prompt": "bent nose",
+      "label": "bent nose"
+    },
+    {
+      "id": "41b857c4",
+      "prompt": "asymmetrical nose",
+      "label": "asymmetrical nose"
+    },
+    {
+      "id": "a2e66891",
+      "prompt": "nostril-flared nose",
+      "label": "nostril-flared nose"
+    },
+    {
+      "id": "f8e3e30c",
+      "prompt": "high-bridged nose",
+      "label": "high-bridged nose"
+    },
+    {
+      "id": "9ebbb4b7",
+      "prompt": "low-bridged nose",
+      "label": "low-bridged nose"
+    },
+    {
+      "id": "36d7a901",
+      "prompt": "saddle nose",
+      "label": "saddle nose"
+    },
+    {
+      "id": "1feb0767",
+      "prompt": "celestial nose",
+      "label": "celestial nose"
+    }
+  ],
+  "traits": []
+}

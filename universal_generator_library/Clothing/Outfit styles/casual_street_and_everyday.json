@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "label": "Casual, Street and Everyday",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "9afc14dd",
+      "prompt": "casual outfit",
+      "label": "casual outfit"
+    },
+    {
+      "id": "61049fc2",
+      "prompt": "everyday outfit",
+      "label": "everyday outfit"
+    },
+    {
+      "id": "3ae23c3a",
+      "prompt": "streetwear outfit",
+      "label": "streetwear outfit"
+    },
+    {
+      "id": "72616fae",
+      "prompt": "urban streetwear",
+      "label": "urban streetwear"
+    },
+    {
+      "id": "69c89d5a",
+      "prompt": "athleisure outfit",
+      "label": "athleisure outfit"
+    },
+    {
+      "id": "d8be99ba",
+      "prompt": "sporty outfit",
+      "label": "sporty outfit"
+    },
+    {
+      "id": "1d119cd2",
+      "prompt": "gym outfit",
+      "label": "gym outfit"
+    },
+    {
+      "id": "3c40e178",
+      "prompt": "workout attire",
+      "label": "workout attire"
+    },
+    {
+      "id": "3466141e",
+      "prompt": "loungewear outfit",
+      "label": "loungewear outfit"
+    },
+    {
+      "id": "e7d6c780",
+      "prompt": "comfy outfit",
+      "label": "comfy outfit"
+    },
+    {
+      "id": "0fbe5c97",
+      "prompt": "cozy outfit",
+      "label": "cozy outfit"
+    },
+    {
+      "id": "d9aeea35",
+      "prompt": "boho outfit",
+      "label": "boho outfit"
+    },
+    {
+      "id": "be442ae9",
+      "prompt": "bohemian style",
+      "label": "bohemian style"
+    },
+    {
+      "id": "70a99988",
+      "prompt": "hippie style",
+      "label": "hippie style"
+    },
+    {
+      "id": "ccc555f5",
+      "prompt": "grunge outfit",
+      "label": "grunge outfit"
+    },
+    {
+      "id": "30d1962a",
+      "prompt": "skater style",
+      "label": "skater style"
+    },
+    {
+      "id": "0ed7e600",
+      "prompt": "preppy outfit",
+      "label": "preppy outfit"
+    },
+    {
+      "id": "05a840f0",
+      "prompt": "academic style",
+      "label": "academic style"
+    },
+    {
+      "id": "ac0da307",
+      "prompt": "dark academia",
+      "label": "dark academia"
+    },
+    {
+      "id": "39ef9379",
+      "prompt": "light academia",
+      "label": "light academia"
+    },
+    {
+      "id": "c7d2001d",
+      "prompt": "cottagecore outfit",
+      "label": "cottagecore outfit"
+    },
+    {
+      "id": "3629b8a8",
+      "prompt": "goblincore style",
+      "label": "goblincore style"
+    },
+    {
+      "id": "79103393",
+      "prompt": "minimalist outfit",
+      "label": "minimalist outfit"
+    },
+    {
+      "id": "33f2459d",
+      "prompt": "clean girl aesthetic",
+      "label": "clean girl aesthetic"
+    },
+    {
+      "id": "442ff0bc",
+      "prompt": "tomboy outfit",
+      "label": "tomboy outfit"
+    },
+    {
+      "id": "c621dcb1",
+      "prompt": "girly outfit",
+      "label": "girly outfit"
+    },
+    {
+      "id": "fe367d5e",
+      "prompt": "femme outfit",
+      "label": "femme outfit"
+    }
+  ],
+  "traits": []
+}

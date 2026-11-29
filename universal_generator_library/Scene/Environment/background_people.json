@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "label": "Background People",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "7d95f63a",
+      "prompt": "empty surroundings",
+      "label": "empty surroundings"
+    },
+    {
+      "id": "a8064ba5",
+      "prompt": "completely deserted",
+      "label": "completely deserted"
+    },
+    {
+      "id": "762c47a7",
+      "prompt": "no other people",
+      "label": "no other people"
+    },
+    {
+      "id": "6cb5a71d",
+      "prompt": "alone in the scene",
+      "label": "alone in the scene"
+    },
+    {
+      "id": "5ff2fa68",
+      "prompt": "a few passersby",
+      "label": "a few passersby"
+    },
+    {
+      "id": "50c5d1b2",
+      "prompt": "sparse crowd",
+      "label": "sparse crowd"
+    },
+    {
+      "id": "01a73066",
+      "prompt": "people in the distance",
+      "label": "people in the distance"
+    },
+    {
+      "id": "cef0c145",
+      "prompt": "blurred people in the background",
+      "label": "blurred people in the background"
+    },
+    {
+      "id": "345c8912",
+      "prompt": "bustling crowd",
+      "label": "bustling crowd"
+    },
+    {
+      "id": "36e5bfc5",
+      "prompt": "busy crowd",
+      "label": "busy crowd"
+    },
+    {
+      "id": "2ec9b2f0",
+      "prompt": "dense crowd",
+      "label": "dense crowd"
+    },
+    {
+      "id": "e2ba94b2",
+      "prompt": "packed crowd",
+      "label": "packed crowd"
+    },
+    {
+      "id": "765a4ada",
+      "prompt": "crowded street",
+      "label": "crowded street"
+    },
+    {
+      "id": "6274abf5",
+      "prompt": "crowded room",
+      "label": "crowded room"
+    },
+    {
+      "id": "bb9bfa45",
+      "prompt": "rush hour crowd",
+      "label": "rush hour crowd"
+    },
+    {
+      "id": "6438885f",
+      "prompt": "tourists in the background",
+      "label": "tourists in the background"
+    },
+    {
+      "id": "ce91674f",
+      "prompt": "shoppers in the background",
+      "label": "shoppers in the background"
+    },
+    {
+      "id": "b647851e",
+      "prompt": "partygoers in the background",
+      "label": "partygoers in the background"
+    },
+    {
+      "id": "71643e93",
+      "prompt": "dancers in the background",
+      "label": "dancers in the background"
+    },
+    {
+      "id": "8eae42b4",
+      "prompt": "audience in the background",
+      "label": "audience in the background"
+    },
+    {
+      "id": "ddbfc8e6",
+      "prompt": "spectators",
+      "label": "spectators"
+    },
+    {
+      "id": "e1aebedf",
+      "prompt": "onlookers",
+      "label": "onlookers"
+    },
+    {
+      "id": "1d0ceb55",
+      "prompt": "commuters",
+      "label": "commuters"
+    },
+    {
+      "id": "7f5514a8",
+      "prompt": "office workers in the background",
+      "label": "office workers in the background"
+    },
+    {
+      "id": "7a035679",
+      "prompt": "students in the background",
+      "label": "students in the background"
+    },
+    {
+      "id": "d0f4f1f2",
+      "prompt": "waiters in the background",
+      "label": "waiters in the background"
+    },
+    {
+      "id": "81dc0b21",
+      "prompt": "musicians in the background",
+      "label": "musicians in the background"
+    },
+    {
+      "id": "923d89da",
+      "prompt": "couples in the background",
+      "label": "couples in the background"
+    },
+    {
+      "id": "96fd5fc6",
+      "prompt": "silhouettes of people",
+      "label": "silhouettes of people"
+    },
+    {
+      "id": "3f48795f",
+      "prompt": "faceless crowd",
+      "label": "faceless crowd"
+    },
+    {
+      "id": "ffddd68e",
+      "prompt": "people walking by",
+      "label": "people walking by"
+    }
+  ]
+}

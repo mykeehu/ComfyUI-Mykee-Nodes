@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "label": "Lip colors",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "a4760e43",
+      "prompt": "natural pink lips",
+      "label": "natural pink lips"
+    },
+    {
+      "id": "8c20ec60",
+      "prompt": "pale pink lips",
+      "label": "pale pink lips"
+    },
+    {
+      "id": "08c115b2",
+      "prompt": "baby pink lips",
+      "label": "baby pink lips"
+    },
+    {
+      "id": "1ca71092",
+      "prompt": "light pink lips",
+      "label": "light pink lips"
+    },
+    {
+      "id": "c30871cd",
+      "prompt": "rose pink lips",
+      "label": "rose pink lips"
+    },
+    {
+      "id": "4bdbd6fb",
+      "prompt": "dusty rose lips",
+      "label": "dusty rose lips"
+    },
+    {
+      "id": "85f0b012",
+      "prompt": "mauve lips",
+      "label": "mauve lips"
+    },
+    {
+      "id": "8b7f897b",
+      "prompt": "peach lips",
+      "label": "peach lips"
+    },
+    {
+      "id": "78e321da",
+      "prompt": "coral lips",
+      "label": "coral lips"
+    },
+    {
+      "id": "f731df6c",
+      "prompt": "salmon lips",
+      "label": "salmon lips"
+    },
+    {
+      "id": "8d8d0bfb",
+      "prompt": "nude lips",
+      "label": "nude lips"
+    },
+    {
+      "id": "dc06f448",
+      "prompt": "beige lips",
+      "label": "beige lips"
+    },
+    {
+      "id": "03d836f1",
+      "prompt": "tan lips",
+      "label": "tan lips"
+    },
+    {
+      "id": "052de423",
+      "prompt": "brown lips",
+      "label": "brown lips"
+    },
+    {
+      "id": "399fa6c8",
+      "prompt": "light brown lips",
+      "label": "light brown lips"
+    },
+    {
+      "id": "66f54ac8",
+      "prompt": "dark brown lips",
+      "label": "dark brown lips"
+    },
+    {
+      "id": "d85dd10f",
+      "prompt": "chocolate brown lips",
+      "label": "chocolate brown lips"
+    },
+    {
+      "id": "d02ae473",
+      "prompt": "berry lips",
+      "label": "berry lips"
+    },
+    {
+      "id": "7003944b",
+      "prompt": "plum lips",
+      "label": "plum lips"
+    },
+    {
+      "id": "39f3ffac",
+      "prompt": "burgundy lips",
+      "label": "burgundy lips"
+    },
+    {
+      "id": "9992c85a",
+      "prompt": "wine red lips",
+      "label": "wine red lips"
+    },
+    {
+      "id": "487d61c6",
+      "prompt": "crimson lips",
+      "label": "crimson lips"
+    },
+    {
+      "id": "4374541d",
+      "prompt": "ruby red lips",
+      "label": "ruby red lips"
+    },
+    {
+      "id": "813d08fb",
+      "prompt": "scarlet lips",
+      "label": "scarlet lips"
+    },
+    {
+      "id": "4177addd",
+      "prompt": "bright red lips",
+      "label": "bright red lips"
+    },
+    {
+      "id": "4ae7f0ee",
+      "prompt": "classic red lips",
+      "label": "classic red lips"
+    },
+    {
+      "id": "c0e515c3",
+      "prompt": "dark red lips",
+      "label": "dark red lips"
+    },
+    {
+      "id": "a58c9207",
+      "prompt": "cherry red lips",
+      "label": "cherry red lips"
+    },
+    {
+      "id": "d56b4e1f",
+      "prompt": "maroon lips",
+      "label": "maroon lips"
+    },
+    {
+      "id": "ef5dbe63",
+      "prompt": "orange-red lips",
+      "label": "orange-red lips"
+    },
+    {
+      "id": "5705b2fc",
+      "prompt": "terracotta lips",
+      "label": "terracotta lips"
+    },
+    {
+      "id": "1b41f36f",
+      "prompt": "purple lips",
+      "label": "purple lips"
+    },
+    {
+      "id": "261dc564",
+      "prompt": "violet lips",
+      "label": "violet lips"
+    },
+    {
+      "id": "b572c8af",
+      "prompt": "lavender lips",
+      "label": "lavender lips"
+    },
+    {
+      "id": "56a475ff",
+      "prompt": "black lips",
+      "label": "black lips"
+    },
+    {
+      "id": "33a3df3c",
+      "prompt": "dark goth lips",
+      "label": "dark goth lips"
+    },
+    {
+      "id": "1057dad6",
+      "prompt": "blue lips",
+      "label": "blue lips"
+    },
+    {
+      "id": "242fda9d",
+      "prompt": "green lips",
+      "label": "green lips"
+    },
+    {
+      "id": "d2e4ae82",
+      "prompt": "gold lips",
+      "label": "gold lips"
+    },
+    {
+      "id": "68c9eec0",
+      "prompt": "silver lips",
+      "label": "silver lips"
+    },
+    {
+      "id": "b1b8d2b5",
+      "prompt": "metallic lips",
+      "label": "metallic lips"
+    },
+    {
+      "id": "98366033",
+      "prompt": "glitter lips",
+      "label": "glitter lips"
+    },
+    {
+      "id": "527193a7",
+      "prompt": "ombre lips",
+      "label": "ombre lips"
+    },
+    {
+      "id": "248771bb",
+      "prompt": "gradient lips",
+      "label": "gradient lips"
+    }
+  ],
+  "traits": []
+}

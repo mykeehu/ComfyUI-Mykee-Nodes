@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "label": "Earrings and Piercings",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors",
+    "Colors/Materials and Textures/metals_and_hard_materials",
+    "Colors/Materials and Textures/gems_pearls_and_minerals",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials"
+  ],
+  "items": [
+    {
+      "id": "9f5b321a",
+      "prompt": "earrings",
+      "label": "earrings"
+    },
+    {
+      "id": "5f4a999f",
+      "prompt": "stud earrings",
+      "label": "stud earrings"
+    },
+    {
+      "id": "fc15ad51",
+      "prompt": "hoop earrings",
+      "label": "hoop earrings"
+    },
+    {
+      "id": "aa6dda2a",
+      "prompt": "large hoop earrings",
+      "label": "large hoop earrings"
+    },
+    {
+      "id": "886e6a0c",
+      "prompt": "drop earrings",
+      "label": "drop earrings"
+    },
+    {
+      "id": "ed6cb4b6",
+      "prompt": "dangle earrings",
+      "label": "dangle earrings"
+    },
+    {
+      "id": "9e428d53",
+      "prompt": "chandelier earrings",
+      "label": "chandelier earrings"
+    },
+    {
+      "id": "ac4f7ee2",
+      "prompt": "huggie earrings",
+      "label": "huggie earrings"
+    },
+    {
+      "id": "e9fa274f",
+      "prompt": "ear cuff",
+      "label": "ear cuff"
+    },
+    {
+      "id": "ccbcded8",
+      "prompt": "nose ring",
+      "label": "nose ring"
+    },
+    {
+      "id": "ea1a4213",
+      "prompt": "septum piercing",
+      "label": "septum piercing"
+    },
+    {
+      "id": "400699e1",
+      "prompt": "lip ring",
+      "label": "lip ring"
+    },
+    {
+      "id": "dd9e1ada",
+      "prompt": "eyebrow piercing",
+      "label": "eyebrow piercing"
+    },
+    {
+      "id": "82319ae7",
+      "prompt": "belly button piercing",
+      "label": "belly button piercing"
+    }
+  ]
+}

@@ -7,44 +7,240 @@
   "scope": "subject",
   "items": [
     {
-      "id": "ebd93e95",
+      "id": "18e7e3c1",
+      "prompt": "porcelain skin",
+      "label": "porcelain skin"
+    },
+    {
+      "id": "f374362a",
+      "prompt": "alabaster skin",
+      "label": "alabaster skin"
+    },
+    {
+      "id": "2eaba05f",
+      "prompt": "ivory skin",
+      "label": "ivory skin"
+    },
+    {
+      "id": "7b488014",
+      "prompt": "pale skin",
+      "label": "pale skin"
+    },
+    {
+      "id": "fd90ee8a",
+      "prompt": "very pale skin",
+      "label": "very pale skin"
+    },
+    {
+      "id": "08827f55",
       "prompt": "very fair skin",
       "label": "very fair skin"
     },
     {
-      "id": "7bd72729",
+      "id": "6ed6ea84",
       "prompt": "fair skin",
       "label": "fair skin"
     },
     {
-      "id": "cc1fe3a1",
+      "id": "b560f84e",
       "prompt": "light skin",
       "label": "light skin"
     },
     {
-      "id": "81cc6244",
+      "id": "4f07a1fe",
+      "prompt": "creamy skin",
+      "label": "creamy skin"
+    },
+    {
+      "id": "fbeffdfa",
+      "prompt": "peach skin",
+      "label": "peach skin"
+    },
+    {
+      "id": "e6a8b8d5",
+      "prompt": "peaches-and-cream skin",
+      "label": "peaches-and-cream skin"
+    },
+    {
+      "id": "1e47d2ca",
+      "prompt": "rosy skin",
+      "label": "rosy skin"
+    },
+    {
+      "id": "e977dc0a",
+      "prompt": "milky skin",
+      "label": "milky skin"
+    },
+    {
+      "id": "3f19eeed",
+      "prompt": "warm ivory skin",
+      "label": "warm ivory skin"
+    },
+    {
+      "id": "b1128838",
+      "prompt": "neutral light skin",
+      "label": "neutral light skin"
+    },
+    {
+      "id": "f11fabed",
+      "prompt": "cool fair skin",
+      "label": "cool fair skin"
+    },
+    {
+      "id": "d1b12601",
+      "prompt": "medium skin",
+      "label": "medium skin"
+    },
+    {
+      "id": "094be2c4",
+      "prompt": "light-medium skin",
+      "label": "light-medium skin"
+    },
+    {
+      "id": "19619bf3",
+      "prompt": "medium-tan skin",
+      "label": "medium-tan skin"
+    },
+    {
+      "id": "b6191718",
       "prompt": "olive skin",
       "label": "olive skin"
     },
     {
-      "id": "1760f899",
+      "id": "f61dfa9d",
+      "prompt": "light olive skin",
+      "label": "light olive skin"
+    },
+    {
+      "id": "9e547b78",
+      "prompt": "warm olive skin",
+      "label": "warm olive skin"
+    },
+    {
+      "id": "9b35e84b",
+      "prompt": "golden skin",
+      "label": "golden skin"
+    },
+    {
+      "id": "1e6c7ec0",
+      "prompt": "honey skin",
+      "label": "honey skin"
+    },
+    {
+      "id": "5a92dd48",
+      "prompt": "warm honey skin",
+      "label": "warm honey skin"
+    },
+    {
+      "id": "212faada",
+      "prompt": "caramel skin",
+      "label": "caramel skin"
+    },
+    {
+      "id": "afd96813",
       "prompt": "tan skin",
       "label": "tan skin"
     },
     {
-      "id": "f03a1a68",
+      "id": "6e9ff897",
+      "prompt": "tanned skin",
+      "label": "tanned skin"
+    },
+    {
+      "id": "e6ec328e",
+      "prompt": "sun-kissed skin",
+      "label": "sun-kissed skin"
+    },
+    {
+      "id": "ce730e24",
+      "prompt": "bronzed skin",
+      "label": "bronzed skin"
+    },
+    {
+      "id": "37b363ac",
       "prompt": "brown skin",
       "label": "brown skin"
     },
     {
-      "id": "08b5a65d",
+      "id": "8a697011",
+      "prompt": "golden-brown skin",
+      "label": "golden-brown skin"
+    },
+    {
+      "id": "ca1b1ec3",
+      "prompt": "amber skin",
+      "label": "amber skin"
+    },
+    {
+      "id": "927a15f6",
+      "prompt": "almond skin",
+      "label": "almond skin"
+    },
+    {
+      "id": "d799baf7",
+      "prompt": "chestnut skin",
+      "label": "chestnut skin"
+    },
+    {
+      "id": "c179b9b1",
+      "prompt": "light brown skin",
+      "label": "light brown skin"
+    },
+    {
+      "id": "dc7716be",
+      "prompt": "medium brown skin",
+      "label": "medium brown skin"
+    },
+    {
+      "id": "66e26458",
+      "prompt": "rich brown skin",
+      "label": "rich brown skin"
+    },
+    {
+      "id": "0dddbf97",
+      "prompt": "warm brown skin",
+      "label": "warm brown skin"
+    },
+    {
+      "id": "675568b3",
+      "prompt": "deep brown skin",
+      "label": "deep brown skin"
+    },
+    {
+      "id": "b30924f0",
       "prompt": "dark brown skin",
       "label": "dark brown skin"
     },
     {
-      "id": "4d26aec5",
+      "id": "f12a812f",
+      "prompt": "chocolate skin",
+      "label": "chocolate skin"
+    },
+    {
+      "id": "e8cf1a95",
+      "prompt": "espresso skin",
+      "label": "espresso skin"
+    },
+    {
+      "id": "6390477e",
+      "prompt": "mahogany skin",
+      "label": "mahogany skin"
+    },
+    {
+      "id": "64466f1a",
+      "prompt": "ebony skin",
+      "label": "ebony skin"
+    },
+    {
+      "id": "d0a68c71",
       "prompt": "deep dark skin",
       "label": "deep dark skin"
+    },
+    {
+      "id": "3406b304",
+      "prompt": "obsidian skin",
+      "label": "obsidian skin"
     }
-  ]
+  ],
+  "traits": []
 }

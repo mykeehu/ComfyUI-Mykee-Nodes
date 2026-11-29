@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "label": "Pubic hair",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "a1fe817e",
+      "prompt": "clean-shaven pubic hair",
+      "label": "clean-shaven pubic hair"
+    },
+    {
+      "id": "fa2e816e",
+      "prompt": "bald pubic hair",
+      "label": "bald pubic hair"
+    },
+    {
+      "id": "57392f11",
+      "prompt": "hairless pubic hair",
+      "label": "hairless pubic hair"
+    },
+    {
+      "id": "c45e27de",
+      "prompt": "shaven pubic hair",
+      "label": "shaven pubic hair"
+    },
+    {
+      "id": "425082b7",
+      "prompt": "trimmed pubic hair",
+      "label": "trimmed pubic hair"
+    },
+    {
+      "id": "a75f4700",
+      "prompt": "closely trimmed pubic hair",
+      "label": "closely trimmed pubic hair"
+    },
+    {
+      "id": "83e917e1",
+      "prompt": "short trimmed pubic hair",
+      "label": "short trimmed pubic hair"
+    },
+    {
+      "id": "5fe9dcfe",
+      "prompt": "neatly trimmed pubic hair",
+      "label": "neatly trimmed pubic hair"
+    },
+    {
+      "id": "3bb8e3cf",
+      "prompt": "natural pubic hair",
+      "label": "natural pubic hair"
+    },
+    {
+      "id": "bbb0e328",
+      "prompt": "untrimmed pubic hair",
+      "label": "untrimmed pubic hair"
+    },
+    {
+      "id": "8373a748",
+      "prompt": "bushy pubic hair",
+      "label": "bushy pubic hair"
+    },
+    {
+      "id": "e024f715",
+      "prompt": "full bush pubic hair",
+      "label": "full bush pubic hair"
+    },
+    {
+      "id": "c47f0184",
+      "prompt": "thick pubic hair",
+      "label": "thick pubic hair"
+    },
+    {
+      "id": "6e7288b2",
+      "prompt": "dense pubic hair",
+      "label": "dense pubic hair"
+    },
+    {
+      "id": "3535b3b2",
+      "prompt": "sparse pubic hair",
+      "label": "sparse pubic hair"
+    },
+    {
+      "id": "42fcdca1",
+      "prompt": "thin pubic hair",
+      "label": "thin pubic hair"
+    },
+    {
+      "id": "377464fd",
+      "prompt": "fine pubic hair",
+      "label": "fine pubic hair"
+    },
+    {
+      "id": "d6bf10b6",
+      "prompt": "soft pubic hair",
+      "label": "soft pubic hair"
+    },
+    {
+      "id": "f1d8f081",
+      "prompt": "curly pubic hair",
+      "label": "curly pubic hair"
+    },
+    {
+      "id": "fe670167",
+      "prompt": "wavy pubic hair",
+      "label": "wavy pubic hair"
+    },
+    {
+      "id": "6d5bc86e",
+      "prompt": "straight pubic hair",
+      "label": "straight pubic hair"
+    },
+    {
+      "id": "6995f580",
+      "prompt": "coarse pubic hair",
+      "label": "coarse pubic hair"
+    },
+    {
+      "id": "a943a644",
+      "prompt": "long pubic hair",
+      "label": "long pubic hair"
+    },
+    {
+      "id": "8ef59913",
+      "prompt": "landing strip pubic hair",
+      "label": "landing strip pubic hair"
+    },
+    {
+      "id": "85727cb2",
+      "prompt": "triangle pubic hair",
+      "label": "triangle pubic hair"
+    },
+    {
+      "id": "19207aa5",
+      "prompt": "heart-shaped pubic hair",
+      "label": "heart-shaped pubic hair"
+    },
+    {
+      "id": "e7698d47",
+      "prompt": "inverted triangle pubic hair",
+      "label": "inverted triangle pubic hair"
+    },
+    {
+      "id": "9883a087",
+      "prompt": "brazilian wax pubic hair",
+      "label": "brazilian wax pubic hair"
+    },
+    {
+      "id": "a4880015",
+      "prompt": "hollywood wax pubic hair",
+      "label": "hollywood wax pubic hair"
+    },
+    {
+      "id": "c31302f5",
+      "prompt": "bikini line trimmed pubic hair",
+      "label": "bikini line trimmed pubic hair"
+    },
+    {
+      "id": "745f36f4",
+      "prompt": "extended bikini line pubic hair",
+      "label": "extended bikini line pubic hair"
+    },
+    {
+      "id": "42619d8c",
+      "prompt": "happy trail",
+      "label": "happy trail"
+    }
+  ],
+  "traits": []
+}

@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "label": "Scenario Start",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "55e299e5",
+      "prompt": "first meeting",
+      "label": "first meeting"
+    },
+    {
+      "id": "d1762589",
+      "prompt": "chance encounter",
+      "label": "chance encounter"
+    },
+    {
+      "id": "dd29b00a",
+      "prompt": "love at first sight",
+      "label": "love at first sight"
+    },
+    {
+      "id": "78deade9",
+      "prompt": "meeting again after years",
+      "label": "meeting again after years"
+    },
+    {
+      "id": "23af6f5c",
+      "prompt": "unexpected reunion",
+      "label": "unexpected reunion"
+    },
+    {
+      "id": "04cbd3ad",
+      "prompt": "blind date",
+      "label": "blind date"
+    },
+    {
+      "id": "7fa0093e",
+      "prompt": "first date",
+      "label": "first date"
+    },
+    {
+      "id": "50654222",
+      "prompt": "second date",
+      "label": "second date"
+    },
+    {
+      "id": "82809347",
+      "prompt": "anniversary dinner",
+      "label": "anniversary dinner"
+    },
+    {
+      "id": "fc2b73bb",
+      "prompt": "late-night conversation",
+      "label": "late-night conversation"
+    },
+    {
+      "id": "70ba80bd",
+      "prompt": "morning after",
+      "label": "morning after"
+    },
+    {
+      "id": "134f10e6",
+      "prompt": "waking up together",
+      "label": "waking up together"
+    },
+    {
+      "id": "3025e609",
+      "prompt": "moving in together",
+      "label": "moving in together"
+    },
+    {
+      "id": "cb9a675e",
+      "prompt": "stuck in an elevator",
+      "label": "stuck in an elevator"
+    },
+    {
+      "id": "9421fad6",
+      "prompt": "stranded during a storm",
+      "label": "stranded during a storm"
+    },
+    {
+      "id": "1bc52ce3",
+      "prompt": "snowed in",
+      "label": "snowed in"
+    },
+    {
+      "id": "ac3c67f9",
+      "prompt": "power outage",
+      "label": "power outage"
+    },
+    {
+      "id": "f24be0e4",
+      "prompt": "road trip",
+      "label": "road trip"
+    },
+    {
+      "id": "31d3e9cf",
+      "prompt": "vacation together",
+      "label": "vacation together"
+    },
+    {
+      "id": "659876e8",
+      "prompt": "business trip together",
+      "label": "business trip together"
+    },
+    {
+      "id": "18f938ff",
+      "prompt": "working late at the office",
+      "label": "working late at the office"
+    },
+    {
+      "id": "391ba053",
+      "prompt": "job interview",
+      "label": "job interview"
+    },
+    {
+      "id": "e78d3e79",
+      "prompt": "first day at work",
+      "label": "first day at work"
+    },
+    {
+      "id": "648208e2",
+      "prompt": "office party",
+      "label": "office party"
+    },
+    {
+      "id": "40c7861f",
+      "prompt": "wedding reception",
+      "label": "wedding reception"
+    },
+    {
+      "id": "dbd03a68",
+      "prompt": "wedding night",
+      "label": "wedding night"
+    },
+    {
+      "id": "a4b3de8f",
+      "prompt": "bachelorette party",
+      "label": "bachelorette party"
+    },
+    {
+      "id": "06e9435d",
+      "prompt": "bachelor party",
+      "label": "bachelor party"
+    },
+    {
+      "id": "6d0cf903",
+      "prompt": "house party",
+      "label": "house party"
+    },
+    {
+      "id": "7e2ec442",
+      "prompt": "bar encounter",
+      "label": "bar encounter"
+    },
+    {
+      "id": "4fabf61b",
+      "prompt": "coffee shop encounter",
+      "label": "coffee shop encounter"
+    },
+    {
+      "id": "343c4be6",
+      "prompt": "bookstore encounter",
+      "label": "bookstore encounter"
+    },
+    {
+      "id": "5aabe895",
+      "prompt": "gym session",
+      "label": "gym session"
+    },
+    {
+      "id": "38cff53d",
+      "prompt": "yoga class",
+      "label": "yoga class"
+    },
+    {
+      "id": "fc4324ff",
+      "prompt": "art class",
+      "label": "art class"
+    },
+    {
+      "id": "cf9d4305",
+      "prompt": "dance lesson",
+      "label": "dance lesson"
+    },
+    {
+      "id": "c3986a7e",
+      "prompt": "cooking together",
+      "label": "cooking together"
+    },
+    {
+      "id": "4d28aee5",
+      "prompt": "tutoring session",
+      "label": "tutoring session"
+    },
+    {
+      "id": "f7d4245b",
+      "prompt": "doctor's appointment",
+      "label": "doctor's appointment"
+    },
+    {
+      "id": "d95e18b0",
+      "prompt": "massage appointment",
+      "label": "massage appointment"
+    },
+    {
+      "id": "f8eb95f3",
+      "prompt": "photoshoot",
+      "label": "photoshoot"
+    },
+    {
+      "id": "51661db2",
+      "prompt": "modeling session",
+      "label": "modeling session"
+    },
+    {
+      "id": "6411a346",
+      "prompt": "concert",
+      "label": "concert"
+    },
+    {
+      "id": "e093112b",
+      "prompt": "festival",
+      "label": "festival"
+    },
+    {
+      "id": "404c9076",
+      "prompt": "beach day",
+      "label": "beach day"
+    },
+    {
+      "id": "ba70e425",
+      "prompt": "pool party",
+      "label": "pool party"
+    },
+    {
+      "id": "3049b400",
+      "prompt": "camping trip",
+      "label": "camping trip"
+    },
+    {
+      "id": "47873782",
+      "prompt": "cabin in the woods",
+      "label": "cabin in the woods"
+    },
+    {
+      "id": "ebe6d507",
+      "prompt": "shared hotel room by mistake",
+      "label": "shared hotel room by mistake"
+    },
+    {
+      "id": "b23dabb2",
+      "prompt": "train journey",
+      "label": "train journey"
+    },
+    {
+      "id": "11479e91",
+      "prompt": "long flight",
+      "label": "long flight"
+    },
+    {
+      "id": "148ca8a8",
+      "prompt": "airport layover",
+      "label": "airport layover"
+    },
+    {
+      "id": "88fcc492",
+      "prompt": "rescue",
+      "label": "rescue"
+    },
+    {
+      "id": "28f56441",
+      "prompt": "kidnapping",
+      "label": "kidnapping"
+    },
+    {
+      "id": "5c3babb1",
+      "prompt": "hostage situation",
+      "label": "hostage situation"
+    },
+    {
+      "id": "d2e44f5b",
+      "prompt": "heist",
+      "label": "heist"
+    },
+    {
+      "id": "fc2c6db9",
+      "prompt": "undercover mission",
+      "label": "undercover mission"
+    },
+    {
+      "id": "65afa70c",
+      "prompt": "duel",
+      "label": "duel"
+    },
+    {
+      "id": "aa151f63",
+      "prompt": "negotiation",
+      "label": "negotiation"
+    },
+    {
+      "id": "38f39aca",
+      "prompt": "confession of love",
+      "label": "confession of love"
+    },
+    {
+      "id": "6b107a21",
+      "prompt": "breakup",
+      "label": "breakup"
+    },
+    {
+      "id": "69946b49",
+      "prompt": "argument",
+      "label": "argument"
+    },
+    {
+      "id": "2dc57bbe",
+      "prompt": "making up after a fight",
+      "label": "making up after a fight"
+    },
+    {
+      "id": "731624c2",
+      "prompt": "caught cheating",
+      "label": "caught cheating"
+    },
+    {
+      "id": "aeead228",
+      "prompt": "secret revealed",
+      "label": "secret revealed"
+    },
+    {
+      "id": "1bb904d6",
+      "prompt": "fake relationship",
+      "label": "fake relationship"
+    },
+    {
+      "id": "b0056687",
+      "prompt": "bet or dare",
+      "label": "bet or dare"
+    },
+    {
+      "id": "58c54f01",
+      "prompt": "truth or dare game",
+      "label": "truth or dare game"
+    },
+    {
+      "id": "15c10a40",
+      "prompt": "masquerade ball",
+      "label": "masquerade ball"
+    },
+    {
+      "id": "22160f63",
+      "prompt": "royal court",
+      "label": "royal court"
+    },
+    {
+      "id": "90c2061a",
+      "prompt": "tavern",
+      "label": "tavern"
+    },
+    {
+      "id": "1b363f7e",
+      "prompt": "haunted house",
+      "label": "haunted house"
+    },
+    {
+      "id": "c664bd88",
+      "prompt": "space station",
+      "label": "space station"
+    },
+    {
+      "id": "c614a998",
+      "prompt": "post-apocalyptic shelter",
+      "label": "post-apocalyptic shelter"
+    },
+    {
+      "id": "60d3d2d3",
+      "prompt": "night out at a nightclub",
+      "label": "night out at a nightclub"
+    },
+    {
+      "id": "9ff6b16d",
+      "prompt": "alone together in a hotel room",
+      "label": "alone together in a hotel room"
+    }
+  ]
+}

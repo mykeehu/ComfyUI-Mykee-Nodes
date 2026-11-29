@@ -7,24 +7,9 @@
   "scope": "subject",
   "items": [
     {
-      "id": "129f2b60",
-      "prompt": "freckles",
-      "label": "freckles"
-    },
-    {
-      "id": "ffdcc2a8",
-      "prompt": "light freckles across the nose",
-      "label": "light freckles across the nose"
-    },
-    {
       "id": "1122ae25",
       "prompt": "beauty mark",
       "label": "beauty mark"
-    },
-    {
-      "id": "c0ea10f3",
-      "prompt": "natural skin texture",
-      "label": "natural skin texture"
     },
     {
       "id": "3db6b8ab",
@@ -42,9 +27,320 @@
       "label": "smooth skin"
     },
     {
-      "id": "611606f7",
+      "id": "70941ce5",
+      "prompt": "soft skin",
+      "label": "soft skin"
+    },
+    {
+      "id": "668488a3",
+      "prompt": "supple skin",
+      "label": "supple skin"
+    },
+    {
+      "id": "96777f5d",
+      "prompt": "velvety skin",
+      "label": "velvety skin"
+    },
+    {
+      "id": "0342d0d2",
+      "prompt": "dewy skin",
+      "label": "dewy skin"
+    },
+    {
+      "id": "f400ea06",
+      "prompt": "glowing skin",
+      "label": "glowing skin"
+    },
+    {
+      "id": "81194734",
+      "prompt": "radiant skin",
+      "label": "radiant skin"
+    },
+    {
+      "id": "598a424b",
+      "prompt": "oily skin",
+      "label": "oily skin"
+    },
+    {
+      "id": "446ea84e",
+      "prompt": "shiny skin",
+      "label": "shiny skin"
+    },
+    {
+      "id": "fb90d136",
+      "prompt": "sweaty skin",
+      "label": "sweaty skin"
+    },
+    {
+      "id": "7bdb0d76",
+      "prompt": "damp skin",
+      "label": "damp skin"
+    },
+    {
+      "id": "42c5b962",
+      "prompt": "wet skin",
+      "label": "wet skin"
+    },
+    {
+      "id": "99adec41",
+      "prompt": "dry skin",
+      "label": "dry skin"
+    },
+    {
+      "id": "bf94ca36",
+      "prompt": "flaky skin",
+      "label": "flaky skin"
+    },
+    {
+      "id": "1af7654a",
+      "prompt": "rough skin",
+      "label": "rough skin"
+    },
+    {
+      "id": "35002efe",
+      "prompt": "textured skin",
+      "label": "textured skin"
+    },
+    {
+      "id": "88069215",
+      "prompt": "pore-visible skin",
+      "label": "pore-visible skin"
+    },
+    {
+      "id": "aed67515",
+      "prompt": "natural skin texture",
+      "label": "natural skin texture"
+    },
+    {
+      "id": "1d11979e",
+      "prompt": "freckles",
+      "label": "freckles"
+    },
+    {
+      "id": "dd007b6f",
+      "prompt": "heavy freckles",
+      "label": "heavy freckles"
+    },
+    {
+      "id": "027c4ffb",
+      "prompt": "light freckles",
+      "label": "light freckles"
+    },
+    {
+      "id": "faeaf867",
+      "prompt": "light freckles across the nose",
+      "label": "light freckles across the nose"
+    },
+    {
+      "id": "610db53f",
+      "prompt": "sunspots",
+      "label": "sunspots"
+    },
+    {
+      "id": "6991cdf4",
+      "prompt": "age spots",
+      "label": "age spots"
+    },
+    {
+      "id": "139a61c3",
+      "prompt": "liver spots",
+      "label": "liver spots"
+    },
+    {
+      "id": "dd44636d",
+      "prompt": "mole",
+      "label": "mole"
+    },
+    {
+      "id": "0d7ecef2",
+      "prompt": "moles",
+      "label": "moles"
+    },
+    {
+      "id": "1e38f20b",
+      "prompt": "birthmark",
+      "label": "birthmark"
+    },
+    {
+      "id": "a42f13a4",
+      "prompt": "port-wine stain",
+      "label": "port-wine stain"
+    },
+    {
+      "id": "5a4e608e",
+      "prompt": "dimple",
+      "label": "dimple"
+    },
+    {
+      "id": "fdbc4a1f",
+      "prompt": "dimples",
+      "label": "dimples"
+    },
+    {
+      "id": "af7634aa",
+      "prompt": "cheek dimples",
+      "label": "cheek dimples"
+    },
+    {
+      "id": "e30ef0da",
+      "prompt": "back dimples",
+      "label": "back dimples"
+    },
+    {
+      "id": "dff23a15",
+      "prompt": "venus dimples",
+      "label": "venus dimples"
+    },
+    {
+      "id": "dc788ae3",
+      "prompt": "scar",
+      "label": "scar"
+    },
+    {
+      "id": "6942f6d9",
+      "prompt": "scars",
+      "label": "scars"
+    },
+    {
+      "id": "48fe128b",
+      "prompt": "facial scar",
+      "label": "facial scar"
+    },
+    {
+      "id": "dadccc83",
+      "prompt": "surgical scar",
+      "label": "surgical scar"
+    },
+    {
+      "id": "e5b4e1e6",
+      "prompt": "stretch marks",
+      "label": "stretch marks"
+    },
+    {
+      "id": "c1e8c92a",
+      "prompt": "cellulite",
+      "label": "cellulite"
+    },
+    {
+      "id": "9b8d8c81",
+      "prompt": "goosebumps",
+      "label": "goosebumps"
+    },
+    {
+      "id": "22aaf16c",
+      "prompt": "gooseflesh",
+      "label": "gooseflesh"
+    },
+    {
+      "id": "9097668e",
+      "prompt": "wrinkles",
+      "label": "wrinkles"
+    },
+    {
+      "id": "c4ac6f17",
+      "prompt": "fine lines",
+      "label": "fine lines"
+    },
+    {
+      "id": "f400ca76",
+      "prompt": "crow's feet",
+      "label": "crow's feet"
+    },
+    {
+      "id": "eb1bdfb6",
+      "prompt": "laugh lines",
+      "label": "laugh lines"
+    },
+    {
+      "id": "7ebe859b",
+      "prompt": "smile lines",
+      "label": "smile lines"
+    },
+    {
+      "id": "70899d7f",
+      "prompt": "frown lines",
+      "label": "frown lines"
+    },
+    {
+      "id": "7ed39be1",
+      "prompt": "forehead lines",
+      "label": "forehead lines"
+    },
+    {
+      "id": "c1f5a760",
+      "prompt": "neck lines",
+      "label": "neck lines"
+    },
+    {
+      "id": "6a9f6429",
+      "prompt": "bruise",
+      "label": "bruise"
+    },
+    {
+      "id": "9d1dbe14",
+      "prompt": "bruises",
+      "label": "bruises"
+    },
+    {
+      "id": "d74e6c1c",
+      "prompt": "hickey",
+      "label": "hickey"
+    },
+    {
+      "id": "91232017",
+      "prompt": "love bite",
+      "label": "love bite"
+    },
+    {
+      "id": "dbeed8c3",
+      "prompt": "rash",
+      "label": "rash"
+    },
+    {
+      "id": "a88f2372",
       "prompt": "light blush",
       "label": "light blush"
+    },
+    {
+      "id": "e3e2c6f8",
+      "prompt": "blush",
+      "label": "blush"
+    },
+    {
+      "id": "998f6569",
+      "prompt": "flushed skin",
+      "label": "flushed skin"
+    },
+    {
+      "id": "63c784cc",
+      "prompt": "sunburn",
+      "label": "sunburn"
+    },
+    {
+      "id": "fd3f9f2c",
+      "prompt": "tan lines",
+      "label": "tan lines"
+    },
+    {
+      "id": "8a4633ae",
+      "prompt": "bikini tan lines",
+      "label": "bikini tan lines"
+    },
+    {
+      "id": "762b2236",
+      "prompt": "veins",
+      "label": "veins"
+    },
+    {
+      "id": "746b5f6f",
+      "prompt": "visible veins",
+      "label": "visible veins"
+    },
+    {
+      "id": "df1958b2",
+      "prompt": "spider veins",
+      "label": "spider veins"
     }
-  ]
+  ],
+  "traits": []
 }

@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "label": "Film types",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "d9980266",
+      "prompt": "35mm film",
+      "label": "35mm film"
+    },
+    {
+      "id": "3e28b086",
+      "prompt": "16mm film",
+      "label": "16mm film"
+    },
+    {
+      "id": "3be6bf1a",
+      "prompt": "8mm film",
+      "label": "8mm film"
+    },
+    {
+      "id": "733a2da3",
+      "prompt": "super 8 film",
+      "label": "super 8 film"
+    },
+    {
+      "id": "106879a8",
+      "prompt": "medium format film",
+      "label": "medium format film"
+    },
+    {
+      "id": "292902eb",
+      "prompt": "120 film",
+      "label": "120 film"
+    },
+    {
+      "id": "8a55314e",
+      "prompt": "large format film",
+      "label": "large format film"
+    },
+    {
+      "id": "57ca6f10",
+      "prompt": "polaroid film",
+      "label": "polaroid film"
+    },
+    {
+      "id": "b70a1ec5",
+      "prompt": "instant film",
+      "label": "instant film"
+    },
+    {
+      "id": "bffe72a6",
+      "prompt": "color negative film",
+      "label": "color negative film"
+    },
+    {
+      "id": "13004ca1",
+      "prompt": "color slide film",
+      "label": "color slide film"
+    },
+    {
+      "id": "3be5a4c2",
+      "prompt": "reversal film",
+      "label": "reversal film"
+    },
+    {
+      "id": "a3b6c46e",
+      "prompt": "black and white film",
+      "label": "black and white film"
+    },
+    {
+      "id": "76515b21",
+      "prompt": "monochrome film",
+      "label": "monochrome film"
+    },
+    {
+      "id": "f2fc001d",
+      "prompt": "infrared film",
+      "label": "infrared film"
+    },
+    {
+      "id": "c200787e",
+      "prompt": "ortho film",
+      "label": "ortho film"
+    },
+    {
+      "id": "b372eef6",
+      "prompt": "panchromatic film",
+      "label": "panchromatic film"
+    },
+    {
+      "id": "4e9fa742",
+      "prompt": "cinematography film",
+      "label": "cinematography film"
+    },
+    {
+      "id": "0a96b122",
+      "prompt": "motion picture film",
+      "label": "motion picture film"
+    },
+    {
+      "id": "7bf5417b",
+      "prompt": "kodak portra 400",
+      "label": "kodak portra 400"
+    },
+    {
+      "id": "42b80a7b",
+      "prompt": "kodak portra 800",
+      "label": "kodak portra 800"
+    },
+    {
+      "id": "5a6d9662",
+      "prompt": "kodak portra 160",
+      "label": "kodak portra 160"
+    },
+    {
+      "id": "70d5a391",
+      "prompt": "kodak ektar 100",
+      "label": "kodak ektar 100"
+    },
+    {
+      "id": "a6f085a7",
+      "prompt": "kodak gold 200",
+      "label": "kodak gold 200"
+    },
+    {
+      "id": "3de5f79a",
+      "prompt": "kodak ultramax 400",
+      "label": "kodak ultramax 400"
+    },
+    {
+      "id": "f3ea22b1",
+      "prompt": "kodak tri-x 400",
+      "label": "kodak tri-x 400"
+    },
+    {
+      "id": "ef41919f",
+      "prompt": "kodak double-x 5222",
+      "label": "kodak double-x 5222"
+    },
+    {
+      "id": "1d46a0ad",
+      "prompt": "kodak vision3 500t",
+      "label": "kodak vision3 500t"
+    },
+    {
+      "id": "5c88e99b",
+      "prompt": "kodak vision3 250d",
+      "label": "kodak vision3 250d"
+    },
+    {
+      "id": "a3d3f043",
+      "prompt": "kodak vision3 50d",
+      "label": "kodak vision3 50d"
+    },
+    {
+      "id": "cd9c1ae7",
+      "prompt": "kodak ektachrome e100",
+      "label": "kodak ektachrome e100"
+    },
+    {
+      "id": "d3b75854",
+      "prompt": "kodak tmax 400",
+      "label": "kodak tmax 400"
+    },
+    {
+      "id": "d1c62472",
+      "prompt": "kodak tmax 100",
+      "label": "kodak tmax 100"
+    },
+    {
+      "id": "3c322c22",
+      "prompt": "fujifilm superia 400",
+      "label": "fujifilm superia 400"
+    },
+    {
+      "id": "8f3df27f",
+      "prompt": "fujifilm velvia 50",
+      "label": "fujifilm velvia 50"
+    },
+    {
+      "id": "c7b6c49e",
+      "prompt": "fujifilm provia 100f",
+      "label": "fujifilm provia 100f"
+    },
+    {
+      "id": "43a17ee6",
+      "prompt": "fujifilm pro 400h",
+      "label": "fujifilm pro 400h"
+    },
+    {
+      "id": "33f2d1c7",
+      "prompt": "fujifilm neopan 400",
+      "label": "fujifilm neopan 400"
+    },
+    {
+      "id": "a73b15db",
+      "prompt": "ilford hp5 plus 400",
+      "label": "ilford hp5 plus 400"
+    },
+    {
+      "id": "9629aff4",
+      "prompt": "ilford delta 400",
+      "label": "ilford delta 400"
+    },
+    {
+      "id": "226bfe4b",
+      "prompt": "ilford pan f plus 50",
+      "label": "ilford pan f plus 50"
+    },
+    {
+      "id": "731c936e",
+      "prompt": "cinestill 800t",
+      "label": "cinestill 800t"
+    },
+    {
+      "id": "c7482373",
+      "prompt": "cinestill 50d",
+      "label": "cinestill 50d"
+    },
+    {
+      "id": "ec4bc538",
+      "prompt": "lomography lomochrome purple",
+      "label": "lomography lomochrome purple"
+    },
+    {
+      "id": "b8d3b186",
+      "prompt": "lomography lomochrome turquoise",
+      "label": "lomography lomochrome turquoise"
+    },
+    {
+      "id": "9d618623",
+      "prompt": "lomography color negative 800",
+      "label": "lomography color negative 800"
+    },
+    {
+      "id": "f6ef561e",
+      "prompt": "expired film",
+      "label": "expired film"
+    },
+    {
+      "id": "7efbd8af",
+      "prompt": "cross-processed film",
+      "label": "cross-processed film"
+    },
+    {
+      "id": "2358adb8",
+      "prompt": "redscale film",
+      "label": "redscale film"
+    }
+  ]
+}

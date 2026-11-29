@@ -50,6 +50,212 @@
       "id": "b82df7f9",
       "prompt": "heterochromia",
       "label": "heterochromia"
+    },
+    {
+      "id": "e4e9a334",
+      "prompt": "light brown eyes",
+      "label": "light brown eyes"
+    },
+    {
+      "id": "22e91634",
+      "prompt": "chestnut eyes",
+      "label": "chestnut eyes"
+    },
+    {
+      "id": "b1ea36f3",
+      "prompt": "chocolate brown eyes",
+      "label": "chocolate brown eyes"
+    },
+    {
+      "id": "194dd73f",
+      "prompt": "golden eyes",
+      "label": "golden eyes"
+    },
+    {
+      "id": "e5b1a5a8",
+      "prompt": "honey eyes",
+      "label": "honey eyes"
+    },
+    {
+      "id": "c59ad288",
+      "prompt": "emerald green eyes",
+      "label": "emerald green eyes"
+    },
+    {
+      "id": "6f1b7521",
+      "prompt": "forest green eyes",
+      "label": "forest green eyes"
+    },
+    {
+      "id": "1b5c5a87",
+      "prompt": "olive green eyes",
+      "label": "olive green eyes"
+    },
+    {
+      "id": "b5c7d164",
+      "prompt": "jade green eyes",
+      "label": "jade green eyes"
+    },
+    {
+      "id": "7bf57eac",
+      "prompt": "mint green eyes",
+      "label": "mint green eyes"
+    },
+    {
+      "id": "13495b88",
+      "prompt": "light blue eyes",
+      "label": "light blue eyes"
+    },
+    {
+      "id": "df0811c6",
+      "prompt": "sky blue eyes",
+      "label": "sky blue eyes"
+    },
+    {
+      "id": "bc5f24d5",
+      "prompt": "ice blue eyes",
+      "label": "ice blue eyes"
+    },
+    {
+      "id": "bcb931c3",
+      "prompt": "baby blue eyes",
+      "label": "baby blue eyes"
+    },
+    {
+      "id": "3849fc0e",
+      "prompt": "deep blue eyes",
+      "label": "deep blue eyes"
+    },
+    {
+      "id": "0574f1dc",
+      "prompt": "sapphire blue eyes",
+      "label": "sapphire blue eyes"
+    },
+    {
+      "id": "c490364d",
+      "prompt": "cobalt blue eyes",
+      "label": "cobalt blue eyes"
+    },
+    {
+      "id": "5bf1a55f",
+      "prompt": "ocean blue eyes",
+      "label": "ocean blue eyes"
+    },
+    {
+      "id": "7352ca3a",
+      "prompt": "turquoise eyes",
+      "label": "turquoise eyes"
+    },
+    {
+      "id": "b19440d4",
+      "prompt": "aqua eyes",
+      "label": "aqua eyes"
+    },
+    {
+      "id": "cd23cfb2",
+      "prompt": "teal eyes",
+      "label": "teal eyes"
+    },
+    {
+      "id": "e093b2e8",
+      "prompt": "light gray eyes",
+      "label": "light gray eyes"
+    },
+    {
+      "id": "b08e5c86",
+      "prompt": "dark gray eyes",
+      "label": "dark gray eyes"
+    },
+    {
+      "id": "5b8a5cc4",
+      "prompt": "steel gray eyes",
+      "label": "steel gray eyes"
+    },
+    {
+      "id": "e2aa393a",
+      "prompt": "silver eyes",
+      "label": "silver eyes"
+    },
+    {
+      "id": "76ddee69",
+      "prompt": "blue-gray eyes",
+      "label": "blue-gray eyes"
+    },
+    {
+      "id": "2a5a6f36",
+      "prompt": "green-gray eyes",
+      "label": "green-gray eyes"
+    },
+    {
+      "id": "803ee79c",
+      "prompt": "black eyes",
+      "label": "black eyes"
+    },
+    {
+      "id": "a506f72b",
+      "prompt": "obsidian eyes",
+      "label": "obsidian eyes"
+    },
+    {
+      "id": "026b7cd6",
+      "prompt": "sectoral heterochromia eyes",
+      "label": "sectoral heterochromia eyes"
+    },
+    {
+      "id": "89ddf122",
+      "prompt": "central heterochromia eyes",
+      "label": "central heterochromia eyes"
+    },
+    {
+      "id": "5fc55476",
+      "prompt": "red eyes",
+      "label": "red eyes"
+    },
+    {
+      "id": "5eb08b34",
+      "prompt": "crimson eyes",
+      "label": "crimson eyes"
+    },
+    {
+      "id": "53aaffb2",
+      "prompt": "violet eyes",
+      "label": "violet eyes"
+    },
+    {
+      "id": "6510f37d",
+      "prompt": "purple eyes",
+      "label": "purple eyes"
+    },
+    {
+      "id": "b9b91a3c",
+      "prompt": "lavender eyes",
+      "label": "lavender eyes"
+    },
+    {
+      "id": "f2652bde",
+      "prompt": "pink eyes",
+      "label": "pink eyes"
+    },
+    {
+      "id": "4a1c1e04",
+      "prompt": "yellow eyes",
+      "label": "yellow eyes"
+    },
+    {
+      "id": "7e23616e",
+      "prompt": "white eyes",
+      "label": "white eyes"
+    },
+    {
+      "id": "475ea6e8",
+      "prompt": "glowing eyes",
+      "label": "glowing eyes"
+    },
+    {
+      "id": "686590ac",
+      "prompt": "luminescent eyes",
+      "label": "luminescent eyes"
     }
-  ]
+  ],
+  "traits": []
 }

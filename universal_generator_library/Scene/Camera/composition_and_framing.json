@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "label": "Composition and Framing",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "1e2091bc",
+      "prompt": "rule of thirds",
+      "label": "rule of thirds"
+    },
+    {
+      "id": "1260f542",
+      "prompt": "centered composition",
+      "label": "centered composition"
+    },
+    {
+      "id": "cd6bd86f",
+      "prompt": "symmetrical composition",
+      "label": "symmetrical composition"
+    },
+    {
+      "id": "1f09f604",
+      "prompt": "asymmetrical composition",
+      "label": "asymmetrical composition"
+    },
+    {
+      "id": "7f84d935",
+      "prompt": "golden ratio",
+      "label": "golden ratio"
+    },
+    {
+      "id": "3cefa0f6",
+      "prompt": "fibonacci spiral",
+      "label": "fibonacci spiral"
+    },
+    {
+      "id": "93224db2",
+      "prompt": "leading lines",
+      "label": "leading lines"
+    },
+    {
+      "id": "cd7f80e0",
+      "prompt": "converging lines",
+      "label": "converging lines"
+    },
+    {
+      "id": "2ec25efc",
+      "prompt": "diagonal composition",
+      "label": "diagonal composition"
+    },
+    {
+      "id": "89c34908",
+      "prompt": "s-curve composition",
+      "label": "s-curve composition"
+    },
+    {
+      "id": "aaf0c65e",
+      "prompt": "triangular composition",
+      "label": "triangular composition"
+    },
+    {
+      "id": "cbb8d61b",
+      "prompt": "dynamic diagonals",
+      "label": "dynamic diagonals"
+    },
+    {
+      "id": "fcf09a87",
+      "prompt": "framing within a frame",
+      "label": "framing within a frame"
+    },
+    {
+      "id": "8ae26c2e",
+      "prompt": "natural framing",
+      "label": "natural framing"
+    },
+    {
+      "id": "c9cf5393",
+      "prompt": "negative space",
+      "label": "negative space"
+    },
+    {
+      "id": "a60d65f0",
+      "prompt": "minimalist composition",
+      "label": "minimalist composition"
+    },
+    {
+      "id": "b3cc0a23",
+      "prompt": "cluttered composition",
+      "label": "cluttered composition"
+    },
+    {
+      "id": "aac942fb",
+      "prompt": "dense composition",
+      "label": "dense composition"
+    },
+    {
+      "id": "e44d691e",
+      "prompt": "layered composition",
+      "label": "layered composition"
+    },
+    {
+      "id": "3cf47c52",
+      "prompt": "depth layers",
+      "label": "depth layers"
+    },
+    {
+      "id": "79687559",
+      "prompt": "foreground framing",
+      "label": "foreground framing"
+    },
+    {
+      "id": "190fc666",
+      "prompt": "balanced composition",
+      "label": "balanced composition"
+    },
+    {
+      "id": "3ea6f185",
+      "prompt": "unbalanced composition",
+      "label": "unbalanced composition"
+    },
+    {
+      "id": "a3d16d44",
+      "prompt": "off-center framing",
+      "label": "off-center framing"
+    },
+    {
+      "id": "d69ae10c",
+      "prompt": "headroom",
+      "label": "headroom"
+    },
+    {
+      "id": "37e664d5",
+      "prompt": "tight framing",
+      "label": "tight framing"
+    },
+    {
+      "id": "20e63bf4",
+      "prompt": "loose framing",
+      "label": "loose framing"
+    },
+    {
+      "id": "cd37e57e",
+      "prompt": "dutch tilt framing",
+      "label": "dutch tilt framing"
+    },
+    {
+      "id": "e9e3ea0d",
+      "prompt": "cantilevered composition",
+      "label": "cantilevered composition"
+    },
+    {
+      "id": "a6834e31",
+      "prompt": "radial composition",
+      "label": "radial composition"
+    },
+    {
+      "id": "55c15aaf",
+      "prompt": "grid composition",
+      "label": "grid composition"
+    },
+    {
+      "id": "d561aa4b",
+      "prompt": "pattern repetition",
+      "label": "pattern repetition"
+    },
+    {
+      "id": "49c52308",
+      "prompt": "rhythm and repetition",
+      "label": "rhythm and repetition"
+    },
+    {
+      "id": "683cfe6f",
+      "prompt": "visual balance",
+      "label": "visual balance"
+    },
+    {
+      "id": "3c083934",
+      "prompt": "tension and balance",
+      "label": "tension and balance"
+    },
+    {
+      "id": "9a72828f",
+      "prompt": "open framing",
+      "label": "open framing"
+    },
+    {
+      "id": "39f95700",
+      "prompt": "closed framing",
+      "label": "closed framing"
+    },
+    {
+      "id": "31a002e1",
+      "prompt": "cropped framing",
+      "label": "cropped framing"
+    },
+    {
+      "id": "4d244ce0",
+      "prompt": "unconventional framing",
+      "label": "unconventional framing"
+    },
+    {
+      "id": "cf10c89d",
+      "prompt": "bird's-eye grid",
+      "label": "bird's-eye grid"
+    },
+    {
+      "id": "88760031",
+      "prompt": "horizon line low",
+      "label": "horizon line low"
+    },
+    {
+      "id": "688b8991",
+      "prompt": "horizon line high",
+      "label": "horizon line high"
+    },
+    {
+      "id": "af16cab1",
+      "prompt": "split composition",
+      "label": "split composition"
+    },
+    {
+      "id": "741a9757",
+      "prompt": "diptych layout",
+      "label": "diptych layout"
+    },
+    {
+      "id": "c462b024",
+      "prompt": "triptych layout",
+      "label": "triptych layout"
+    },
+    {
+      "id": "15756a43",
+      "prompt": "panoramic framing",
+      "label": "panoramic framing"
+    },
+    {
+      "id": "9b418cdf",
+      "prompt": "wide aspect framing",
+      "label": "wide aspect framing"
+    },
+    {
+      "id": "939042f9",
+      "prompt": "square framing",
+      "label": "square framing"
+    },
+    {
+      "id": "743ef498",
+      "prompt": "vertical framing",
+      "label": "vertical framing"
+    }
+  ]
+}

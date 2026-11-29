@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "label": "Metals and Hard Materials",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "6473bb58",
+      "prompt": "gold",
+      "label": "gold"
+    },
+    {
+      "id": "8f35c1f7",
+      "prompt": "rose gold",
+      "label": "rose gold"
+    },
+    {
+      "id": "5ac22900",
+      "prompt": "white gold",
+      "label": "white gold"
+    },
+    {
+      "id": "725df234",
+      "prompt": "silver",
+      "label": "silver"
+    },
+    {
+      "id": "c0008be6",
+      "prompt": "sterling silver",
+      "label": "sterling silver"
+    },
+    {
+      "id": "cb98df4b",
+      "prompt": "platinum",
+      "label": "platinum"
+    },
+    {
+      "id": "5a63555e",
+      "prompt": "bronze",
+      "label": "bronze"
+    },
+    {
+      "id": "a23a55cc",
+      "prompt": "brass",
+      "label": "brass"
+    },
+    {
+      "id": "b2bf2f71",
+      "prompt": "copper",
+      "label": "copper"
+    },
+    {
+      "id": "e77ea595",
+      "prompt": "steel",
+      "label": "steel"
+    },
+    {
+      "id": "cbf3fce0",
+      "prompt": "stainless steel",
+      "label": "stainless steel"
+    },
+    {
+      "id": "3c5eac41",
+      "prompt": "iron",
+      "label": "iron"
+    },
+    {
+      "id": "1f67100f",
+      "prompt": "chrome",
+      "label": "chrome"
+    },
+    {
+      "id": "8641d7d4",
+      "prompt": "titanium",
+      "label": "titanium"
+    },
+    {
+      "id": "907680eb",
+      "prompt": "aluminum",
+      "label": "aluminum"
+    },
+    {
+      "id": "18ddccde",
+      "prompt": "pewter",
+      "label": "pewter"
+    },
+    {
+      "id": "afe82d2d",
+      "prompt": "gunmetal",
+      "label": "gunmetal"
+    },
+    {
+      "id": "9cccc0c4",
+      "prompt": "metallic",
+      "label": "metallic"
+    },
+    {
+      "id": "a5a32a84",
+      "prompt": "brushed metal",
+      "label": "brushed metal"
+    },
+    {
+      "id": "78e7f13a",
+      "prompt": "polished metal",
+      "label": "polished metal"
+    },
+    {
+      "id": "207cfd0a",
+      "prompt": "rusted metal",
+      "label": "rusted metal"
+    }
+  ]
+}

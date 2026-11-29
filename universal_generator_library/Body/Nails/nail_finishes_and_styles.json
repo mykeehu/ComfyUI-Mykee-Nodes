@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "label": "Nail finishes and styles",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "15c1e8c9",
+      "prompt": "glossy nails",
+      "label": "glossy nails"
+    },
+    {
+      "id": "d80a16b2",
+      "prompt": "high-gloss nails",
+      "label": "high-gloss nails"
+    },
+    {
+      "id": "6679a891",
+      "prompt": "matte nails",
+      "label": "matte nails"
+    },
+    {
+      "id": "01a6b2e2",
+      "prompt": "velvet nails",
+      "label": "velvet nails"
+    },
+    {
+      "id": "ee31e7a3",
+      "prompt": "chrome nails",
+      "label": "chrome nails"
+    },
+    {
+      "id": "05d8276f",
+      "prompt": "metallic nails",
+      "label": "metallic nails"
+    },
+    {
+      "id": "84114d62",
+      "prompt": "mirror nails",
+      "label": "mirror nails"
+    },
+    {
+      "id": "6041d673",
+      "prompt": "pearl nails",
+      "label": "pearl nails"
+    },
+    {
+      "id": "dfb3dd0d",
+      "prompt": "pearlescent nails",
+      "label": "pearlescent nails"
+    },
+    {
+      "id": "9a26a5bd",
+      "prompt": "iridescent nails",
+      "label": "iridescent nails"
+    },
+    {
+      "id": "3bdc48f1",
+      "prompt": "holographic nails",
+      "label": "holographic nails"
+    },
+    {
+      "id": "b42b82fa",
+      "prompt": "glitter nails",
+      "label": "glitter nails"
+    },
+    {
+      "id": "88b6d873",
+      "prompt": "sparkly nails",
+      "label": "sparkly nails"
+    },
+    {
+      "id": "0a5a6ca2",
+      "prompt": "shimmer nails",
+      "label": "shimmer nails"
+    },
+    {
+      "id": "56600d84",
+      "prompt": "jelly nails",
+      "label": "jelly nails"
+    },
+    {
+      "id": "c68a9e13",
+      "prompt": "translucent nails",
+      "label": "translucent nails"
+    },
+    {
+      "id": "a59c46b7",
+      "prompt": "sheer nails",
+      "label": "sheer nails"
+    },
+    {
+      "id": "58284a7d",
+      "prompt": "french manicure nails",
+      "label": "french manicure nails"
+    },
+    {
+      "id": "704c746c",
+      "prompt": "reverse french nails",
+      "label": "reverse french nails"
+    },
+    {
+      "id": "8f131aa8",
+      "prompt": "colored french tip nails",
+      "label": "colored french tip nails"
+    },
+    {
+      "id": "6a488867",
+      "prompt": "ombre nails",
+      "label": "ombre nails"
+    },
+    {
+      "id": "9908d31b",
+      "prompt": "gradient nails",
+      "label": "gradient nails"
+    },
+    {
+      "id": "f4a374d7",
+      "prompt": "aura nails",
+      "label": "aura nails"
+    },
+    {
+      "id": "11c3235c",
+      "prompt": "tortoiseshell nails",
+      "label": "tortoiseshell nails"
+    },
+    {
+      "id": "be21b1df",
+      "prompt": "marble nails",
+      "label": "marble nails"
+    },
+    {
+      "id": "cc29fdaf",
+      "prompt": "floral nails",
+      "label": "floral nails"
+    },
+    {
+      "id": "09a1b83b",
+      "prompt": "abstract nails",
+      "label": "abstract nails"
+    },
+    {
+      "id": "2fb6064e",
+      "prompt": "geometric nails",
+      "label": "geometric nails"
+    },
+    {
+      "id": "e5653f5d",
+      "prompt": "polka dot nails",
+      "label": "polka dot nails"
+    },
+    {
+      "id": "c8b9d684",
+      "prompt": "striped nails",
+      "label": "striped nails"
+    },
+    {
+      "id": "64d5483c",
+      "prompt": "animal print nails",
+      "label": "animal print nails"
+    },
+    {
+      "id": "ae923373",
+      "prompt": "leopard print nails",
+      "label": "leopard print nails"
+    },
+    {
+      "id": "75689344",
+      "prompt": "zebra print nails",
+      "label": "zebra print nails"
+    },
+    {
+      "id": "ccca3d01",
+      "prompt": "cow print nails",
+      "label": "cow print nails"
+    },
+    {
+      "id": "46d2c3cd",
+      "prompt": "goth nails",
+      "label": "goth nails"
+    },
+    {
+      "id": "e7aa7e96",
+      "prompt": "minimalist nails",
+      "label": "minimalist nails"
+    },
+    {
+      "id": "e3fe2347",
+      "prompt": "clean girl nails",
+      "label": "clean girl nails"
+    }
+  ],
+  "traits": []
+}

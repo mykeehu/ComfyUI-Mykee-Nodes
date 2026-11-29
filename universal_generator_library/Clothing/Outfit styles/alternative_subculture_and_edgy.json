@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "label": "Alternative, Subculture and Edgy",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "c7a86069",
+      "prompt": "goth outfit",
+      "label": "goth outfit"
+    },
+    {
+      "id": "26687d6a",
+      "prompt": "gothic fashion",
+      "label": "gothic fashion"
+    },
+    {
+      "id": "b04b0fc3",
+      "prompt": "cyberpunk outfit",
+      "label": "cyberpunk outfit"
+    },
+    {
+      "id": "ac26ddd6",
+      "prompt": "steampunk outfit",
+      "label": "steampunk outfit"
+    },
+    {
+      "id": "6f3a00be",
+      "prompt": "emo outfit",
+      "label": "emo outfit"
+    },
+    {
+      "id": "8376fb2a",
+      "prompt": "punk outfit",
+      "label": "punk outfit"
+    },
+    {
+      "id": "5f6fe9eb",
+      "prompt": "rocker style",
+      "label": "rocker style"
+    },
+    {
+      "id": "e340d69a",
+      "prompt": "biker style",
+      "label": "biker style"
+    },
+    {
+      "id": "9b9e7a46",
+      "prompt": "alt outfit",
+      "label": "alt outfit"
+    },
+    {
+      "id": "eb5d9cd4",
+      "prompt": "alternative fashion",
+      "label": "alternative fashion"
+    },
+    {
+      "id": "e02e616f",
+      "prompt": "scene style",
+      "label": "scene style"
+    },
+    {
+      "id": "7dde961d",
+      "prompt": "lolita fashion",
+      "label": "lolita fashion"
+    },
+    {
+      "id": "09cc379e",
+      "prompt": "pastel goth",
+      "label": "pastel goth"
+    },
+    {
+      "id": "e28305c5",
+      "prompt": "techwear outfit",
+      "label": "techwear outfit"
+    },
+    {
+      "id": "6a6b6b02",
+      "prompt": "rave outfit",
+      "label": "rave outfit"
+    }
+  ],
+  "traits": []
+}

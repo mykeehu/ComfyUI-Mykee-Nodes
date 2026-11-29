@@ -5,6 +5,10 @@
   "max": 0,
   "order": 71,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "5e313d10",
@@ -35,6 +39,96 @@
       "id": "583599e9",
       "prompt": "night",
       "label": "night"
+    },
+    {
+      "id": "1861df4f",
+      "prompt": "dawn",
+      "label": "dawn"
+    },
+    {
+      "id": "ae1c9a17",
+      "prompt": "daybreak",
+      "label": "daybreak"
+    },
+    {
+      "id": "08d592aa",
+      "prompt": "morning",
+      "label": "morning"
+    },
+    {
+      "id": "00fdd982",
+      "prompt": "mid-morning",
+      "label": "mid-morning"
+    },
+    {
+      "id": "cae6db43",
+      "prompt": "late morning",
+      "label": "late morning"
+    },
+    {
+      "id": "5be2457b",
+      "prompt": "noon",
+      "label": "noon"
+    },
+    {
+      "id": "d64cb3b3",
+      "prompt": "early afternoon",
+      "label": "early afternoon"
+    },
+    {
+      "id": "c7902e86",
+      "prompt": "afternoon",
+      "label": "afternoon"
+    },
+    {
+      "id": "24ebd7a9",
+      "prompt": "dusk",
+      "label": "dusk"
+    },
+    {
+      "id": "97ca4ed1",
+      "prompt": "twilight",
+      "label": "twilight"
+    },
+    {
+      "id": "2d484a3f",
+      "prompt": "evening",
+      "label": "evening"
+    },
+    {
+      "id": "6d7b7cff",
+      "prompt": "late evening",
+      "label": "late evening"
+    },
+    {
+      "id": "4d1285cf",
+      "prompt": "nighttime",
+      "label": "nighttime"
+    },
+    {
+      "id": "73489e2b",
+      "prompt": "late night",
+      "label": "late night"
+    },
+    {
+      "id": "4e6fdb28",
+      "prompt": "midnight",
+      "label": "midnight"
+    },
+    {
+      "id": "fb09c47f",
+      "prompt": "past midnight",
+      "label": "past midnight"
+    },
+    {
+      "id": "fa12c9d2",
+      "prompt": "witching hour",
+      "label": "witching hour"
+    },
+    {
+      "id": "02272cbd",
+      "prompt": "predawn",
+      "label": "predawn"
     }
   ]
 }

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "label": "Back, waist and hip transitions",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "efe02ee4",
+      "prompt": "arched back",
+      "label": "arched back"
+    },
+    {
+      "id": "04c922a1",
+      "prompt": "curved back",
+      "label": "curved back"
+    },
+    {
+      "id": "a8a2063b",
+      "prompt": "muscular back",
+      "label": "muscular back"
+    },
+    {
+      "id": "3d5cbfa8",
+      "prompt": "defined back",
+      "label": "defined back"
+    },
+    {
+      "id": "a1fe0cb2",
+      "prompt": "narrow waist",
+      "label": "narrow waist"
+    },
+    {
+      "id": "7a085137",
+      "prompt": "slender waist",
+      "label": "slender waist"
+    },
+    {
+      "id": "abfc21a0",
+      "prompt": "small waist",
+      "label": "small waist"
+    },
+    {
+      "id": "2cf9256d",
+      "prompt": "defined waist",
+      "label": "defined waist"
+    },
+    {
+      "id": "286d8d34",
+      "prompt": "wide hips",
+      "label": "wide hips"
+    },
+    {
+      "id": "65fbfc5a",
+      "prompt": "curvy hips",
+      "label": "curvy hips"
+    },
+    {
+      "id": "7b3f6f0f",
+      "prompt": "narrow hips",
+      "label": "narrow hips"
+    },
+    {
+      "id": "af2d4e1b",
+      "prompt": "full hips",
+      "label": "full hips"
+    },
+    {
+      "id": "28cf4498",
+      "prompt": "hip dips",
+      "label": "hip dips"
+    },
+    {
+      "id": "261c1aeb",
+      "prompt": "defined lower back",
+      "label": "defined lower back"
+    }
+  ],
+  "traits": []
+}

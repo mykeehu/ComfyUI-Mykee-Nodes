@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "label": "Fit and Silhouette",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "b2f8b934",
+      "prompt": "tight",
+      "label": "tight"
+    },
+    {
+      "id": "4a435110",
+      "prompt": "skin-tight",
+      "label": "skin-tight"
+    },
+    {
+      "id": "46e5e04f",
+      "prompt": "skintight",
+      "label": "skintight"
+    },
+    {
+      "id": "dca20474",
+      "prompt": "form-fitting",
+      "label": "form-fitting"
+    },
+    {
+      "id": "7c7a117f",
+      "prompt": "bodycon",
+      "label": "bodycon"
+    },
+    {
+      "id": "65e6c3fa",
+      "prompt": "fitted",
+      "label": "fitted"
+    },
+    {
+      "id": "7cbe06f4",
+      "prompt": "tailored",
+      "label": "tailored"
+    },
+    {
+      "id": "19d15aa8",
+      "prompt": "slim-fit",
+      "label": "slim-fit"
+    },
+    {
+      "id": "fa71a274",
+      "prompt": "regular-fit",
+      "label": "regular-fit"
+    },
+    {
+      "id": "8ad19293",
+      "prompt": "relaxed-fit",
+      "label": "relaxed-fit"
+    },
+    {
+      "id": "6acee09b",
+      "prompt": "loose",
+      "label": "loose"
+    },
+    {
+      "id": "ec553834",
+      "prompt": "loose-fitting",
+      "label": "loose-fitting"
+    },
+    {
+      "id": "b68c2b22",
+      "prompt": "baggy",
+      "label": "baggy"
+    },
+    {
+      "id": "b8d74fa3",
+      "prompt": "oversized",
+      "label": "oversized"
+    },
+    {
+      "id": "44e3fd1a",
+      "prompt": "boxy",
+      "label": "boxy"
+    },
+    {
+      "id": "be03370f",
+      "prompt": "flowy",
+      "label": "flowy"
+    },
+    {
+      "id": "1a51ddf9",
+      "prompt": "draped",
+      "label": "draped"
+    },
+    {
+      "id": "1e997a4c",
+      "prompt": "billowy",
+      "label": "billowy"
+    },
+    {
+      "id": "b7a1a76c",
+      "prompt": "structured",
+      "label": "structured"
+    },
+    {
+      "id": "6f02c472",
+      "prompt": "structured-shoulder",
+      "label": "structured shoulders"
+    },
+    {
+      "id": "0c944083",
+      "prompt": "cinched-waist",
+      "label": "cinched waist"
+    },
+    {
+      "id": "3e54f38d",
+      "prompt": "high-waisted",
+      "label": "high-waisted"
+    },
+    {
+      "id": "36fba958",
+      "prompt": "mid-rise",
+      "label": "mid-rise"
+    },
+    {
+      "id": "16d914b6",
+      "prompt": "low-rise",
+      "label": "low-rise"
+    },
+    {
+      "id": "fcf32f36",
+      "prompt": "drop-waist",
+      "label": "drop-waist"
+    },
+    {
+      "id": "0bec8376",
+      "prompt": "empire-waist",
+      "label": "empire-waist"
+    },
+    {
+      "id": "726915e4",
+      "prompt": "a-line",
+      "label": "a-line"
+    },
+    {
+      "id": "bc08be63",
+      "prompt": "hourglass-silhouette",
+      "label": "hourglass silhouette"
+    },
+    {
+      "id": "365a0e9c",
+      "prompt": "mermaid-silhouette",
+      "label": "mermaid silhouette"
+    },
+    {
+      "id": "545c5d4a",
+      "prompt": "flared",
+      "label": "flared"
+    },
+    {
+      "id": "27b831e0",
+      "prompt": "cropped",
+      "label": "cropped"
+    },
+    {
+      "id": "1f78c5bb",
+      "prompt": "tucked-in",
+      "label": "tucked-in"
+    },
+    {
+      "id": "458cb819",
+      "prompt": "untucked",
+      "label": "untucked"
+    },
+    {
+      "id": "98f4cd49",
+      "prompt": "layered",
+      "label": "layered"
+    }
+  ]
+}

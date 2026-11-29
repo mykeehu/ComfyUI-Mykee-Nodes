@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "label": "Nail type",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "b99ad6d8",
+      "prompt": "almond nails",
+      "label": "almond nails"
+    },
+    {
+      "id": "cbc8ebb3",
+      "prompt": "round nails",
+      "label": "round nails"
+    },
+    {
+      "id": "5873b014",
+      "prompt": "square nails",
+      "label": "square nails"
+    },
+    {
+      "id": "dd33cf58",
+      "prompt": "squoval nails",
+      "label": "squoval nails"
+    },
+    {
+      "id": "411cdf30",
+      "prompt": "oval nails",
+      "label": "oval nails"
+    },
+    {
+      "id": "a0cdcd5d",
+      "prompt": "stiletto nails",
+      "label": "stiletto nails"
+    },
+    {
+      "id": "316dab45",
+      "prompt": "coffin nails",
+      "label": "coffin nails"
+    },
+    {
+      "id": "dec5283f",
+      "prompt": "ballerina nails",
+      "label": "ballerina nails"
+    },
+    {
+      "id": "1a358796",
+      "prompt": "pointy nails",
+      "label": "pointy nails"
+    },
+    {
+      "id": "e8e9149f",
+      "prompt": "pointed nails",
+      "label": "pointed nails"
+    },
+    {
+      "id": "76ee8111",
+      "prompt": "lipstick nails",
+      "label": "lipstick nails"
+    },
+    {
+      "id": "b22038a9",
+      "prompt": "flare nails",
+      "label": "flare nails"
+    },
+    {
+      "id": "b54b0621",
+      "prompt": "duck nails",
+      "label": "duck nails"
+    },
+    {
+      "id": "39b84e4f",
+      "prompt": "edge nails",
+      "label": "edge nails"
+    },
+    {
+      "id": "ebf0e712",
+      "prompt": "arrow nails",
+      "label": "arrow nails"
+    },
+    {
+      "id": "0e98973e",
+      "prompt": "pipe nails",
+      "label": "pipe nails"
+    },
+    {
+      "id": "9a8767fe",
+      "prompt": "mandarine nails",
+      "label": "mandarine nails"
+    },
+    {
+      "id": "e07288d7",
+      "prompt": "short nails",
+      "label": "short nails"
+    },
+    {
+      "id": "14b0060f",
+      "prompt": "medium-length nails",
+      "label": "medium-length nails"
+    },
+    {
+      "id": "927f9183",
+      "prompt": "long nails",
+      "label": "long nails"
+    },
+    {
+      "id": "8cbe40a1",
+      "prompt": "extra-long nails",
+      "label": "extra-long nails"
+    },
+    {
+      "id": "1a1d1b61",
+      "prompt": "natural nails",
+      "label": "natural nails"
+    },
+    {
+      "id": "82783a6b",
+      "prompt": "bare nails",
+      "label": "bare nails"
+    },
+    {
+      "id": "45d3fd94",
+      "prompt": "unpolished nails",
+      "label": "unpolished nails"
+    },
+    {
+      "id": "70f1d6a4",
+      "prompt": "trimmed nails",
+      "label": "trimmed nails"
+    },
+    {
+      "id": "6578074f",
+      "prompt": "bitten nails",
+      "label": "bitten nails"
+    },
+    {
+      "id": "9d447902",
+      "prompt": "stubby nails",
+      "label": "stubby nails"
+    }
+  ],
+  "traits": []
+}

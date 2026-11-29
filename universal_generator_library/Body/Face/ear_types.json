@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "label": "Ear types",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "04b6801d",
+      "prompt": "small ears",
+      "label": "small ears"
+    },
+    {
+      "id": "f562fc6b",
+      "prompt": "large ears",
+      "label": "large ears"
+    },
+    {
+      "id": "e68b352f",
+      "prompt": "pointed ears",
+      "label": "pointed ears"
+    },
+    {
+      "id": "6c5944bd",
+      "prompt": "elf ears",
+      "label": "elf ears"
+    },
+    {
+      "id": "520e8c92",
+      "prompt": "rounded ears",
+      "label": "rounded ears"
+    },
+    {
+      "id": "4653b7e9",
+      "prompt": "protruding ears",
+      "label": "protruding ears"
+    },
+    {
+      "id": "d150784e",
+      "prompt": "flat ears",
+      "label": "flat ears"
+    },
+    {
+      "id": "72047195",
+      "prompt": "close-set ears",
+      "label": "close-set ears"
+    },
+    {
+      "id": "55632b7f",
+      "prompt": "pierced ears",
+      "label": "pierced ears"
+    },
+    {
+      "id": "8f3c0484",
+      "prompt": "stretched earlobes",
+      "label": "stretched earlobes"
+    },
+    {
+      "id": "4b0d93c2",
+      "prompt": "gauged ears",
+      "label": "gauged ears"
+    }
+  ],
+  "traits": []
+}

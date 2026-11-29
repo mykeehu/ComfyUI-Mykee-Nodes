@@ -5,6 +5,10 @@
   "max": 0,
   "order": 60,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "50a7be5b",
@@ -65,6 +69,756 @@
       "id": "70b18d7c",
       "prompt": "snowy village",
       "label": "snowy village"
+    },
+    {
+      "id": "19dee943",
+      "prompt": "bedroom",
+      "label": "bedroom"
+    },
+    {
+      "id": "89defca9",
+      "prompt": "living room",
+      "label": "living room"
+    },
+    {
+      "id": "1fd84533",
+      "prompt": "kitchen",
+      "label": "kitchen"
+    },
+    {
+      "id": "4302e0e8",
+      "prompt": "bathroom",
+      "label": "bathroom"
+    },
+    {
+      "id": "a3f824a6",
+      "prompt": "shower",
+      "label": "shower"
+    },
+    {
+      "id": "55f5fe51",
+      "prompt": "bathtub",
+      "label": "bathtub"
+    },
+    {
+      "id": "11c46636",
+      "prompt": "hallway",
+      "label": "hallway"
+    },
+    {
+      "id": "f3062ed9",
+      "prompt": "staircase",
+      "label": "staircase"
+    },
+    {
+      "id": "63b5c444",
+      "prompt": "balcony",
+      "label": "balcony"
+    },
+    {
+      "id": "b519fc2a",
+      "prompt": "rooftop",
+      "label": "rooftop"
+    },
+    {
+      "id": "90c78cac",
+      "prompt": "penthouse",
+      "label": "penthouse"
+    },
+    {
+      "id": "7f6b111d",
+      "prompt": "loft apartment",
+      "label": "loft apartment"
+    },
+    {
+      "id": "f3e5fb13",
+      "prompt": "minimalist apartment",
+      "label": "minimalist apartment"
+    },
+    {
+      "id": "04690d7b",
+      "prompt": "luxury villa",
+      "label": "luxury villa"
+    },
+    {
+      "id": "71a49ad5",
+      "prompt": "mansion",
+      "label": "mansion"
+    },
+    {
+      "id": "e5e24115",
+      "prompt": "cabin",
+      "label": "cabin"
+    },
+    {
+      "id": "d60b489a",
+      "prompt": "wooden cabin",
+      "label": "wooden cabin"
+    },
+    {
+      "id": "e9cf2eed",
+      "prompt": "cottage",
+      "label": "cottage"
+    },
+    {
+      "id": "b665b032",
+      "prompt": "conservatory",
+      "label": "conservatory"
+    },
+    {
+      "id": "b243c021",
+      "prompt": "greenhouse",
+      "label": "greenhouse"
+    },
+    {
+      "id": "ad74302d",
+      "prompt": "home office",
+      "label": "home office"
+    },
+    {
+      "id": "39d0096a",
+      "prompt": "bookstore",
+      "label": "bookstore"
+    },
+    {
+      "id": "979a1cfb",
+      "prompt": "coffee shop",
+      "label": "coffee shop"
+    },
+    {
+      "id": "c836db8b",
+      "prompt": "cafe",
+      "label": "cafe"
+    },
+    {
+      "id": "179979bf",
+      "prompt": "restaurant",
+      "label": "restaurant"
+    },
+    {
+      "id": "77a8c866",
+      "prompt": "bistro",
+      "label": "bistro"
+    },
+    {
+      "id": "691fb772",
+      "prompt": "bar",
+      "label": "bar"
+    },
+    {
+      "id": "1f274e63",
+      "prompt": "pub",
+      "label": "pub"
+    },
+    {
+      "id": "963a1beb",
+      "prompt": "nightclub",
+      "label": "nightclub"
+    },
+    {
+      "id": "b49f7e42",
+      "prompt": "lounge",
+      "label": "lounge"
+    },
+    {
+      "id": "6aac8f66",
+      "prompt": "hotel room",
+      "label": "hotel room"
+    },
+    {
+      "id": "954bc100",
+      "prompt": "hotel lobby",
+      "label": "hotel lobby"
+    },
+    {
+      "id": "1675fc57",
+      "prompt": "gym",
+      "label": "gym"
+    },
+    {
+      "id": "b6635067",
+      "prompt": "fitness studio",
+      "label": "fitness studio"
+    },
+    {
+      "id": "e8851a82",
+      "prompt": "yoga studio",
+      "label": "yoga studio"
+    },
+    {
+      "id": "4a37ed3f",
+      "prompt": "dance studio",
+      "label": "dance studio"
+    },
+    {
+      "id": "fa48ee58",
+      "prompt": "locker room",
+      "label": "locker room"
+    },
+    {
+      "id": "0ff3de56",
+      "prompt": "sauna",
+      "label": "sauna"
+    },
+    {
+      "id": "29efa04e",
+      "prompt": "spa",
+      "label": "spa"
+    },
+    {
+      "id": "86dd89e8",
+      "prompt": "indoor pool",
+      "label": "indoor pool"
+    },
+    {
+      "id": "e3867136",
+      "prompt": "swimming pool",
+      "label": "swimming pool"
+    },
+    {
+      "id": "169f08e6",
+      "prompt": "art gallery",
+      "label": "art gallery"
+    },
+    {
+      "id": "b7d0a173",
+      "prompt": "museum",
+      "label": "museum"
+    },
+    {
+      "id": "6ca3f69a",
+      "prompt": "theater",
+      "label": "theater"
+    },
+    {
+      "id": "ffdad7a2",
+      "prompt": "cinema",
+      "label": "cinema"
+    },
+    {
+      "id": "43b8a73b",
+      "prompt": "concert hall",
+      "label": "concert hall"
+    },
+    {
+      "id": "aa2a0811",
+      "prompt": "recording studio",
+      "label": "recording studio"
+    },
+    {
+      "id": "46149e61",
+      "prompt": "photo studio",
+      "label": "photo studio"
+    },
+    {
+      "id": "d53e07dd",
+      "prompt": "plain studio background",
+      "label": "plain studio background"
+    },
+    {
+      "id": "63d60504",
+      "prompt": "seamless backdrop",
+      "label": "seamless backdrop"
+    },
+    {
+      "id": "6658b4c4",
+      "prompt": "office",
+      "label": "office"
+    },
+    {
+      "id": "5a275edf",
+      "prompt": "boardroom",
+      "label": "boardroom"
+    },
+    {
+      "id": "ae38fdcd",
+      "prompt": "coworking space",
+      "label": "coworking space"
+    },
+    {
+      "id": "3cf5e32a",
+      "prompt": "classroom",
+      "label": "classroom"
+    },
+    {
+      "id": "c78d9de9",
+      "prompt": "university campus",
+      "label": "university campus"
+    },
+    {
+      "id": "9ca8ed38",
+      "prompt": "hospital room",
+      "label": "hospital room"
+    },
+    {
+      "id": "246c1d1e",
+      "prompt": "laboratory",
+      "label": "laboratory"
+    },
+    {
+      "id": "74f10ac3",
+      "prompt": "workshop",
+      "label": "workshop"
+    },
+    {
+      "id": "ce1a8b50",
+      "prompt": "garage",
+      "label": "garage"
+    },
+    {
+      "id": "a003c147",
+      "prompt": "warehouse",
+      "label": "warehouse"
+    },
+    {
+      "id": "09c0949b",
+      "prompt": "abandoned warehouse",
+      "label": "abandoned warehouse"
+    },
+    {
+      "id": "674dba33",
+      "prompt": "factory",
+      "label": "factory"
+    },
+    {
+      "id": "817c2806",
+      "prompt": "subway station",
+      "label": "subway station"
+    },
+    {
+      "id": "5dd17f5f",
+      "prompt": "train station",
+      "label": "train station"
+    },
+    {
+      "id": "6a6f18ba",
+      "prompt": "airport terminal",
+      "label": "airport terminal"
+    },
+    {
+      "id": "eb6dc03b",
+      "prompt": "airplane cabin",
+      "label": "airplane cabin"
+    },
+    {
+      "id": "3453a6c5",
+      "prompt": "car interior",
+      "label": "car interior"
+    },
+    {
+      "id": "d2071db3",
+      "prompt": "backseat of a car",
+      "label": "backseat of a car"
+    },
+    {
+      "id": "7c7430cd",
+      "prompt": "alleyway",
+      "label": "alleyway"
+    },
+    {
+      "id": "6ac87858",
+      "prompt": "back alley",
+      "label": "back alley"
+    },
+    {
+      "id": "4141cfa6",
+      "prompt": "cobblestone street",
+      "label": "cobblestone street"
+    },
+    {
+      "id": "e3cf8b31",
+      "prompt": "crosswalk",
+      "label": "crosswalk"
+    },
+    {
+      "id": "a8cb6073",
+      "prompt": "sidewalk",
+      "label": "sidewalk"
+    },
+    {
+      "id": "43c95901",
+      "prompt": "downtown",
+      "label": "downtown"
+    },
+    {
+      "id": "ddee4aae",
+      "prompt": "skyline",
+      "label": "skyline"
+    },
+    {
+      "id": "17ca5a0e",
+      "prompt": "cityscape",
+      "label": "cityscape"
+    },
+    {
+      "id": "618b801c",
+      "prompt": "chinatown",
+      "label": "chinatown"
+    },
+    {
+      "id": "10bf9b98",
+      "prompt": "neon-lit street",
+      "label": "neon-lit street"
+    },
+    {
+      "id": "2367940f",
+      "prompt": "street market",
+      "label": "street market"
+    },
+    {
+      "id": "16112743",
+      "prompt": "shopping mall",
+      "label": "shopping mall"
+    },
+    {
+      "id": "f36e1ecd",
+      "prompt": "boutique",
+      "label": "boutique"
+    },
+    {
+      "id": "aaba1438",
+      "prompt": "arcade",
+      "label": "arcade"
+    },
+    {
+      "id": "902c4b17",
+      "prompt": "amusement park",
+      "label": "amusement park"
+    },
+    {
+      "id": "6f3ac976",
+      "prompt": "carnival",
+      "label": "carnival"
+    },
+    {
+      "id": "6aad0666",
+      "prompt": "pier",
+      "label": "pier"
+    },
+    {
+      "id": "d7507a93",
+      "prompt": "boardwalk",
+      "label": "boardwalk"
+    },
+    {
+      "id": "3e240282",
+      "prompt": "harbor",
+      "label": "harbor"
+    },
+    {
+      "id": "612022c1",
+      "prompt": "marina",
+      "label": "marina"
+    },
+    {
+      "id": "677ac02f",
+      "prompt": "yacht",
+      "label": "yacht"
+    },
+    {
+      "id": "e2e55bae",
+      "prompt": "bridge",
+      "label": "bridge"
+    },
+    {
+      "id": "abb12c21",
+      "prompt": "overpass",
+      "label": "overpass"
+    },
+    {
+      "id": "83d7bdaf",
+      "prompt": "tunnel",
+      "label": "tunnel"
+    },
+    {
+      "id": "42e335f3",
+      "prompt": "parking garage",
+      "label": "parking garage"
+    },
+    {
+      "id": "cef47a86",
+      "prompt": "gas station",
+      "label": "gas station"
+    },
+    {
+      "id": "e2e783b0",
+      "prompt": "diner",
+      "label": "diner"
+    },
+    {
+      "id": "fdb004dc",
+      "prompt": "park",
+      "label": "park"
+    },
+    {
+      "id": "1d806299",
+      "prompt": "city park",
+      "label": "city park"
+    },
+    {
+      "id": "6607d6df",
+      "prompt": "botanical garden",
+      "label": "botanical garden"
+    },
+    {
+      "id": "00e784fb",
+      "prompt": "courtyard",
+      "label": "courtyard"
+    },
+    {
+      "id": "cb08d981",
+      "prompt": "plaza",
+      "label": "plaza"
+    },
+    {
+      "id": "af9407ba",
+      "prompt": "town square",
+      "label": "town square"
+    },
+    {
+      "id": "a78514bf",
+      "prompt": "fountain",
+      "label": "fountain"
+    },
+    {
+      "id": "2735a4e9",
+      "prompt": "forest",
+      "label": "forest"
+    },
+    {
+      "id": "2f397ac5",
+      "prompt": "woods",
+      "label": "woods"
+    },
+    {
+      "id": "38781733",
+      "prompt": "pine forest",
+      "label": "pine forest"
+    },
+    {
+      "id": "c60b049c",
+      "prompt": "bamboo forest",
+      "label": "bamboo forest"
+    },
+    {
+      "id": "76aaabc1",
+      "prompt": "rainforest",
+      "label": "rainforest"
+    },
+    {
+      "id": "10ff900c",
+      "prompt": "jungle",
+      "label": "jungle"
+    },
+    {
+      "id": "2a084e30",
+      "prompt": "meadow",
+      "label": "meadow"
+    },
+    {
+      "id": "86941444",
+      "prompt": "flower field",
+      "label": "flower field"
+    },
+    {
+      "id": "3a58b7a0",
+      "prompt": "lavender field",
+      "label": "lavender field"
+    },
+    {
+      "id": "80c559cd",
+      "prompt": "wheat field",
+      "label": "wheat field"
+    },
+    {
+      "id": "07fa8f2c",
+      "prompt": "sunflower field",
+      "label": "sunflower field"
+    },
+    {
+      "id": "591ecdad",
+      "prompt": "vineyard",
+      "label": "vineyard"
+    },
+    {
+      "id": "c1415002",
+      "prompt": "orchard",
+      "label": "orchard"
+    },
+    {
+      "id": "c141548c",
+      "prompt": "countryside",
+      "label": "countryside"
+    },
+    {
+      "id": "1fcd7128",
+      "prompt": "farmland",
+      "label": "farmland"
+    },
+    {
+      "id": "4f0f470c",
+      "prompt": "barn",
+      "label": "barn"
+    },
+    {
+      "id": "9400797e",
+      "prompt": "ranch",
+      "label": "ranch"
+    },
+    {
+      "id": "0c68ea1e",
+      "prompt": "mountain",
+      "label": "mountain"
+    },
+    {
+      "id": "6495dcf2",
+      "prompt": "mountain peak",
+      "label": "mountain peak"
+    },
+    {
+      "id": "c3dc3dfd",
+      "prompt": "cliff",
+      "label": "cliff"
+    },
+    {
+      "id": "5669297e",
+      "prompt": "canyon",
+      "label": "canyon"
+    },
+    {
+      "id": "49922e80",
+      "prompt": "valley",
+      "label": "valley"
+    },
+    {
+      "id": "17657644",
+      "prompt": "cave",
+      "label": "cave"
+    },
+    {
+      "id": "af1b38c9",
+      "prompt": "waterfall",
+      "label": "waterfall"
+    },
+    {
+      "id": "23f7a8e2",
+      "prompt": "riverbank",
+      "label": "riverbank"
+    },
+    {
+      "id": "4ddd0abf",
+      "prompt": "lakeside",
+      "label": "lakeside"
+    },
+    {
+      "id": "ef16215b",
+      "prompt": "pond",
+      "label": "pond"
+    },
+    {
+      "id": "5399a836",
+      "prompt": "swamp",
+      "label": "swamp"
+    },
+    {
+      "id": "0f44d8c9",
+      "prompt": "beach",
+      "label": "beach"
+    },
+    {
+      "id": "34e16747",
+      "prompt": "rocky beach",
+      "label": "rocky beach"
+    },
+    {
+      "id": "8fea5f8b",
+      "prompt": "tropical beach",
+      "label": "tropical beach"
+    },
+    {
+      "id": "a1a56fd0",
+      "prompt": "coastline",
+      "label": "coastline"
+    },
+    {
+      "id": "aa59d034",
+      "prompt": "ocean shore",
+      "label": "ocean shore"
+    },
+    {
+      "id": "8826a0bd",
+      "prompt": "sand dunes",
+      "label": "sand dunes"
+    },
+    {
+      "id": "c2268d8e",
+      "prompt": "desert",
+      "label": "desert"
+    },
+    {
+      "id": "c8ae9269",
+      "prompt": "glacier",
+      "label": "glacier"
+    },
+    {
+      "id": "cbf24b4c",
+      "prompt": "snowy landscape",
+      "label": "snowy landscape"
+    },
+    {
+      "id": "52c52b02",
+      "prompt": "winter forest",
+      "label": "winter forest"
+    },
+    {
+      "id": "92cdaef2",
+      "prompt": "castle",
+      "label": "castle"
+    },
+    {
+      "id": "10364759",
+      "prompt": "palace",
+      "label": "palace"
+    },
+    {
+      "id": "1bb04553",
+      "prompt": "ruins",
+      "label": "ruins"
+    },
+    {
+      "id": "3eb13a80",
+      "prompt": "ancient ruins",
+      "label": "ancient ruins"
+    },
+    {
+      "id": "7cc079a0",
+      "prompt": "temple",
+      "label": "temple"
+    },
+    {
+      "id": "05608c5c",
+      "prompt": "cathedral",
+      "label": "cathedral"
+    },
+    {
+      "id": "86a4181e",
+      "prompt": "church",
+      "label": "church"
+    },
+    {
+      "id": "047426e4",
+      "prompt": "chapel",
+      "label": "chapel"
+    },
+    {
+      "id": "4c105a5d",
+      "prompt": "monastery",
+      "label": "monastery"
+    },
+    {
+      "id": "1a4b6de3",
+      "prompt": "cemetery",
+      "label": "cemetery"
     }
   ]
 }

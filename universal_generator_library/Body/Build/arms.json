@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "label": "Arms",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "dfd4328e",
+      "prompt": "long arms",
+      "label": "long arms"
+    },
+    {
+      "id": "207a17e3",
+      "prompt": "short arms",
+      "label": "short arms"
+    },
+    {
+      "id": "e2b24d3c",
+      "prompt": "slender arms",
+      "label": "slender arms"
+    },
+    {
+      "id": "1b0b8609",
+      "prompt": "thin arms",
+      "label": "thin arms"
+    },
+    {
+      "id": "244602a4",
+      "prompt": "skinny arms",
+      "label": "skinny arms"
+    },
+    {
+      "id": "b8dceec5",
+      "prompt": "delicate arms",
+      "label": "delicate arms"
+    },
+    {
+      "id": "be88a25d",
+      "prompt": "petite arms",
+      "label": "petite arms"
+    },
+    {
+      "id": "0eb9879e",
+      "prompt": "toned arms",
+      "label": "toned arms"
+    },
+    {
+      "id": "09c51dd2",
+      "prompt": "defined arms",
+      "label": "defined arms"
+    },
+    {
+      "id": "76b919b2",
+      "prompt": "muscular arms",
+      "label": "muscular arms"
+    },
+    {
+      "id": "f14dc3f0",
+      "prompt": "bulky arms",
+      "label": "bulky arms"
+    },
+    {
+      "id": "63ce2f95",
+      "prompt": "buff arms",
+      "label": "buff arms"
+    },
+    {
+      "id": "67913b97",
+      "prompt": "chubby arms",
+      "label": "chubby arms"
+    },
+    {
+      "id": "60eff42d",
+      "prompt": "plump arms",
+      "label": "plump arms"
+    },
+    {
+      "id": "00b7fe90",
+      "prompt": "soft arms",
+      "label": "soft arms"
+    },
+    {
+      "id": "08e70283",
+      "prompt": "flabby arms",
+      "label": "flabby arms"
+    },
+    {
+      "id": "524da12c",
+      "prompt": "thick arms",
+      "label": "thick arms"
+    },
+    {
+      "id": "87679757",
+      "prompt": "heavy arms",
+      "label": "heavy arms"
+    },
+    {
+      "id": "b81848d1",
+      "prompt": "lanky arms",
+      "label": "lanky arms"
+    },
+    {
+      "id": "3ce60d1d",
+      "prompt": "boney arms",
+      "label": "boney arms"
+    },
+    {
+      "id": "90eb3312",
+      "prompt": "veiny arms",
+      "label": "veiny arms"
+    },
+    {
+      "id": "c85bb27e",
+      "prompt": "vascular arms",
+      "label": "vascular arms"
+    }
+  ],
+  "traits": []
+}

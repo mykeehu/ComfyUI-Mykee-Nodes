@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "label": "Drinks",
+  "type": "multi",
+  "max": 2,
+  "order": 100,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "8eb46fa0",
+      "prompt": "glass of red wine",
+      "label": "glass of red wine"
+    },
+    {
+      "id": "a56bf1ff",
+      "prompt": "glass of white wine",
+      "label": "glass of white wine"
+    },
+    {
+      "id": "59c37510",
+      "prompt": "glass of rosé",
+      "label": "glass of rosé"
+    },
+    {
+      "id": "9ae221da",
+      "prompt": "bottle of wine",
+      "label": "bottle of wine"
+    },
+    {
+      "id": "da7eee8e",
+      "prompt": "champagne",
+      "label": "champagne"
+    },
+    {
+      "id": "ac573077",
+      "prompt": "glass of champagne",
+      "label": "glass of champagne"
+    },
+    {
+      "id": "4b080336",
+      "prompt": "prosecco",
+      "label": "prosecco"
+    },
+    {
+      "id": "bdac3a9c",
+      "prompt": "sparkling wine",
+      "label": "sparkling wine"
+    },
+    {
+      "id": "76449522",
+      "prompt": "beer",
+      "label": "beer"
+    },
+    {
+      "id": "283f2f7d",
+      "prompt": "pint of beer",
+      "label": "pint of beer"
+    },
+    {
+      "id": "ee4cdf41",
+      "prompt": "bottle of beer",
+      "label": "bottle of beer"
+    },
+    {
+      "id": "96326dd1",
+      "prompt": "craft beer",
+      "label": "craft beer"
+    },
+    {
+      "id": "5e67498a",
+      "prompt": "cider",
+      "label": "cider"
+    },
+    {
+      "id": "88805b70",
+      "prompt": "whiskey",
+      "label": "whiskey"
+    },
+    {
+      "id": "f59ae84e",
+      "prompt": "glass of whiskey on the rocks",
+      "label": "glass of whiskey on the rocks"
+    },
+    {
+      "id": "3207243c",
+      "prompt": "bourbon",
+      "label": "bourbon"
+    },
+    {
+      "id": "4a173dbe",
+      "prompt": "scotch",
+      "label": "scotch"
+    },
+    {
+      "id": "1c2dc109",
+      "prompt": "brandy",
+      "label": "brandy"
+    },
+    {
+      "id": "47c85c00",
+      "prompt": "cognac",
+      "label": "cognac"
+    },
+    {
+      "id": "fb6faa92",
+      "prompt": "rum",
+      "label": "rum"
+    },
+    {
+      "id": "e75e2223",
+      "prompt": "vodka",
+      "label": "vodka"
+    },
+    {
+      "id": "4f1018e3",
+      "prompt": "gin and tonic",
+      "label": "gin and tonic"
+    },
+    {
+      "id": "0be36c4a",
+      "prompt": "tequila shot",
+      "label": "tequila shot"
+    },
+    {
+      "id": "32335614",
+      "prompt": "shots",
+      "label": "shots"
+    },
+    {
+      "id": "b5e9388a",
+      "prompt": "sake",
+      "label": "sake"
+    },
+    {
+      "id": "fde04f68",
+      "prompt": "pálinka",
+      "label": "pálinka"
+    },
+    {
+      "id": "2b2249ee",
+      "prompt": "martini",
+      "label": "martini"
+    },
+    {
+      "id": "8628ead3",
+      "prompt": "dirty martini",
+      "label": "dirty martini"
+    },
+    {
+      "id": "a45ffa67",
+      "prompt": "cosmopolitan",
+      "label": "cosmopolitan"
+    },
+    {
+      "id": "7f141cc4",
+      "prompt": "margarita",
+      "label": "margarita"
+    },
+    {
+      "id": "d720aa51",
+      "prompt": "mojito",
+      "label": "mojito"
+    },
+    {
+      "id": "134dba29",
+      "prompt": "piña colada",
+      "label": "piña colada"
+    },
+    {
+      "id": "e70eef6a",
+      "prompt": "daiquiri",
+      "label": "daiquiri"
+    },
+    {
+      "id": "51204802",
+      "prompt": "old fashioned",
+      "label": "old fashioned"
+    },
+    {
+      "id": "2f046e83",
+      "prompt": "negroni",
+      "label": "negroni"
+    },
+    {
+      "id": "c892f511",
+      "prompt": "manhattan",
+      "label": "manhattan"
+    },
+    {
+      "id": "fbaccd34",
+      "prompt": "aperol spritz",
+      "label": "aperol spritz"
+    },
+    {
+      "id": "bd12a397",
+      "prompt": "bloody mary",
+      "label": "bloody mary"
+    },
+    {
+      "id": "1f803200",
+      "prompt": "sangria",
+      "label": "sangria"
+    },
+    {
+      "id": "79e3c037",
+      "prompt": "cocktail",
+      "label": "cocktail"
+    },
+    {
+      "id": "601a8d3b",
+      "prompt": "colorful cocktail",
+      "label": "colorful cocktail"
+    },
+    {
+      "id": "bdde47c9",
+      "prompt": "coffee",
+      "label": "coffee"
+    },
+    {
+      "id": "2446c1f8",
+      "prompt": "cup of coffee",
+      "label": "cup of coffee"
+    },
+    {
+      "id": "40bd2744",
+      "prompt": "cappuccino",
+      "label": "cappuccino"
+    },
+    {
+      "id": "7623bf90",
+      "prompt": "latte",
+      "label": "latte"
+    },
+    {
+      "id": "2d3590eb",
+      "prompt": "latte art",
+      "label": "latte art"
+    },
+    {
+      "id": "c97c55e7",
+      "prompt": "iced coffee",
+      "label": "iced coffee"
+    },
+    {
+      "id": "ad70963b",
+      "prompt": "frappuccino",
+      "label": "frappuccino"
+    },
+    {
+      "id": "968fcfea",
+      "prompt": "hot chocolate",
+      "label": "hot chocolate"
+    },
+    {
+      "id": "252273ee",
+      "prompt": "tea",
+      "label": "tea"
+    },
+    {
+      "id": "f7d4c234",
+      "prompt": "cup of tea",
+      "label": "cup of tea"
+    },
+    {
+      "id": "d1ee61d1",
+      "prompt": "green tea",
+      "label": "green tea"
+    },
+    {
+      "id": "87ab380c",
+      "prompt": "matcha latte",
+      "label": "matcha latte"
+    },
+    {
+      "id": "39858aa5",
+      "prompt": "bubble tea",
+      "label": "bubble tea"
+    },
+    {
+      "id": "30cd2ee6",
+      "prompt": "iced tea",
+      "label": "iced tea"
+    },
+    {
+      "id": "65be36ba",
+      "prompt": "herbal tea",
+      "label": "herbal tea"
+    },
+    {
+      "id": "f3bd9f4a",
+      "prompt": "lemonade",
+      "label": "lemonade"
+    },
+    {
+      "id": "c20b0e13",
+      "prompt": "orange juice",
+      "label": "orange juice"
+    },
+    {
+      "id": "9ad7871f",
+      "prompt": "fresh juice",
+      "label": "fresh juice"
+    },
+    {
+      "id": "1ec55351",
+      "prompt": "smoothie",
+      "label": "smoothie"
+    },
+    {
+      "id": "e9295b3b",
+      "prompt": "milkshake",
+      "label": "milkshake"
+    },
+    {
+      "id": "2b4a6321",
+      "prompt": "milk",
+      "label": "milk"
+    },
+    {
+      "id": "6e7e19ad",
+      "prompt": "water",
+      "label": "water"
+    },
+    {
+      "id": "5f6152f1",
+      "prompt": "glass of water",
+      "label": "glass of water"
+    },
+    {
+      "id": "7131b2ec",
+      "prompt": "sparkling water",
+      "label": "sparkling water"
+    },
+    {
+      "id": "5c6a693b",
+      "prompt": "mineral water",
+      "label": "mineral water"
+    },
+    {
+      "id": "6e8d6a8a",
+      "prompt": "soda",
+      "label": "soda"
+    },
+    {
+      "id": "11800c93",
+      "prompt": "cola",
+      "label": "cola"
+    },
+    {
+      "id": "9b546d6d",
+      "prompt": "energy drink",
+      "label": "energy drink"
+    },
+    {
+      "id": "b08785d9",
+      "prompt": "coconut water",
+      "label": "coconut water"
+    },
+    {
+      "id": "5c3283ef",
+      "prompt": "mulled wine",
+      "label": "mulled wine"
+    },
+    {
+      "id": "c3e40273",
+      "prompt": "eggnog",
+      "label": "eggnog"
+    },
+    {
+      "id": "9a5e60a8",
+      "prompt": "absinthe",
+      "label": "absinthe"
+    },
+    {
+      "id": "8ec0f6af",
+      "prompt": "punch bowl",
+      "label": "punch bowl"
+    },
+    {
+      "id": "b8c57df8",
+      "prompt": "espresso",
+      "label": "espresso"
+    }
+  ]
+}

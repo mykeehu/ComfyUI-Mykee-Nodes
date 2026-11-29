@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "label": "Eyewear",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/metals_and_hard_materials",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials"
+  ],
+  "items": [
+    {
+      "id": "602270ae",
+      "prompt": "glasses",
+      "label": "glasses"
+    },
+    {
+      "id": "1fba2ae9",
+      "prompt": "eyeglasses",
+      "label": "eyeglasses"
+    },
+    {
+      "id": "b20b210f",
+      "prompt": "round glasses",
+      "label": "round glasses"
+    },
+    {
+      "id": "95835482",
+      "prompt": "wire-frame glasses",
+      "label": "wire-frame glasses"
+    },
+    {
+      "id": "2a90ce8f",
+      "prompt": "tortoiseshell glasses",
+      "label": "tortoiseshell glasses"
+    },
+    {
+      "id": "c26303e3",
+      "prompt": "cat-eye glasses",
+      "label": "cat-eye glasses"
+    },
+    {
+      "id": "a1df7249",
+      "prompt": "oversized glasses",
+      "label": "oversized glasses"
+    },
+    {
+      "id": "12193814",
+      "prompt": "square glasses",
+      "label": "square glasses"
+    },
+    {
+      "id": "3455dd2d",
+      "prompt": "aviator glasses",
+      "label": "aviator glasses"
+    },
+    {
+      "id": "bbf11eec",
+      "prompt": "browline glasses",
+      "label": "browline glasses"
+    },
+    {
+      "id": "fbec8e7c",
+      "prompt": "rimless glasses",
+      "label": "rimless glasses"
+    },
+    {
+      "id": "b20be328",
+      "prompt": "sunglasses",
+      "label": "sunglasses"
+    },
+    {
+      "id": "4ebdc778",
+      "prompt": "aviator sunglasses",
+      "label": "aviator sunglasses"
+    },
+    {
+      "id": "e36f9189",
+      "prompt": "cat-eye sunglasses",
+      "label": "cat-eye sunglasses"
+    },
+    {
+      "id": "b8106ecd",
+      "prompt": "round sunglasses",
+      "label": "round sunglasses"
+    },
+    {
+      "id": "79b0ba0f",
+      "prompt": "oversized sunglasses",
+      "label": "oversized sunglasses"
+    },
+    {
+      "id": "c49d9de4",
+      "prompt": "wayfarer sunglasses",
+      "label": "wayfarer sunglasses"
+    },
+    {
+      "id": "efa36318",
+      "prompt": "shield sunglasses",
+      "label": "shield sunglasses"
+    },
+    {
+      "id": "5850b3b9",
+      "prompt": "tinted glasses",
+      "label": "tinted glasses"
+    },
+    {
+      "id": "433536c1",
+      "prompt": "colored lenses",
+      "label": "colored lenses"
+    },
+    {
+      "id": "5eaf1faf",
+      "prompt": "monocle",
+      "label": "monocle"
+    }
+  ]
+}

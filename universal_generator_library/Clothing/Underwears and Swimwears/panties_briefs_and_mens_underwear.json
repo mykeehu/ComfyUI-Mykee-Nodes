@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "label": "Panties, Briefs and Men's Underwear",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "3e4f209b",
+      "prompt": "panties",
+      "label": "panties"
+    },
+    {
+      "id": "bb76a19b",
+      "prompt": "underwear",
+      "label": "underwear"
+    },
+    {
+      "id": "c93612a7",
+      "prompt": "briefs",
+      "label": "briefs"
+    },
+    {
+      "id": "80171896",
+      "prompt": "high-waisted briefs",
+      "label": "high-waisted briefs"
+    },
+    {
+      "id": "06eb1417",
+      "prompt": "bikini panties",
+      "label": "bikini panties"
+    },
+    {
+      "id": "d963e2aa",
+      "prompt": "hipster panties",
+      "label": "hipster panties"
+    },
+    {
+      "id": "060a9789",
+      "prompt": "boyshorts",
+      "label": "boyshorts"
+    },
+    {
+      "id": "6002b027",
+      "prompt": "cheeky panties",
+      "label": "cheeky panties"
+    },
+    {
+      "id": "938e2925",
+      "prompt": "thong",
+      "label": "thong"
+    },
+    {
+      "id": "9242b8b0",
+      "prompt": "g-string",
+      "label": "g-string"
+    },
+    {
+      "id": "63c2a18b",
+      "prompt": "v-string",
+      "label": "v-string"
+    },
+    {
+      "id": "237aced3",
+      "prompt": "lace panties",
+      "label": "lace panties"
+    },
+    {
+      "id": "0360de59",
+      "prompt": "satin panties",
+      "label": "satin panties"
+    },
+    {
+      "id": "8ba290d8",
+      "prompt": "mesh panties",
+      "label": "mesh panties"
+    },
+    {
+      "id": "8155f453",
+      "prompt": "seamless panties",
+      "label": "seamless panties"
+    },
+    {
+      "id": "f43aa947",
+      "prompt": "crotchless panties",
+      "label": "crotchless panties"
+    },
+    {
+      "id": "e4b09b5c",
+      "prompt": "boxers",
+      "label": "boxers"
+    },
+    {
+      "id": "f876c79d",
+      "prompt": "boxer briefs",
+      "label": "boxer briefs"
+    },
+    {
+      "id": "3fcbb41f",
+      "prompt": "trunks",
+      "label": "trunks"
+    },
+    {
+      "id": "e731ce2b",
+      "prompt": "men's briefs",
+      "label": "men's briefs"
+    },
+    {
+      "id": "58b58cf9",
+      "prompt": "jockstrap",
+      "label": "jockstrap"
+    }
+  ]
+}

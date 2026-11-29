@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "label": "Food",
+  "type": "multi",
+  "max": 3,
+  "order": 100,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "5b9fef57",
+      "prompt": "breakfast",
+      "label": "breakfast"
+    },
+    {
+      "id": "1e0a17da",
+      "prompt": "full english breakfast",
+      "label": "full english breakfast"
+    },
+    {
+      "id": "0b4e7d9a",
+      "prompt": "pancakes",
+      "label": "pancakes"
+    },
+    {
+      "id": "4c0388ff",
+      "prompt": "stack of pancakes with syrup",
+      "label": "stack of pancakes with syrup"
+    },
+    {
+      "id": "a10a1bf7",
+      "prompt": "waffles",
+      "label": "waffles"
+    },
+    {
+      "id": "9092c026",
+      "prompt": "french toast",
+      "label": "french toast"
+    },
+    {
+      "id": "ceb1cb76",
+      "prompt": "croissants",
+      "label": "croissants"
+    },
+    {
+      "id": "629ce16c",
+      "prompt": "pain au chocolat",
+      "label": "pain au chocolat"
+    },
+    {
+      "id": "fd58811b",
+      "prompt": "bagels",
+      "label": "bagels"
+    },
+    {
+      "id": "172ed640",
+      "prompt": "eggs benedict",
+      "label": "eggs benedict"
+    },
+    {
+      "id": "3b306bab",
+      "prompt": "scrambled eggs",
+      "label": "scrambled eggs"
+    },
+    {
+      "id": "1b064658",
+      "prompt": "omelette",
+      "label": "omelette"
+    },
+    {
+      "id": "97efea96",
+      "prompt": "bacon and eggs",
+      "label": "bacon and eggs"
+    },
+    {
+      "id": "897b0588",
+      "prompt": "avocado toast",
+      "label": "avocado toast"
+    },
+    {
+      "id": "430f4f3a",
+      "prompt": "granola bowl",
+      "label": "granola bowl"
+    },
+    {
+      "id": "024a3397",
+      "prompt": "yogurt parfait",
+      "label": "yogurt parfait"
+    },
+    {
+      "id": "989f49fa",
+      "prompt": "fruit bowl",
+      "label": "fruit bowl"
+    },
+    {
+      "id": "e379d236",
+      "prompt": "smoothie bowl",
+      "label": "smoothie bowl"
+    },
+    {
+      "id": "e3f033c7",
+      "prompt": "sandwich",
+      "label": "sandwich"
+    },
+    {
+      "id": "217c9e4f",
+      "prompt": "club sandwich",
+      "label": "club sandwich"
+    },
+    {
+      "id": "1dafcc06",
+      "prompt": "burger",
+      "label": "burger"
+    },
+    {
+      "id": "98de137d",
+      "prompt": "cheeseburger",
+      "label": "cheeseburger"
+    },
+    {
+      "id": "b75aae65",
+      "prompt": "hot dog",
+      "label": "hot dog"
+    },
+    {
+      "id": "f06f6ead",
+      "prompt": "fries",
+      "label": "fries"
+    },
+    {
+      "id": "574e0c8c",
+      "prompt": "pizza",
+      "label": "pizza"
+    },
+    {
+      "id": "0817dfc7",
+      "prompt": "slice of pizza",
+      "label": "slice of pizza"
+    },
+    {
+      "id": "8aaec259",
+      "prompt": "pasta",
+      "label": "pasta"
+    },
+    {
+      "id": "67467a5e",
+      "prompt": "spaghetti",
+      "label": "spaghetti"
+    },
+    {
+      "id": "57e4d2f1",
+      "prompt": "carbonara",
+      "label": "carbonara"
+    },
+    {
+      "id": "48fdea83",
+      "prompt": "lasagna",
+      "label": "lasagna"
+    },
+    {
+      "id": "d7b03c7d",
+      "prompt": "risotto",
+      "label": "risotto"
+    },
+    {
+      "id": "78e3b3de",
+      "prompt": "ramen",
+      "label": "ramen"
+    },
+    {
+      "id": "de759cb1",
+      "prompt": "sushi",
+      "label": "sushi"
+    },
+    {
+      "id": "ad2127f5",
+      "prompt": "sashimi",
+      "label": "sashimi"
+    },
+    {
+      "id": "fc4fddc6",
+      "prompt": "dumplings",
+      "label": "dumplings"
+    },
+    {
+      "id": "1c290a3e",
+      "prompt": "dim sum",
+      "label": "dim sum"
+    },
+    {
+      "id": "16ce50a0",
+      "prompt": "noodles",
+      "label": "noodles"
+    },
+    {
+      "id": "a1b76323",
+      "prompt": "fried rice",
+      "label": "fried rice"
+    },
+    {
+      "id": "0bc6b03d",
+      "prompt": "curry",
+      "label": "curry"
+    },
+    {
+      "id": "cbcc79cb",
+      "prompt": "tacos",
+      "label": "tacos"
+    },
+    {
+      "id": "737a6777",
+      "prompt": "burritos",
+      "label": "burritos"
+    },
+    {
+      "id": "3c4c3a47",
+      "prompt": "nachos",
+      "label": "nachos"
+    },
+    {
+      "id": "3861357f",
+      "prompt": "quesadilla",
+      "label": "quesadilla"
+    },
+    {
+      "id": "ef2403fc",
+      "prompt": "salad",
+      "label": "salad"
+    },
+    {
+      "id": "fe118ae6",
+      "prompt": "caesar salad",
+      "label": "caesar salad"
+    },
+    {
+      "id": "c4ab1ae6",
+      "prompt": "soup",
+      "label": "soup"
+    },
+    {
+      "id": "0d6d264c",
+      "prompt": "goulash",
+      "label": "goulash"
+    },
+    {
+      "id": "14edd808",
+      "prompt": "stew",
+      "label": "stew"
+    },
+    {
+      "id": "408b1a5c",
+      "prompt": "steak",
+      "label": "steak"
+    },
+    {
+      "id": "a663099b",
+      "prompt": "roast chicken",
+      "label": "roast chicken"
+    },
+    {
+      "id": "d15ead1c",
+      "prompt": "roast beef",
+      "label": "roast beef"
+    },
+    {
+      "id": "4c52645c",
+      "prompt": "grilled fish",
+      "label": "grilled fish"
+    },
+    {
+      "id": "7e25697c",
+      "prompt": "lobster",
+      "label": "lobster"
+    },
+    {
+      "id": "89334aa5",
+      "prompt": "oysters",
+      "label": "oysters"
+    },
+    {
+      "id": "f630dd19",
+      "prompt": "shrimp",
+      "label": "shrimp"
+    },
+    {
+      "id": "47e9778d",
+      "prompt": "seafood platter",
+      "label": "seafood platter"
+    },
+    {
+      "id": "87ef3121",
+      "prompt": "cheese platter",
+      "label": "cheese platter"
+    },
+    {
+      "id": "636cee0f",
+      "prompt": "charcuterie board",
+      "label": "charcuterie board"
+    },
+    {
+      "id": "89a834d9",
+      "prompt": "tapas",
+      "label": "tapas"
+    },
+    {
+      "id": "362d9d91",
+      "prompt": "bread and butter",
+      "label": "bread and butter"
+    },
+    {
+      "id": "855fc705",
+      "prompt": "fresh bread",
+      "label": "fresh bread"
+    },
+    {
+      "id": "53229841",
+      "prompt": "baguette",
+      "label": "baguette"
+    },
+    {
+      "id": "52308c6d",
+      "prompt": "pretzel",
+      "label": "pretzel"
+    },
+    {
+      "id": "33c70809",
+      "prompt": "popcorn",
+      "label": "popcorn"
+    },
+    {
+      "id": "0eb508ec",
+      "prompt": "chips",
+      "label": "chips"
+    },
+    {
+      "id": "991e9225",
+      "prompt": "sweets",
+      "label": "sweets"
+    },
+    {
+      "id": "68d890c1",
+      "prompt": "chocolate",
+      "label": "chocolate"
+    },
+    {
+      "id": "463f82f6",
+      "prompt": "box of chocolates",
+      "label": "box of chocolates"
+    },
+    {
+      "id": "6cba6950",
+      "prompt": "chocolate-covered strawberries",
+      "label": "chocolate-covered strawberries"
+    },
+    {
+      "id": "4ed9d0eb",
+      "prompt": "strawberries",
+      "label": "strawberries"
+    },
+    {
+      "id": "dba0fbef",
+      "prompt": "cherries",
+      "label": "cherries"
+    },
+    {
+      "id": "c562030e",
+      "prompt": "grapes",
+      "label": "grapes"
+    },
+    {
+      "id": "166cdf65",
+      "prompt": "apples",
+      "label": "apples"
+    },
+    {
+      "id": "0433ac25",
+      "prompt": "oranges",
+      "label": "oranges"
+    },
+    {
+      "id": "edbf5f46",
+      "prompt": "banana",
+      "label": "banana"
+    },
+    {
+      "id": "8921f8ee",
+      "prompt": "watermelon slices",
+      "label": "watermelon slices"
+    },
+    {
+      "id": "2ab50474",
+      "prompt": "peaches",
+      "label": "peaches"
+    },
+    {
+      "id": "3bbd1815",
+      "prompt": "berries",
+      "label": "berries"
+    },
+    {
+      "id": "ab0ec3ca",
+      "prompt": "pomegranate",
+      "label": "pomegranate"
+    },
+    {
+      "id": "c5b3f9bc",
+      "prompt": "birthday cake",
+      "label": "birthday cake"
+    },
+    {
+      "id": "2a0cf4c4",
+      "prompt": "wedding cake",
+      "label": "wedding cake"
+    },
+    {
+      "id": "fc3718f3",
+      "prompt": "slice of cake",
+      "label": "slice of cake"
+    },
+    {
+      "id": "80c46c2a",
+      "prompt": "cheesecake",
+      "label": "cheesecake"
+    },
+    {
+      "id": "34a644be",
+      "prompt": "tiramisu",
+      "label": "tiramisu"
+    },
+    {
+      "id": "6ca21cda",
+      "prompt": "cupcakes",
+      "label": "cupcakes"
+    },
+    {
+      "id": "75dcc4a2",
+      "prompt": "macarons",
+      "label": "macarons"
+    },
+    {
+      "id": "4928f579",
+      "prompt": "donuts",
+      "label": "donuts"
+    },
+    {
+      "id": "8d721731",
+      "prompt": "cookies",
+      "label": "cookies"
+    },
+    {
+      "id": "ee9c4745",
+      "prompt": "brownies",
+      "label": "brownies"
+    },
+    {
+      "id": "8f03d77f",
+      "prompt": "ice cream",
+      "label": "ice cream"
+    },
+    {
+      "id": "169f520b",
+      "prompt": "ice cream cone",
+      "label": "ice cream cone"
+    },
+    {
+      "id": "43adb47e",
+      "prompt": "gelato",
+      "label": "gelato"
+    },
+    {
+      "id": "81cb3698",
+      "prompt": "pudding",
+      "label": "pudding"
+    },
+    {
+      "id": "ebb73396",
+      "prompt": "pie",
+      "label": "pie"
+    },
+    {
+      "id": "9a082b73",
+      "prompt": "apple pie",
+      "label": "apple pie"
+    },
+    {
+      "id": "225ba920",
+      "prompt": "cinnamon rolls",
+      "label": "cinnamon rolls"
+    },
+    {
+      "id": "e22082e3",
+      "prompt": "chimney cake",
+      "label": "chimney cake"
+    },
+    {
+      "id": "9a0724e5",
+      "prompt": "palacsinta",
+      "label": "palacsinta"
+    },
+    {
+      "id": "110ecad3",
+      "prompt": "candy",
+      "label": "candy"
+    },
+    {
+      "id": "5b981f3e",
+      "prompt": "cotton candy",
+      "label": "cotton candy"
+    },
+    {
+      "id": "f269e963",
+      "prompt": "whipped cream",
+      "label": "whipped cream"
+    },
+    {
+      "id": "e30c5e58",
+      "prompt": "honey",
+      "label": "honey"
+    }
+  ]
+}

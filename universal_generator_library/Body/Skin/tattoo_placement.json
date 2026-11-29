@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "label": "Tattoo Placement",
+  "type": "multi",
+  "max": 3,
+  "order": 100,
+  "scope": "subject",
+  "template": "tattoo {value}",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "295c7a45",
+      "prompt": "on the neck",
+      "label": "on the neck"
+    },
+    {
+      "id": "0ed873fe",
+      "prompt": "on the side of the neck",
+      "label": "on the side of the neck"
+    },
+    {
+      "id": "e31a5962",
+      "prompt": "behind the ear",
+      "label": "behind the ear"
+    },
+    {
+      "id": "0faf1135",
+      "prompt": "on the nape",
+      "label": "on the nape"
+    },
+    {
+      "id": "9f23b8ae",
+      "prompt": "on the collarbone",
+      "label": "on the collarbone"
+    },
+    {
+      "id": "920ba98e",
+      "prompt": "on the chest",
+      "label": "on the chest"
+    },
+    {
+      "id": "fa98958b",
+      "prompt": "under the breast",
+      "label": "under the breast"
+    },
+    {
+      "id": "46928761",
+      "prompt": "on the sternum",
+      "label": "on the sternum"
+    },
+    {
+      "id": "b6b67b94",
+      "prompt": "on the ribs",
+      "label": "on the ribs"
+    },
+    {
+      "id": "ec550f0e",
+      "prompt": "on the side",
+      "label": "on the side"
+    },
+    {
+      "id": "4f4b2f8e",
+      "prompt": "on the stomach",
+      "label": "on the stomach"
+    },
+    {
+      "id": "62aa3a8f",
+      "prompt": "around the navel",
+      "label": "around the navel"
+    },
+    {
+      "id": "f87bd243",
+      "prompt": "on the lower stomach",
+      "label": "on the lower stomach"
+    },
+    {
+      "id": "002bb7e3",
+      "prompt": "on the hip",
+      "label": "on the hip"
+    },
+    {
+      "id": "60b28212",
+      "prompt": "on the hip bone",
+      "label": "on the hip bone"
+    },
+    {
+      "id": "ea0f7cce",
+      "prompt": "on the lower back",
+      "label": "on the lower back"
+    },
+    {
+      "id": "08baeb08",
+      "prompt": "on the upper back",
+      "label": "on the upper back"
+    },
+    {
+      "id": "de5d822d",
+      "prompt": "between the shoulder blades",
+      "label": "between the shoulder blades"
+    },
+    {
+      "id": "41d5da11",
+      "prompt": "across the back",
+      "label": "across the back"
+    },
+    {
+      "id": "2930aaac",
+      "prompt": "on the spine",
+      "label": "on the spine"
+    },
+    {
+      "id": "adc0f609",
+      "prompt": "on the shoulder",
+      "label": "on the shoulder"
+    },
+    {
+      "id": "0bb6ef18",
+      "prompt": "on the left shoulder",
+      "label": "on the left shoulder"
+    },
+    {
+      "id": "ea4407ea",
+      "prompt": "on the right shoulder",
+      "label": "on the right shoulder"
+    },
+    {
+      "id": "033cc9a5",
+      "prompt": "on the upper arm",
+      "label": "on the upper arm"
+    },
+    {
+      "id": "4ea41843",
+      "prompt": "on the bicep",
+      "label": "on the bicep"
+    },
+    {
+      "id": "aac78d02",
+      "prompt": "on the forearm",
+      "label": "on the forearm"
+    },
+    {
+      "id": "19fd3892",
+      "prompt": "on the inner forearm",
+      "label": "on the inner forearm"
+    },
+    {
+      "id": "d0399e23",
+      "prompt": "on the wrist",
+      "label": "on the wrist"
+    },
+    {
+      "id": "43a82f8a",
+      "prompt": "on the inner wrist",
+      "label": "on the inner wrist"
+    },
+    {
+      "id": "b26ac480",
+      "prompt": "on the hand",
+      "label": "on the hand"
+    },
+    {
+      "id": "300c86b2",
+      "prompt": "on the back of the hand",
+      "label": "on the back of the hand"
+    },
+    {
+      "id": "a0233b0c",
+      "prompt": "on the fingers",
+      "label": "on the fingers"
+    },
+    {
+      "id": "bff69be0",
+      "prompt": "on the knuckles",
+      "label": "on the knuckles"
+    },
+    {
+      "id": "f78b4473",
+      "prompt": "on the thigh",
+      "label": "on the thigh"
+    },
+    {
+      "id": "6d004547",
+      "prompt": "on the inner thigh",
+      "label": "on the inner thigh"
+    },
+    {
+      "id": "4254e7c8",
+      "prompt": "on the outer thigh",
+      "label": "on the outer thigh"
+    },
+    {
+      "id": "7ec5ab68",
+      "prompt": "on the knee",
+      "label": "on the knee"
+    },
+    {
+      "id": "09d01f57",
+      "prompt": "on the calf",
+      "label": "on the calf"
+    },
+    {
+      "id": "532042c7",
+      "prompt": "on the shin",
+      "label": "on the shin"
+    },
+    {
+      "id": "c862bd74",
+      "prompt": "on the ankle",
+      "label": "on the ankle"
+    },
+    {
+      "id": "fda03666",
+      "prompt": "on the foot",
+      "label": "on the foot"
+    },
+    {
+      "id": "f316a59b",
+      "prompt": "on the face",
+      "label": "on the face"
+    },
+    {
+      "id": "98a42bf9",
+      "prompt": "under the eye",
+      "label": "under the eye"
+    },
+    {
+      "id": "e239cef2",
+      "prompt": "on the cheek",
+      "label": "on the cheek"
+    },
+    {
+      "id": "81feb3d2",
+      "prompt": "on the buttocks",
+      "label": "on the buttocks"
+    },
+    {
+      "id": "a36b87aa",
+      "prompt": "on the pelvis",
+      "label": "on the pelvis"
+    }
+  ]
+}

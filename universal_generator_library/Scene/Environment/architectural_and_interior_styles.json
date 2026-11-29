@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "label": "Architectural and Interior Styles",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "cf2185d1",
+      "prompt": "classical architecture",
+      "label": "classical architecture"
+    },
+    {
+      "id": "3b102dcc",
+      "prompt": "neoclassical architecture",
+      "label": "neoclassical architecture"
+    },
+    {
+      "id": "e6bb7ea3",
+      "prompt": "ancient greek architecture",
+      "label": "ancient greek architecture"
+    },
+    {
+      "id": "4cb86f2d",
+      "prompt": "roman architecture",
+      "label": "roman architecture"
+    },
+    {
+      "id": "0bd84ffb",
+      "prompt": "byzantine architecture",
+      "label": "byzantine architecture"
+    },
+    {
+      "id": "90b94255",
+      "prompt": "romanesque architecture",
+      "label": "romanesque architecture"
+    },
+    {
+      "id": "344e334c",
+      "prompt": "gothic architecture",
+      "label": "gothic architecture"
+    },
+    {
+      "id": "c4d5e99e",
+      "prompt": "neo-gothic architecture",
+      "label": "neo-gothic architecture"
+    },
+    {
+      "id": "57fcebcd",
+      "prompt": "renaissance architecture",
+      "label": "renaissance architecture"
+    },
+    {
+      "id": "cefdcd63",
+      "prompt": "baroque architecture",
+      "label": "baroque architecture"
+    },
+    {
+      "id": "536981b4",
+      "prompt": "rococo architecture",
+      "label": "rococo architecture"
+    },
+    {
+      "id": "8be109be",
+      "prompt": "georgian architecture",
+      "label": "georgian architecture"
+    },
+    {
+      "id": "387a069d",
+      "prompt": "victorian architecture",
+      "label": "victorian architecture"
+    },
+    {
+      "id": "a753119e",
+      "prompt": "edwardian architecture",
+      "label": "edwardian architecture"
+    },
+    {
+      "id": "84a781ea",
+      "prompt": "arts and crafts style",
+      "label": "arts and crafts style"
+    },
+    {
+      "id": "da78d454",
+      "prompt": "art nouveau architecture",
+      "label": "art nouveau architecture"
+    },
+    {
+      "id": "1527a2b8",
+      "prompt": "jugendstil architecture",
+      "label": "jugendstil architecture"
+    },
+    {
+      "id": "05d1fdfe",
+      "prompt": "art deco architecture",
+      "label": "art deco architecture"
+    },
+    {
+      "id": "376b6b72",
+      "prompt": "streamline moderne",
+      "label": "streamline moderne"
+    },
+    {
+      "id": "75b55165",
+      "prompt": "bauhaus architecture",
+      "label": "bauhaus architecture"
+    },
+    {
+      "id": "aedf29a1",
+      "prompt": "modernist architecture",
+      "label": "modernist architecture"
+    },
+    {
+      "id": "c78c5192",
+      "prompt": "mid-century modern",
+      "label": "mid-century modern"
+    },
+    {
+      "id": "34ee885a",
+      "prompt": "international style",
+      "label": "international style"
+    },
+    {
+      "id": "90c60668",
+      "prompt": "brutalist architecture",
+      "label": "brutalist architecture"
+    },
+    {
+      "id": "5db6104a",
+      "prompt": "postmodern architecture",
+      "label": "postmodern architecture"
+    },
+    {
+      "id": "62233c09",
+      "prompt": "deconstructivism",
+      "label": "deconstructivism"
+    },
+    {
+      "id": "85e61b3b",
+      "prompt": "high-tech architecture",
+      "label": "high-tech architecture"
+    },
+    {
+      "id": "9518879a",
+      "prompt": "contemporary architecture",
+      "label": "contemporary architecture"
+    },
+    {
+      "id": "4823393b",
+      "prompt": "minimalist interior",
+      "label": "minimalist interior"
+    },
+    {
+      "id": "9521df96",
+      "prompt": "maximalist interior",
+      "label": "maximalist interior"
+    },
+    {
+      "id": "65b1b25e",
+      "prompt": "scandinavian interior",
+      "label": "scandinavian interior"
+    },
+    {
+      "id": "94529e9b",
+      "prompt": "japandi style",
+      "label": "japandi style"
+    },
+    {
+      "id": "fd86e9f2",
+      "prompt": "bohemian interior",
+      "label": "bohemian interior"
+    },
+    {
+      "id": "2d8f7013",
+      "prompt": "rustic style",
+      "label": "rustic style"
+    },
+    {
+      "id": "7c2332b3",
+      "prompt": "farmhouse style",
+      "label": "farmhouse style"
+    },
+    {
+      "id": "712db3d9",
+      "prompt": "industrial loft style",
+      "label": "industrial loft style"
+    },
+    {
+      "id": "0a9a0d68",
+      "prompt": "mediterranean style",
+      "label": "mediterranean style"
+    },
+    {
+      "id": "064cd317",
+      "prompt": "moroccan style",
+      "label": "moroccan style"
+    },
+    {
+      "id": "d1c4be02",
+      "prompt": "colonial style",
+      "label": "colonial style"
+    },
+    {
+      "id": "760015e7",
+      "prompt": "traditional japanese architecture",
+      "label": "traditional japanese architecture"
+    },
+    {
+      "id": "103e2034",
+      "prompt": "chinese imperial architecture",
+      "label": "chinese imperial architecture"
+    },
+    {
+      "id": "5be2f180",
+      "prompt": "islamic architecture",
+      "label": "islamic architecture"
+    }
+  ]
+}

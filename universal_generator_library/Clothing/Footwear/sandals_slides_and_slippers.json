@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "label": "Sandals, Slides and Slippers",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/fabrics_and_textiles"
+  ],
+  "items": [
+    {
+      "id": "2f5ec483",
+      "prompt": "sandals",
+      "label": "sandals"
+    },
+    {
+      "id": "914bc28f",
+      "prompt": "flat sandals",
+      "label": "flat sandals"
+    },
+    {
+      "id": "e6e8365f",
+      "prompt": "strappy sandals",
+      "label": "strappy sandals"
+    },
+    {
+      "id": "f550d508",
+      "prompt": "gladiator sandals",
+      "label": "gladiator sandals"
+    },
+    {
+      "id": "48802198",
+      "prompt": "t-strap sandals",
+      "label": "t-strap sandals"
+    },
+    {
+      "id": "981cb91e",
+      "prompt": "ankle-strap sandals",
+      "label": "ankle-strap sandals"
+    },
+    {
+      "id": "784c8867",
+      "prompt": "heeled sandals",
+      "label": "heeled sandals"
+    },
+    {
+      "id": "a9036104",
+      "prompt": "wedge sandals",
+      "label": "wedge sandals"
+    },
+    {
+      "id": "0b3dec8a",
+      "prompt": "platform sandals",
+      "label": "platform sandals"
+    },
+    {
+      "id": "7e51e4e7",
+      "prompt": "sport sandals",
+      "label": "sport sandals"
+    },
+    {
+      "id": "c4ab97e4",
+      "prompt": "fisherman sandals",
+      "label": "fisherman sandals"
+    },
+    {
+      "id": "c9e0adac",
+      "prompt": "birkenstocks",
+      "label": "birkenstocks"
+    },
+    {
+      "id": "33761818",
+      "prompt": "mules",
+      "label": "mules"
+    },
+    {
+      "id": "8f201bef",
+      "prompt": "heeled mules",
+      "label": "heeled mules"
+    },
+    {
+      "id": "157efb23",
+      "prompt": "flat mules",
+      "label": "flat mules"
+    },
+    {
+      "id": "fec7f31c",
+      "prompt": "clogs",
+      "label": "clogs"
+    },
+    {
+      "id": "506232dc",
+      "prompt": "slides",
+      "label": "slides"
+    },
+    {
+      "id": "ff9416cf",
+      "prompt": "pool slides",
+      "label": "pool slides"
+    },
+    {
+      "id": "68b5d14d",
+      "prompt": "flip-flops",
+      "label": "flip-flops"
+    },
+    {
+      "id": "0ef6ba7e",
+      "prompt": "thong sandals",
+      "label": "thong sandals"
+    },
+    {
+      "id": "ac9cf2ba",
+      "prompt": "slippers",
+      "label": "slippers"
+    },
+    {
+      "id": "f37c52d5",
+      "prompt": "house slippers",
+      "label": "house slippers"
+    },
+    {
+      "id": "45a9d808",
+      "prompt": "fuzzy slippers",
+      "label": "fuzzy slippers"
+    },
+    {
+      "id": "4a2c51a7",
+      "prompt": "scuff slippers",
+      "label": "scuff slippers"
+    },
+    {
+      "id": "4ea673bb",
+      "prompt": "barefoot",
+      "label": "barefoot"
+    }
+  ]
+}

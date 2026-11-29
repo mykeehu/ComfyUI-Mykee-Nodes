@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "label": "Legs",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "1baed989",
+      "prompt": "long legs",
+      "label": "long legs"
+    },
+    {
+      "id": "b4f9f82c",
+      "prompt": "short legs",
+      "label": "short legs"
+    },
+    {
+      "id": "16febef0",
+      "prompt": "slender legs",
+      "label": "slender legs"
+    },
+    {
+      "id": "23b250f7",
+      "prompt": "thin legs",
+      "label": "thin legs"
+    },
+    {
+      "id": "55965ac9",
+      "prompt": "skinny legs",
+      "label": "skinny legs"
+    },
+    {
+      "id": "68d496d0",
+      "prompt": "delicate legs",
+      "label": "delicate legs"
+    },
+    {
+      "id": "e645535a",
+      "prompt": "petite legs",
+      "label": "petite legs"
+    },
+    {
+      "id": "1e17f672",
+      "prompt": "toned legs",
+      "label": "toned legs"
+    },
+    {
+      "id": "ad8bd624",
+      "prompt": "defined legs",
+      "label": "defined legs"
+    },
+    {
+      "id": "9c8ba5ac",
+      "prompt": "muscular legs",
+      "label": "muscular legs"
+    },
+    {
+      "id": "482c269c",
+      "prompt": "athletic legs",
+      "label": "athletic legs"
+    },
+    {
+      "id": "2f00524a",
+      "prompt": "thick legs",
+      "label": "thick legs"
+    },
+    {
+      "id": "16255106",
+      "prompt": "heavy legs",
+      "label": "heavy legs"
+    },
+    {
+      "id": "532c1e13",
+      "prompt": "chubby legs",
+      "label": "chubby legs"
+    },
+    {
+      "id": "083181b2",
+      "prompt": "curvy legs",
+      "label": "curvy legs"
+    },
+    {
+      "id": "e7b929a7",
+      "prompt": "full legs",
+      "label": "full legs"
+    },
+    {
+      "id": "660be823",
+      "prompt": "plump legs",
+      "label": "plump legs"
+    },
+    {
+      "id": "702dd5f7",
+      "prompt": "soft legs",
+      "label": "soft legs"
+    },
+    {
+      "id": "753cb3a8",
+      "prompt": "lanky legs",
+      "label": "lanky legs"
+    },
+    {
+      "id": "1f23e850",
+      "prompt": "boney legs",
+      "label": "boney legs"
+    },
+    {
+      "id": "cbabee42",
+      "prompt": "veiny legs",
+      "label": "veiny legs"
+    },
+    {
+      "id": "c1c953a1",
+      "prompt": "vascular legs",
+      "label": "vascular legs"
+    },
+    {
+      "id": "e0e3ddec",
+      "prompt": "cellulite legs",
+      "label": "cellulite legs"
+    },
+    {
+      "id": "718b55ce",
+      "prompt": "bow-legged",
+      "label": "bow-legged"
+    },
+    {
+      "id": "3993f05b",
+      "prompt": "knock-kneed",
+      "label": "knock-kneed"
+    }
+  ],
+  "traits": []
+}

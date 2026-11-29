@@ -7,54 +7,500 @@
   "scope": "subject",
   "items": [
     {
-      "id": "bdfa30e3",
+      "id": "fe64e35a",
       "prompt": "black hair",
       "label": "black hair"
     },
     {
-      "id": "51c1e86f",
+      "id": "012a18e5",
+      "prompt": "jet black hair",
+      "label": "jet black hair"
+    },
+    {
+      "id": "700b489f",
+      "prompt": "raven black hair",
+      "label": "raven black hair"
+    },
+    {
+      "id": "c12e94b7",
+      "prompt": "blue-black hair",
+      "label": "blue-black hair"
+    },
+    {
+      "id": "78bfd148",
+      "prompt": "soft black hair",
+      "label": "soft black hair"
+    },
+    {
+      "id": "28c520bb",
       "prompt": "dark brown hair",
       "label": "dark brown hair"
     },
     {
-      "id": "1bce7acb",
+      "id": "106b60ca",
+      "prompt": "espresso brown hair",
+      "label": "espresso brown hair"
+    },
+    {
+      "id": "91eab85e",
+      "prompt": "chocolate brown hair",
+      "label": "chocolate brown hair"
+    },
+    {
+      "id": "b122d86b",
+      "prompt": "chestnut brown hair",
+      "label": "chestnut brown hair"
+    },
+    {
+      "id": "d5f6305e",
+      "prompt": "medium brown hair",
+      "label": "medium brown hair"
+    },
+    {
+      "id": "c4a4990d",
+      "prompt": "warm brown hair",
+      "label": "warm brown hair"
+    },
+    {
+      "id": "6ae439ea",
+      "prompt": "ash brown hair",
+      "label": "ash brown hair"
+    },
+    {
+      "id": "521207f0",
       "prompt": "light brown hair",
       "label": "light brown hair"
     },
     {
-      "id": "472f79cf",
+      "id": "042ec31e",
+      "prompt": "golden brown hair",
+      "label": "golden brown hair"
+    },
+    {
+      "id": "869f80e8",
+      "prompt": "caramel brown hair",
+      "label": "caramel brown hair"
+    },
+    {
+      "id": "f753e7c5",
+      "prompt": "honey brown hair",
+      "label": "honey brown hair"
+    },
+    {
+      "id": "91d08d3b",
       "prompt": "auburn hair",
       "label": "auburn hair"
     },
     {
-      "id": "b4961f20",
-      "prompt": "red hair",
-      "label": "red hair"
+      "id": "7b34662d",
+      "prompt": "dark auburn hair",
+      "label": "dark auburn hair"
     },
     {
-      "id": "221b5be6",
+      "id": "c925764c",
+      "prompt": "reddish-brown hair",
+      "label": "reddish-brown hair"
+    },
+    {
+      "id": "a52522f0",
       "prompt": "copper hair",
       "label": "copper hair"
     },
     {
-      "id": "8bff5226",
+      "id": "ec5ef525",
+      "prompt": "ginger hair",
+      "label": "ginger hair"
+    },
+    {
+      "id": "d23d068a",
+      "prompt": "strawberry blonde hair",
+      "label": "strawberry blonde hair"
+    },
+    {
+      "id": "8493030e",
+      "prompt": "red hair",
+      "label": "red hair"
+    },
+    {
+      "id": "76f6fc36",
+      "prompt": "fiery red hair",
+      "label": "fiery red hair"
+    },
+    {
+      "id": "cd4a919a",
+      "prompt": "bright red hair",
+      "label": "bright red hair"
+    },
+    {
+      "id": "8e7baf13",
+      "prompt": "crimson hair",
+      "label": "crimson hair"
+    },
+    {
+      "id": "2e92db53",
+      "prompt": "burgundy hair",
+      "label": "burgundy hair"
+    },
+    {
+      "id": "a9bc0f77",
+      "prompt": "wine red hair",
+      "label": "wine red hair"
+    },
+    {
+      "id": "4c504720",
+      "prompt": "mahogany hair",
+      "label": "mahogany hair"
+    },
+    {
+      "id": "a864461e",
       "prompt": "blonde hair",
       "label": "blonde hair"
     },
     {
-      "id": "ed047889",
+      "id": "42a72a61",
+      "prompt": "dark blonde hair",
+      "label": "dark blonde hair"
+    },
+    {
+      "id": "42998539",
+      "prompt": "dirty blonde hair",
+      "label": "dirty blonde hair"
+    },
+    {
+      "id": "ebe05fa0",
+      "prompt": "dishwater blonde hair",
+      "label": "dishwater blonde hair"
+    },
+    {
+      "id": "3d4be016",
+      "prompt": "ash blonde hair",
+      "label": "ash blonde hair"
+    },
+    {
+      "id": "feb12059",
+      "prompt": "cool blonde hair",
+      "label": "cool blonde hair"
+    },
+    {
+      "id": "d19fa4e3",
+      "prompt": "beige blonde hair",
+      "label": "beige blonde hair"
+    },
+    {
+      "id": "b224d380",
+      "prompt": "golden blonde hair",
+      "label": "golden blonde hair"
+    },
+    {
+      "id": "681d3c73",
+      "prompt": "honey blonde hair",
+      "label": "honey blonde hair"
+    },
+    {
+      "id": "0ee16fcd",
+      "prompt": "butter blonde hair",
+      "label": "butter blonde hair"
+    },
+    {
+      "id": "305307d1",
+      "prompt": "champagne blonde hair",
+      "label": "champagne blonde hair"
+    },
+    {
+      "id": "3b74c19d",
+      "prompt": "light blonde hair",
+      "label": "light blonde hair"
+    },
+    {
+      "id": "dfc9aa23",
       "prompt": "platinum blonde hair",
       "label": "platinum blonde hair"
     },
     {
-      "id": "03e68382",
+      "id": "b2deccab",
+      "prompt": "bleach blonde hair",
+      "label": "bleach blonde hair"
+    },
+    {
+      "id": "caa67fdb",
+      "prompt": "white blonde hair",
+      "label": "white blonde hair"
+    },
+    {
+      "id": "8ba92df1",
+      "prompt": "ice blonde hair",
+      "label": "ice blonde hair"
+    },
+    {
+      "id": "dea52d42",
       "prompt": "silver hair",
       "label": "silver hair"
     },
     {
-      "id": "478fb73c",
+      "id": "b3530cdc",
       "prompt": "grey hair",
       "label": "grey hair"
+    },
+    {
+      "id": "abd7b8fb",
+      "prompt": "salt-and-pepper hair",
+      "label": "salt-and-pepper hair"
+    },
+    {
+      "id": "03a645d9",
+      "prompt": "steel gray hair",
+      "label": "steel gray hair"
+    },
+    {
+      "id": "d3184b86",
+      "prompt": "charcoal gray hair",
+      "label": "charcoal gray hair"
+    },
+    {
+      "id": "3ad29452",
+      "prompt": "white hair",
+      "label": "white hair"
+    },
+    {
+      "id": "941f0352",
+      "prompt": "snow white hair",
+      "label": "snow white hair"
+    },
+    {
+      "id": "d8cbc81a",
+      "prompt": "pastel pink hair",
+      "label": "pastel pink hair"
+    },
+    {
+      "id": "caa7f4de",
+      "prompt": "baby pink hair",
+      "label": "baby pink hair"
+    },
+    {
+      "id": "8ff165a0",
+      "prompt": "rose gold hair",
+      "label": "rose gold hair"
+    },
+    {
+      "id": "00cc36b0",
+      "prompt": "hot pink hair",
+      "label": "hot pink hair"
+    },
+    {
+      "id": "d35de933",
+      "prompt": "magenta hair",
+      "label": "magenta hair"
+    },
+    {
+      "id": "10e4847e",
+      "prompt": "peach hair",
+      "label": "peach hair"
+    },
+    {
+      "id": "7bb7319f",
+      "prompt": "coral hair",
+      "label": "coral hair"
+    },
+    {
+      "id": "39a8a939",
+      "prompt": "orange hair",
+      "label": "orange hair"
+    },
+    {
+      "id": "70ea376a",
+      "prompt": "neon orange hair",
+      "label": "neon orange hair"
+    },
+    {
+      "id": "59518bea",
+      "prompt": "yellow hair",
+      "label": "yellow hair"
+    },
+    {
+      "id": "369fe0e9",
+      "prompt": "pastel yellow hair",
+      "label": "pastel yellow hair"
+    },
+    {
+      "id": "0eea9720",
+      "prompt": "mint green hair",
+      "label": "mint green hair"
+    },
+    {
+      "id": "c791d997",
+      "prompt": "pastel green hair",
+      "label": "pastel green hair"
+    },
+    {
+      "id": "5ab08f4e",
+      "prompt": "emerald green hair",
+      "label": "emerald green hair"
+    },
+    {
+      "id": "bddc0ebf",
+      "prompt": "forest green hair",
+      "label": "forest green hair"
+    },
+    {
+      "id": "c9013a91",
+      "prompt": "neon green hair",
+      "label": "neon green hair"
+    },
+    {
+      "id": "c930487d",
+      "prompt": "lime green hair",
+      "label": "lime green hair"
+    },
+    {
+      "id": "2527729c",
+      "prompt": "teal hair",
+      "label": "teal hair"
+    },
+    {
+      "id": "b4afe21b",
+      "prompt": "turquoise hair",
+      "label": "turquoise hair"
+    },
+    {
+      "id": "9637aced",
+      "prompt": "aqua hair",
+      "label": "aqua hair"
+    },
+    {
+      "id": "1dd7ba69",
+      "prompt": "pastel blue hair",
+      "label": "pastel blue hair"
+    },
+    {
+      "id": "45aecf12",
+      "prompt": "baby blue hair",
+      "label": "baby blue hair"
+    },
+    {
+      "id": "7119336e",
+      "prompt": "sky blue hair",
+      "label": "sky blue hair"
+    },
+    {
+      "id": "fa45824b",
+      "prompt": "electric blue hair",
+      "label": "electric blue hair"
+    },
+    {
+      "id": "c8ca80e0",
+      "prompt": "royal blue hair",
+      "label": "royal blue hair"
+    },
+    {
+      "id": "d18a302f",
+      "prompt": "navy blue hair",
+      "label": "navy blue hair"
+    },
+    {
+      "id": "dc6ca5d1",
+      "prompt": "indigo hair",
+      "label": "indigo hair"
+    },
+    {
+      "id": "8857a579",
+      "prompt": "lavender hair",
+      "label": "lavender hair"
+    },
+    {
+      "id": "bae5ca82",
+      "prompt": "lilac hair",
+      "label": "lilac hair"
+    },
+    {
+      "id": "d7234be8",
+      "prompt": "pastel purple hair",
+      "label": "pastel purple hair"
+    },
+    {
+      "id": "2d5e7c48",
+      "prompt": "violet hair",
+      "label": "violet hair"
+    },
+    {
+      "id": "d8ef7d22",
+      "prompt": "deep purple hair",
+      "label": "deep purple hair"
+    },
+    {
+      "id": "7a5a41d4",
+      "prompt": "plum hair",
+      "label": "plum hair"
+    },
+    {
+      "id": "cace6b4f",
+      "prompt": "ombre hair",
+      "label": "ombre hair"
+    },
+    {
+      "id": "9695ea5d",
+      "prompt": "balayage hair",
+      "label": "balayage hair"
+    },
+    {
+      "id": "332d374d",
+      "prompt": "highlighted hair",
+      "label": "highlighted hair"
+    },
+    {
+      "id": "a264c6f7",
+      "prompt": "lowlights",
+      "label": "lowlights"
+    },
+    {
+      "id": "4fbce1be",
+      "prompt": "streaked hair",
+      "label": "streaked hair"
+    },
+    {
+      "id": "69054b9a",
+      "prompt": "money piece highlights",
+      "label": "money piece highlights"
+    },
+    {
+      "id": "47355c04",
+      "prompt": "peekaboo hair",
+      "label": "peekaboo hair"
+    },
+    {
+      "id": "52d33a4b",
+      "prompt": "two-tone hair",
+      "label": "two-tone hair"
+    },
+    {
+      "id": "181b80f3",
+      "prompt": "split-dye hair",
+      "label": "split-dye hair"
+    },
+    {
+      "id": "8e75b542",
+      "prompt": "rooted hair",
+      "label": "rooted hair"
+    },
+    {
+      "id": "ca71ffb5",
+      "prompt": "dark roots",
+      "label": "dark roots"
+    },
+    {
+      "id": "4c79abb2",
+      "prompt": "rainbow hair",
+      "label": "rainbow hair"
+    },
+    {
+      "id": "7a2547c1",
+      "prompt": "iridescent hair",
+      "label": "iridescent hair"
+    },
+    {
+      "id": "4c0c3236",
+      "prompt": "holographic hair",
+      "label": "holographic hair"
     }
-  ]
+  ],
+  "traits": []
 }

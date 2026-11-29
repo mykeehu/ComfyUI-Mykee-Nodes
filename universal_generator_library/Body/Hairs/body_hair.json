@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "label": "Body hair",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "6cbca921",
+      "prompt": "hairless body",
+      "label": "hairless body"
+    },
+    {
+      "id": "3319ef10",
+      "prompt": "smooth body hairless",
+      "label": "smooth body hairless"
+    },
+    {
+      "id": "11f40c44",
+      "prompt": "hairy chest",
+      "label": "hairy chest"
+    },
+    {
+      "id": "f3c8377a",
+      "prompt": "lightly hairy chest",
+      "label": "lightly hairy chest"
+    },
+    {
+      "id": "40149eb8",
+      "prompt": "moderately hairy chest",
+      "label": "moderately hairy chest"
+    },
+    {
+      "id": "a34121b5",
+      "prompt": "very hairy chest",
+      "label": "very hairy chest"
+    },
+    {
+      "id": "fee5b074",
+      "prompt": "bear chest",
+      "label": "bear chest"
+    },
+    {
+      "id": "9fff79d2",
+      "prompt": "chest hair",
+      "label": "chest hair"
+    },
+    {
+      "id": "38d6c0b2",
+      "prompt": "happy trail chest hair",
+      "label": "happy trail chest hair"
+    },
+    {
+      "id": "5bbe0c7d",
+      "prompt": "treasure trail",
+      "label": "treasure trail"
+    },
+    {
+      "id": "2169c3ad",
+      "prompt": "hairy stomach",
+      "label": "hairy stomach"
+    },
+    {
+      "id": "57a6128b",
+      "prompt": "hairy belly",
+      "label": "hairy belly"
+    },
+    {
+      "id": "7296432b",
+      "prompt": "hairy back",
+      "label": "hairy back"
+    },
+    {
+      "id": "9c593e6d",
+      "prompt": "back hair",
+      "label": "back hair"
+    },
+    {
+      "id": "0732d564",
+      "prompt": "hairy shoulders",
+      "label": "hairy shoulders"
+    },
+    {
+      "id": "d0164c3e",
+      "prompt": "shoulder hair",
+      "label": "shoulder hair"
+    },
+    {
+      "id": "91453ce8",
+      "prompt": "hairy arms",
+      "label": "hairy arms"
+    },
+    {
+      "id": "69dfc8d2",
+      "prompt": "arm hair",
+      "label": "arm hair"
+    },
+    {
+      "id": "589c1b53",
+      "prompt": "hairy legs",
+      "label": "hairy legs"
+    },
+    {
+      "id": "c7fd33a8",
+      "prompt": "leg hair",
+      "label": "leg hair"
+    },
+    {
+      "id": "cd8405dc",
+      "prompt": "hairy hands",
+      "label": "hairy hands"
+    },
+    {
+      "id": "5e9535b8",
+      "prompt": "hairy feet",
+      "label": "hairy feet"
+    },
+    {
+      "id": "9ebbd625",
+      "prompt": "hairy body",
+      "label": "hairy body"
+    },
+    {
+      "id": "4de1dd37",
+      "prompt": "very hairy body",
+      "label": "very hairy body"
+    },
+    {
+      "id": "42e002cb",
+      "prompt": "fur-covered body",
+      "label": "fur-covered body"
+    },
+    {
+      "id": "113d20c8",
+      "prompt": "animal fur body",
+      "label": "animal fur body"
+    }
+  ],
+  "traits": []
+}

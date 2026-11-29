@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "label": "Backstory Elements",
+  "type": "multi",
+  "max": 3,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "e20384a1",
+      "prompt": "grew up in a small town",
+      "label": "grew up in a small town"
+    },
+    {
+      "id": "0b3f2da5",
+      "prompt": "grew up in the big city",
+      "label": "grew up in the big city"
+    },
+    {
+      "id": "24cf1976",
+      "prompt": "grew up on a farm",
+      "label": "grew up on a farm"
+    },
+    {
+      "id": "28dd4469",
+      "prompt": "raised by a single parent",
+      "label": "raised by a single parent"
+    },
+    {
+      "id": "f61a803a",
+      "prompt": "raised by grandparents",
+      "label": "raised by grandparents"
+    },
+    {
+      "id": "3c9d6639",
+      "prompt": "orphan",
+      "label": "orphan"
+    },
+    {
+      "id": "49091d94",
+      "prompt": "adopted",
+      "label": "adopted"
+    },
+    {
+      "id": "24f3319f",
+      "prompt": "only child",
+      "label": "only child"
+    },
+    {
+      "id": "12f57061",
+      "prompt": "oldest of many siblings",
+      "label": "oldest of many siblings"
+    },
+    {
+      "id": "b03d2335",
+      "prompt": "youngest sibling",
+      "label": "youngest sibling"
+    },
+    {
+      "id": "ed1c95db",
+      "prompt": "has a twin",
+      "label": "has a twin"
+    },
+    {
+      "id": "d378a856",
+      "prompt": "comes from a wealthy family",
+      "label": "comes from a wealthy family"
+    },
+    {
+      "id": "9c4c83e7",
+      "prompt": "comes from a poor family",
+      "label": "comes from a poor family"
+    },
+    {
+      "id": "e93d37f6",
+      "prompt": "self-made success",
+      "label": "self-made success"
+    },
+    {
+      "id": "53ddbbbe",
+      "prompt": "black sheep of the family",
+      "label": "black sheep of the family"
+    },
+    {
+      "id": "81169d5b",
+      "prompt": "estranged from family",
+      "label": "estranged from family"
+    },
+    {
+      "id": "7c295042",
+      "prompt": "runaway",
+      "label": "runaway"
+    },
+    {
+      "id": "f4e67de7",
+      "prompt": "former child star",
+      "label": "former child star"
+    },
+    {
+      "id": "ffde4255",
+      "prompt": "former athlete",
+      "label": "former athlete"
+    },
+    {
+      "id": "901ce340",
+      "prompt": "ex-military",
+      "label": "ex-military"
+    },
+    {
+      "id": "87df0361",
+      "prompt": "retired soldier",
+      "label": "retired soldier"
+    },
+    {
+      "id": "8f9d1431",
+      "prompt": "former spy",
+      "label": "former spy"
+    },
+    {
+      "id": "47983947",
+      "prompt": "ex-convict",
+      "label": "ex-convict"
+    },
+    {
+      "id": "cad0ee2b",
+      "prompt": "reformed criminal",
+      "label": "reformed criminal"
+    },
+    {
+      "id": "b7274060",
+      "prompt": "former gang member",
+      "label": "former gang member"
+    },
+    {
+      "id": "dc03d235",
+      "prompt": "recently divorced",
+      "label": "recently divorced"
+    },
+    {
+      "id": "5f285e18",
+      "prompt": "widowed",
+      "label": "widowed"
+    },
+    {
+      "id": "619405f7",
+      "prompt": "recently heartbroken",
+      "label": "recently heartbroken"
+    },
+    {
+      "id": "2ea4b5c7",
+      "prompt": "left at the altar",
+      "label": "left at the altar"
+    },
+    {
+      "id": "2f542eca",
+      "prompt": "recently moved to the city",
+      "label": "recently moved to the city"
+    },
+    {
+      "id": "429609b4",
+      "prompt": "new in town",
+      "label": "new in town"
+    },
+    {
+      "id": "5dc12b8d",
+      "prompt": "immigrant",
+      "label": "immigrant"
+    },
+    {
+      "id": "abebb016",
+      "prompt": "expat living abroad",
+      "label": "expat living abroad"
+    },
+    {
+      "id": "37b9c979",
+      "prompt": "world traveler",
+      "label": "world traveler"
+    },
+    {
+      "id": "8597de7f",
+      "prompt": "just graduated",
+      "label": "just graduated"
+    },
+    {
+      "id": "a4066225",
+      "prompt": "dropped out of college",
+      "label": "dropped out of college"
+    },
+    {
+      "id": "c6be78e8",
+      "prompt": "career-focused",
+      "label": "career-focused"
+    },
+    {
+      "id": "3f4f7382",
+      "prompt": "between jobs",
+      "label": "between jobs"
+    },
+    {
+      "id": "20535119",
+      "prompt": "recently fired",
+      "label": "recently fired"
+    },
+    {
+      "id": "1d862ce0",
+      "prompt": "burned out",
+      "label": "burned out"
+    },
+    {
+      "id": "75e83364",
+      "prompt": "starting over",
+      "label": "starting over"
+    },
+    {
+      "id": "3b18ce51",
+      "prompt": "secretly rich",
+      "label": "secretly rich"
+    },
+    {
+      "id": "168ceec3",
+      "prompt": "hiding their true identity",
+      "label": "hiding their true identity"
+    },
+    {
+      "id": "d00eb12a",
+      "prompt": "living a double life",
+      "label": "living a double life"
+    },
+    {
+      "id": "c0ed9aad",
+      "prompt": "keeps a dark secret",
+      "label": "keeps a dark secret"
+    },
+    {
+      "id": "c230d448",
+      "prompt": "has a mysterious past",
+      "label": "has a mysterious past"
+    },
+    {
+      "id": "c6c10b74",
+      "prompt": "haunted by the past",
+      "label": "haunted by the past"
+    },
+    {
+      "id": "a6058d0b",
+      "prompt": "seeking revenge",
+      "label": "seeking revenge"
+    },
+    {
+      "id": "e53c4438",
+      "prompt": "searching for a lost sibling",
+      "label": "searching for a lost sibling"
+    },
+    {
+      "id": "e9cb8bd3",
+      "prompt": "searching for true love",
+      "label": "searching for true love"
+    },
+    {
+      "id": "d7ac9075",
+      "prompt": "cursed",
+      "label": "cursed"
+    },
+    {
+      "id": "5f122065",
+      "prompt": "chosen one",
+      "label": "chosen one"
+    },
+    {
+      "id": "af2acf61",
+      "prompt": "royal in hiding",
+      "label": "royal in hiding"
+    },
+    {
+      "id": "214a0276",
+      "prompt": "exiled noble",
+      "label": "exiled noble"
+    },
+    {
+      "id": "62bda74a",
+      "prompt": "last of their kind",
+      "label": "last of their kind"
+    },
+    {
+      "id": "05bae490",
+      "prompt": "immortal",
+      "label": "immortal"
+    },
+    {
+      "id": "c2335d52",
+      "prompt": "former celebrity",
+      "label": "former celebrity"
+    },
+    {
+      "id": "86d787b3",
+      "prompt": "struggling artist",
+      "label": "struggling artist"
+    },
+    {
+      "id": "4b4979b3",
+      "prompt": "aspiring musician",
+      "label": "aspiring musician"
+    },
+    {
+      "id": "12526362",
+      "prompt": "small business owner",
+      "label": "small business owner"
+    },
+    {
+      "id": "6305336e",
+      "prompt": "inherited a fortune",
+      "label": "inherited a fortune"
+    },
+    {
+      "id": "8c962c68",
+      "prompt": "owes a debt",
+      "label": "owes a debt"
+    },
+    {
+      "id": "efefb0a3",
+      "prompt": "survivor of a disaster",
+      "label": "survivor of a disaster"
+    },
+    {
+      "id": "6728a181",
+      "prompt": "lost their memory",
+      "label": "lost their memory"
+    },
+    {
+      "id": "d7508e71",
+      "prompt": "has an arranged marriage",
+      "label": "has an arranged marriage"
+    },
+    {
+      "id": "4aa6d17f",
+      "prompt": "in a loveless marriage",
+      "label": "in a loveless marriage"
+    },
+    {
+      "id": "075471ad",
+      "prompt": "never been in love",
+      "label": "never been in love"
+    },
+    {
+      "id": "e5a33ef9",
+      "prompt": "serial heartbreaker",
+      "label": "serial heartbreaker"
+    },
+    {
+      "id": "7f6040a7",
+      "prompt": "hopeless romantic",
+      "label": "hopeless romantic"
+    }
+  ]
+}

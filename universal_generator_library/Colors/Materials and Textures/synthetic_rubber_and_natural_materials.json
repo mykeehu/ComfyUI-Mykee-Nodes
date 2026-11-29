@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "label": "Synthetic, Rubber and Natural Materials",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "1ecff23d",
+      "prompt": "latex",
+      "label": "latex"
+    },
+    {
+      "id": "3e6447dd",
+      "prompt": "pvc",
+      "label": "pvc"
+    },
+    {
+      "id": "de0343ca",
+      "prompt": "vinyl",
+      "label": "vinyl"
+    },
+    {
+      "id": "53010821",
+      "prompt": "plastic",
+      "label": "plastic"
+    },
+    {
+      "id": "ee91bff2",
+      "prompt": "acrylic",
+      "label": "acrylic"
+    },
+    {
+      "id": "56530100",
+      "prompt": "resin",
+      "label": "resin"
+    },
+    {
+      "id": "4337d2f2",
+      "prompt": "silicone",
+      "label": "silicone"
+    },
+    {
+      "id": "12b9f907",
+      "prompt": "rubber",
+      "label": "rubber"
+    },
+    {
+      "id": "6ac8c3e7",
+      "prompt": "neoprene",
+      "label": "neoprene"
+    },
+    {
+      "id": "5ea0033c",
+      "prompt": "glass",
+      "label": "glass"
+    },
+    {
+      "id": "4c15f537",
+      "prompt": "wood",
+      "label": "wood"
+    },
+    {
+      "id": "05c3851b",
+      "prompt": "bamboo",
+      "label": "bamboo"
+    },
+    {
+      "id": "bc325548",
+      "prompt": "rattan",
+      "label": "rattan"
+    },
+    {
+      "id": "2a6a0c86",
+      "prompt": "wicker",
+      "label": "wicker"
+    },
+    {
+      "id": "f82ef642",
+      "prompt": "straw",
+      "label": "straw"
+    },
+    {
+      "id": "8c668650",
+      "prompt": "cork",
+      "label": "cork"
+    },
+    {
+      "id": "ee123153",
+      "prompt": "paper",
+      "label": "paper"
+    },
+    {
+      "id": "f1a013dc",
+      "prompt": "feather",
+      "label": "feather"
+    },
+    {
+      "id": "08044b04",
+      "prompt": "sequin",
+      "label": "sequin"
+    },
+    {
+      "id": "ca73b47d",
+      "prompt": "beads",
+      "label": "beads"
+    }
+  ]
+}

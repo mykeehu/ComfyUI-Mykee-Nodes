@@ -7,34 +7,135 @@
   "scope": "subject",
   "items": [
     {
-      "id": "f68627f8",
+      "id": "c4276ed4",
+      "prompt": "bald",
+      "label": "bald"
+    },
+    {
+      "id": "35a40a35",
+      "prompt": "shaved head",
+      "label": "shaved head"
+    },
+    {
+      "id": "8a3bcf41",
       "prompt": "buzz cut",
       "label": "buzz cut"
     },
     {
-      "id": "d137d6b3",
+      "id": "126bed9c",
+      "prompt": "buzz-cut length",
+      "label": "buzz-cut length"
+    },
+    {
+      "id": "010795f9",
+      "prompt": "ultra-short hair",
+      "label": "ultra-short hair"
+    },
+    {
+      "id": "0a9fef5c",
+      "prompt": "very short hair",
+      "label": "very short hair"
+    },
+    {
+      "id": "d7281137",
       "prompt": "short hair",
       "label": "short hair"
     },
     {
-      "id": "62146792",
+      "id": "8ee8d134",
+      "prompt": "ear-length hair",
+      "label": "ear-length hair"
+    },
+    {
+      "id": "769d5a55",
+      "prompt": "jaw-length hair",
+      "label": "jaw-length hair"
+    },
+    {
+      "id": "683b87dc",
       "prompt": "chin-length hair",
       "label": "chin-length hair"
     },
     {
-      "id": "60fd7341",
+      "id": "2be2f4c6",
+      "prompt": "neck-length hair",
+      "label": "neck-length hair"
+    },
+    {
+      "id": "50c543bc",
       "prompt": "shoulder-length hair",
       "label": "shoulder-length hair"
     },
     {
-      "id": "c6b3f69b",
+      "id": "2454559d",
+      "prompt": "collarbone-length hair",
+      "label": "collarbone-length hair"
+    },
+    {
+      "id": "ffa53ccf",
+      "prompt": "medium-length hair",
+      "label": "medium-length hair"
+    },
+    {
+      "id": "116d7c13",
+      "prompt": "armpit-length hair",
+      "label": "armpit-length hair"
+    },
+    {
+      "id": "273166d2",
+      "prompt": "chest-length hair",
+      "label": "chest-length hair"
+    },
+    {
+      "id": "e33e0c17",
+      "prompt": "mid-back length hair",
+      "label": "mid-back length hair"
+    },
+    {
+      "id": "d7e4ca40",
       "prompt": "long hair",
       "label": "long hair"
     },
     {
-      "id": "598d6083",
+      "id": "d49f5765",
       "prompt": "very long hair",
       "label": "very long hair"
+    },
+    {
+      "id": "a1b08033",
+      "prompt": "waist-length hair",
+      "label": "waist-length hair"
+    },
+    {
+      "id": "843a7eca",
+      "prompt": "hip-length hair",
+      "label": "hip-length hair"
+    },
+    {
+      "id": "1a0dfad4",
+      "prompt": "tailbone-length hair",
+      "label": "tailbone-length hair"
+    },
+    {
+      "id": "fe40b7fb",
+      "prompt": "thigh-length hair",
+      "label": "thigh-length hair"
+    },
+    {
+      "id": "86869612",
+      "prompt": "knee-length hair",
+      "label": "knee-length hair"
+    },
+    {
+      "id": "a73eb396",
+      "prompt": "ankle-length hair",
+      "label": "ankle-length hair"
+    },
+    {
+      "id": "af49e20b",
+      "prompt": "floor-length hair",
+      "label": "floor-length hair"
     }
-  ]
+  ],
+  "traits": []
 }

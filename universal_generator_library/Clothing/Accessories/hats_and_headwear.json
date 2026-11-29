@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "label": "Hats and Headwear",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/metals_and_hard_materials",
+    "Colors/Materials and Textures/gems_pearls_and_minerals"
+  ],
+  "items": [
+    {
+      "id": "15897718",
+      "prompt": "baseball cap",
+      "label": "baseball cap"
+    },
+    {
+      "id": "15885007",
+      "prompt": "snapback cap",
+      "label": "snapback cap"
+    },
+    {
+      "id": "542e0972",
+      "prompt": "dad hat",
+      "label": "dad hat"
+    },
+    {
+      "id": "de9ef801",
+      "prompt": "beanie",
+      "label": "beanie"
+    },
+    {
+      "id": "5f88d1db",
+      "prompt": "knit beanie",
+      "label": "knit beanie"
+    },
+    {
+      "id": "9ab4c39e",
+      "prompt": "slouchy beanie",
+      "label": "slouchy beanie"
+    },
+    {
+      "id": "d436c347",
+      "prompt": "bucket hat",
+      "label": "bucket hat"
+    },
+    {
+      "id": "ffe628cd",
+      "prompt": "fedora",
+      "label": "fedora"
+    },
+    {
+      "id": "4c6d84c5",
+      "prompt": "trilby hat",
+      "label": "trilby hat"
+    },
+    {
+      "id": "894be6b1",
+      "prompt": "panama hat",
+      "label": "panama hat"
+    },
+    {
+      "id": "f4878735",
+      "prompt": "sun hat",
+      "label": "sun hat"
+    },
+    {
+      "id": "589450a9",
+      "prompt": "wide-brim hat",
+      "label": "wide-brim hat"
+    },
+    {
+      "id": "c07afc2a",
+      "prompt": "floppy hat",
+      "label": "floppy hat"
+    },
+    {
+      "id": "9b79f3c6",
+      "prompt": "beret",
+      "label": "beret"
+    },
+    {
+      "id": "54957581",
+      "prompt": "newsboy cap",
+      "label": "newsboy cap"
+    },
+    {
+      "id": "f271adaa",
+      "prompt": "flat cap",
+      "label": "flat cap"
+    },
+    {
+      "id": "92eb848b",
+      "prompt": "baker boy cap",
+      "label": "baker boy cap"
+    },
+    {
+      "id": "24cf16ae",
+      "prompt": "cowboy hat",
+      "label": "cowboy hat"
+    },
+    {
+      "id": "b680b9cb",
+      "prompt": "top hat",
+      "label": "top hat"
+    },
+    {
+      "id": "7a4e2f2d",
+      "prompt": "bowler hat",
+      "label": "bowler hat"
+    },
+    {
+      "id": "b7a115b6",
+      "prompt": "visor",
+      "label": "visor"
+    },
+    {
+      "id": "3ece8ebb",
+      "prompt": "headband",
+      "label": "headband"
+    },
+    {
+      "id": "16418b7f",
+      "prompt": "hair ribbon",
+      "label": "hair ribbon"
+    },
+    {
+      "id": "7b8b401e",
+      "prompt": "hair bow",
+      "label": "hair bow"
+    },
+    {
+      "id": "1a284374",
+      "prompt": "scrunchie",
+      "label": "scrunchie"
+    },
+    {
+      "id": "0201391d",
+      "prompt": "hair clip",
+      "label": "hair clip"
+    },
+    {
+      "id": "8ddc68f5",
+      "prompt": "claw clip",
+      "label": "claw clip"
+    },
+    {
+      "id": "18959168",
+      "prompt": "tiara",
+      "label": "tiara"
+    },
+    {
+      "id": "1fea16e6",
+      "prompt": "crown",
+      "label": "crown"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "label": "Season",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "71aaa4c6",
+      "prompt": "spring",
+      "label": "spring"
+    },
+    {
+      "id": "5f2b6b34",
+      "prompt": "early spring",
+      "label": "early spring"
+    },
+    {
+      "id": "e62482a9",
+      "prompt": "late spring",
+      "label": "late spring"
+    },
+    {
+      "id": "1a4fa5d3",
+      "prompt": "springtime blossoms",
+      "label": "springtime blossoms"
+    },
+    {
+      "id": "8ffd8f78",
+      "prompt": "summer",
+      "label": "summer"
+    },
+    {
+      "id": "afbe0429",
+      "prompt": "early summer",
+      "label": "early summer"
+    },
+    {
+      "id": "0409b84e",
+      "prompt": "midsummer",
+      "label": "midsummer"
+    },
+    {
+      "id": "4cc80e47",
+      "prompt": "late summer",
+      "label": "late summer"
+    },
+    {
+      "id": "f9298c10",
+      "prompt": "summer heat",
+      "label": "summer heat"
+    },
+    {
+      "id": "43ebb78b",
+      "prompt": "autumn",
+      "label": "autumn"
+    },
+    {
+      "id": "99de087f",
+      "prompt": "early autumn",
+      "label": "early autumn"
+    },
+    {
+      "id": "a3c61322",
+      "prompt": "late autumn",
+      "label": "late autumn"
+    },
+    {
+      "id": "d5ca2e99",
+      "prompt": "fall foliage",
+      "label": "fall foliage"
+    },
+    {
+      "id": "3a0f0e24",
+      "prompt": "golden autumn",
+      "label": "golden autumn"
+    },
+    {
+      "id": "ca499687",
+      "prompt": "winter",
+      "label": "winter"
+    },
+    {
+      "id": "3381b3ae",
+      "prompt": "early winter",
+      "label": "early winter"
+    },
+    {
+      "id": "81bb8022",
+      "prompt": "midwinter",
+      "label": "midwinter"
+    },
+    {
+      "id": "6ad526d9",
+      "prompt": "late winter",
+      "label": "late winter"
+    },
+    {
+      "id": "d75991dc",
+      "prompt": "snowy winter",
+      "label": "snowy winter"
+    },
+    {
+      "id": "07d981ef",
+      "prompt": "rainy season",
+      "label": "rainy season"
+    },
+    {
+      "id": "7e2b84c2",
+      "prompt": "dry season",
+      "label": "dry season"
+    },
+    {
+      "id": "d17458d8",
+      "prompt": "monsoon season",
+      "label": "monsoon season"
+    },
+    {
+      "id": "a498b409",
+      "prompt": "holiday season",
+      "label": "holiday season"
+    },
+    {
+      "id": "0c66247f",
+      "prompt": "christmas season",
+      "label": "christmas season"
+    },
+    {
+      "id": "0c06fe97",
+      "prompt": "harvest season",
+      "label": "harvest season"
+    },
+    {
+      "id": "ff414ba1",
+      "prompt": "cherry blossom season",
+      "label": "cherry blossom season"
+    }
+  ]
+}

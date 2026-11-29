@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "label": "Clothing State",
+  "type": "multi",
+  "max": 2,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "c60efe69",
+      "prompt": "wet",
+      "label": "wet"
+    },
+    {
+      "id": "02b20009",
+      "prompt": "soaking wet",
+      "label": "soaking wet"
+    },
+    {
+      "id": "78302db9",
+      "prompt": "damp",
+      "label": "damp"
+    },
+    {
+      "id": "f4dc090e",
+      "prompt": "rain-soaked",
+      "label": "rain-soaked"
+    },
+    {
+      "id": "a770e149",
+      "prompt": "see-through",
+      "label": "see-through"
+    },
+    {
+      "id": "1d285cdc",
+      "prompt": "sheer",
+      "label": "sheer"
+    },
+    {
+      "id": "c0623da5",
+      "prompt": "wet-transparent",
+      "label": "transparent when wet"
+    },
+    {
+      "id": "c4e5dfbe",
+      "prompt": "torn",
+      "label": "torn"
+    },
+    {
+      "id": "ae99baa3",
+      "prompt": "shredded",
+      "label": "shredded"
+    },
+    {
+      "id": "f5998e6a",
+      "prompt": "tattered",
+      "label": "tattered"
+    },
+    {
+      "id": "37744765",
+      "prompt": "worn-out",
+      "label": "worn-out"
+    },
+    {
+      "id": "ceaa6008",
+      "prompt": "faded",
+      "label": "faded"
+    },
+    {
+      "id": "29775c0a",
+      "prompt": "stained",
+      "label": "stained"
+    },
+    {
+      "id": "aeae1cf3",
+      "prompt": "dirty",
+      "label": "dirty"
+    },
+    {
+      "id": "b22236cf",
+      "prompt": "mud-stained",
+      "label": "mud-stained"
+    },
+    {
+      "id": "985d5e94",
+      "prompt": "paint-splattered",
+      "label": "paint-splattered"
+    },
+    {
+      "id": "5b735501",
+      "prompt": "wrinkled",
+      "label": "wrinkled"
+    },
+    {
+      "id": "819e686e",
+      "prompt": "crumpled",
+      "label": "crumpled"
+    },
+    {
+      "id": "b2117a3d",
+      "prompt": "creased",
+      "label": "creased"
+    },
+    {
+      "id": "0a27620a",
+      "prompt": "pristine",
+      "label": "pristine"
+    },
+    {
+      "id": "b5fcd4d8",
+      "prompt": "freshly ironed",
+      "label": "freshly ironed"
+    },
+    {
+      "id": "bd6ed4fd",
+      "prompt": "brand-new",
+      "label": "brand-new"
+    },
+    {
+      "id": "9b13c237",
+      "prompt": "undersized",
+      "label": "undersized"
+    },
+    {
+      "id": "7d3db6bb",
+      "prompt": "too tight",
+      "label": "too tight"
+    },
+    {
+      "id": "6a60eb3f",
+      "prompt": "clinging",
+      "label": "clinging"
+    },
+    {
+      "id": "b630c175",
+      "prompt": "stretched",
+      "label": "stretched"
+    },
+    {
+      "id": "9342349e",
+      "prompt": "unbuttoned",
+      "label": "unbuttoned"
+    },
+    {
+      "id": "a4fd8366",
+      "prompt": "half-unbuttoned",
+      "label": "half-unbuttoned"
+    },
+    {
+      "id": "dac6dcfd",
+      "prompt": "unzipped",
+      "label": "unzipped"
+    },
+    {
+      "id": "be96d89d",
+      "prompt": "half-zipped",
+      "label": "half-zipped"
+    },
+    {
+      "id": "fa8baa21",
+      "prompt": "untied",
+      "label": "untied"
+    },
+    {
+      "id": "7b1ebf31",
+      "prompt": "open",
+      "label": "open"
+    },
+    {
+      "id": "b005f982",
+      "prompt": "slipping",
+      "label": "slipping off"
+    },
+    {
+      "id": "8f729948",
+      "prompt": "pulled-down",
+      "label": "pulled down"
+    },
+    {
+      "id": "4fbfc5d4",
+      "prompt": "pulled-up",
+      "label": "pulled up"
+    },
+    {
+      "id": "a625d7f1",
+      "prompt": "hiked-up",
+      "label": "hiked up"
+    },
+    {
+      "id": "6a7b14d6",
+      "prompt": "lifted",
+      "label": "lifted"
+    },
+    {
+      "id": "3d1230f3",
+      "prompt": "rolled-up",
+      "label": "rolled up"
+    },
+    {
+      "id": "5b683410",
+      "prompt": "half-removed",
+      "label": "partially removed"
+    },
+    {
+      "id": "a609c601",
+      "prompt": "half-off",
+      "label": "half-off"
+    },
+    {
+      "id": "8b1e364a",
+      "prompt": "inside-out",
+      "label": "inside-out"
+    },
+    {
+      "id": "699b69c5",
+      "prompt": "backwards-worn",
+      "label": "backwards"
+    },
+    {
+      "id": "97f100cc",
+      "prompt": "disheveled",
+      "label": "disheveled"
+    },
+    {
+      "id": "716b22b2",
+      "prompt": "messy",
+      "label": "messy"
+    },
+    {
+      "id": "62754945",
+      "prompt": "askew",
+      "label": "askew"
+    },
+    {
+      "id": "003ce058",
+      "prompt": "twisted",
+      "label": "twisted"
+    },
+    {
+      "id": "e3408347",
+      "prompt": "bunched-up",
+      "label": "bunched up"
+    },
+    {
+      "id": "5ab8ba9f",
+      "prompt": "body-clinging",
+      "label": "clinging to the body"
+    },
+    {
+      "id": "a6a7a90f",
+      "prompt": "billowing",
+      "label": "billowing"
+    },
+    {
+      "id": "d74831b7",
+      "prompt": "windblown",
+      "label": "fluttering in the wind"
+    }
+  ]
+}

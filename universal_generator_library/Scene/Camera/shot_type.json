@@ -5,6 +5,10 @@
   "max": 0,
   "order": 80,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "aa7a3a5a",
@@ -40,6 +44,116 @@
       "id": "0559a097",
       "prompt": "wide shot",
       "label": "wide shot"
+    },
+    {
+      "id": "f82f836b",
+      "prompt": "close-up",
+      "label": "close-up"
+    },
+    {
+      "id": "364a4275",
+      "prompt": "medium close-up",
+      "label": "medium close-up"
+    },
+    {
+      "id": "0bb1f3ba",
+      "prompt": "headshot",
+      "label": "headshot"
+    },
+    {
+      "id": "5f1daacc",
+      "prompt": "bust shot",
+      "label": "bust shot"
+    },
+    {
+      "id": "7a6a3b9f",
+      "prompt": "chest-up shot",
+      "label": "chest-up shot"
+    },
+    {
+      "id": "643eb976",
+      "prompt": "shoulder-up shot",
+      "label": "shoulder-up shot"
+    },
+    {
+      "id": "c3216eeb",
+      "prompt": "waist-up shot",
+      "label": "waist-up shot"
+    },
+    {
+      "id": "c6c6f4ab",
+      "prompt": "american shot",
+      "label": "american shot"
+    },
+    {
+      "id": "9f28af41",
+      "prompt": "medium full shot",
+      "label": "medium full shot"
+    },
+    {
+      "id": "dd396771",
+      "prompt": "three-quarter length shot",
+      "label": "three-quarter length shot"
+    },
+    {
+      "id": "3b4f67ac",
+      "prompt": "full-body shot",
+      "label": "full-body shot"
+    },
+    {
+      "id": "5c1acbd2",
+      "prompt": "full-length shot",
+      "label": "full-length shot"
+    },
+    {
+      "id": "5edf59dd",
+      "prompt": "long shot",
+      "label": "long shot"
+    },
+    {
+      "id": "9dd16756",
+      "prompt": "extreme wide shot",
+      "label": "extreme wide shot"
+    },
+    {
+      "id": "33c29b57",
+      "prompt": "establishing shot",
+      "label": "establishing shot"
+    },
+    {
+      "id": "cca12418",
+      "prompt": "two-shot",
+      "label": "two-shot"
+    },
+    {
+      "id": "d128a745",
+      "prompt": "group shot",
+      "label": "group shot"
+    },
+    {
+      "id": "2bc94aea",
+      "prompt": "insert shot",
+      "label": "insert shot"
+    },
+    {
+      "id": "33667715",
+      "prompt": "detail shot",
+      "label": "detail shot"
+    },
+    {
+      "id": "7349655d",
+      "prompt": "cutaway shot",
+      "label": "cutaway shot"
+    },
+    {
+      "id": "06c1ac99",
+      "prompt": "macro shot",
+      "label": "macro shot"
+    },
+    {
+      "id": "bc567138",
+      "prompt": "cropped shot",
+      "label": "cropped shot"
     }
   ]
 }

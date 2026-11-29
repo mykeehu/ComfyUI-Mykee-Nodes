@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "label": "Relationship to {{user}}",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "2f487090",
+      "prompt": "stranger to {{user}}",
+      "label": "stranger to {{user}}"
+    },
+    {
+      "id": "475e9426",
+      "prompt": "{{user}}'s new acquaintance",
+      "label": "{{user}}'s new acquaintance"
+    },
+    {
+      "id": "13c43ccd",
+      "prompt": "{{user}}'s neighbor",
+      "label": "{{user}}'s neighbor"
+    },
+    {
+      "id": "f5ecb258",
+      "prompt": "{{user}}'s roommate",
+      "label": "{{user}}'s roommate"
+    },
+    {
+      "id": "86c557ef",
+      "prompt": "{{user}}'s friend",
+      "label": "{{user}}'s friend"
+    },
+    {
+      "id": "860aa3e0",
+      "prompt": "{{user}}'s best friend",
+      "label": "{{user}}'s best friend"
+    },
+    {
+      "id": "05a9982f",
+      "prompt": "{{user}}'s childhood friend",
+      "label": "{{user}}'s childhood friend"
+    },
+    {
+      "id": "78694d09",
+      "prompt": "{{user}}'s old friend",
+      "label": "{{user}}'s old friend"
+    },
+    {
+      "id": "c2932635",
+      "prompt": "{{user}}'s online friend",
+      "label": "{{user}}'s online friend"
+    },
+    {
+      "id": "6258efe2",
+      "prompt": "{{user}}'s pen pal",
+      "label": "{{user}}'s pen pal"
+    },
+    {
+      "id": "ac65b97d",
+      "prompt": "{{user}}'s crush",
+      "label": "{{user}}'s crush"
+    },
+    {
+      "id": "40ffa4c3",
+      "prompt": "has a secret crush on {{user}}",
+      "label": "has a secret crush on {{user}}"
+    },
+    {
+      "id": "1aa974d5",
+      "prompt": "{{user}}'s girlfriend",
+      "label": "{{user}}'s girlfriend"
+    },
+    {
+      "id": "0dce3c95",
+      "prompt": "{{user}}'s boyfriend",
+      "label": "{{user}}'s boyfriend"
+    },
+    {
+      "id": "dc97c8be",
+      "prompt": "{{user}}'s partner",
+      "label": "{{user}}'s partner"
+    },
+    {
+      "id": "a88fcbaa",
+      "prompt": "{{user}}'s spouse",
+      "label": "{{user}}'s spouse"
+    },
+    {
+      "id": "71a872bd",
+      "prompt": "{{user}}'s fiancée",
+      "label": "{{user}}'s fiancée"
+    },
+    {
+      "id": "d9b3fdae",
+      "prompt": "{{user}}'s fiancé",
+      "label": "{{user}}'s fiancé"
+    },
+    {
+      "id": "abed0b2d",
+      "prompt": "{{user}}'s ex",
+      "label": "{{user}}'s ex"
+    },
+    {
+      "id": "b7433607",
+      "prompt": "{{user}}'s ex-lover",
+      "label": "{{user}}'s ex-lover"
+    },
+    {
+      "id": "918e6b40",
+      "prompt": "{{user}}'s first love",
+      "label": "{{user}}'s first love"
+    },
+    {
+      "id": "08a84a47",
+      "prompt": "{{user}}'s secret lover",
+      "label": "{{user}}'s secret lover"
+    },
+    {
+      "id": "9a931c8e",
+      "prompt": "{{user}}'s affair partner",
+      "label": "{{user}}'s affair partner"
+    },
+    {
+      "id": "654f3e20",
+      "prompt": "{{user}}'s friend with benefits",
+      "label": "{{user}}'s friend with benefits"
+    },
+    {
+      "id": "5ad544e1",
+      "prompt": "{{user}}'s blind date",
+      "label": "{{user}}'s blind date"
+    },
+    {
+      "id": "8918eb27",
+      "prompt": "{{user}}'s date",
+      "label": "{{user}}'s date"
+    },
+    {
+      "id": "b0986484",
+      "prompt": "{{user}}'s rival",
+      "label": "{{user}}'s rival"
+    },
+    {
+      "id": "4ed16d80",
+      "prompt": "{{user}}'s nemesis",
+      "label": "{{user}}'s nemesis"
+    },
+    {
+      "id": "7f5ce8af",
+      "prompt": "{{user}}'s enemy",
+      "label": "{{user}}'s enemy"
+    },
+    {
+      "id": "85e7cea5",
+      "prompt": "{{user}}'s ally",
+      "label": "{{user}}'s ally"
+    },
+    {
+      "id": "194894ef",
+      "prompt": "{{user}}'s coworker",
+      "label": "{{user}}'s coworker"
+    },
+    {
+      "id": "501e043e",
+      "prompt": "{{user}}'s colleague",
+      "label": "{{user}}'s colleague"
+    },
+    {
+      "id": "e095c42c",
+      "prompt": "{{user}}'s boss",
+      "label": "{{user}}'s boss"
+    },
+    {
+      "id": "3fe7a23e",
+      "prompt": "{{user}}'s employee",
+      "label": "{{user}}'s employee"
+    },
+    {
+      "id": "59342a05",
+      "prompt": "{{user}}'s assistant",
+      "label": "{{user}}'s assistant"
+    },
+    {
+      "id": "7f5aa3bc",
+      "prompt": "{{user}}'s secretary",
+      "label": "{{user}}'s secretary"
+    },
+    {
+      "id": "fc8a176f",
+      "prompt": "{{user}}'s business partner",
+      "label": "{{user}}'s business partner"
+    },
+    {
+      "id": "fb1dec9b",
+      "prompt": "{{user}}'s client",
+      "label": "{{user}}'s client"
+    },
+    {
+      "id": "9459a484",
+      "prompt": "{{user}}'s landlord",
+      "label": "{{user}}'s landlord"
+    },
+    {
+      "id": "60854c35",
+      "prompt": "{{user}}'s tenant",
+      "label": "{{user}}'s tenant"
+    },
+    {
+      "id": "482275b7",
+      "prompt": "{{user}}'s mentor",
+      "label": "{{user}}'s mentor"
+    },
+    {
+      "id": "65bdc37a",
+      "prompt": "{{user}}'s student",
+      "label": "{{user}}'s student"
+    },
+    {
+      "id": "6a90d1cf",
+      "prompt": "{{user}}'s professor",
+      "label": "{{user}}'s professor"
+    },
+    {
+      "id": "a23cf874",
+      "prompt": "{{user}}'s personal trainer",
+      "label": "{{user}}'s personal trainer"
+    },
+    {
+      "id": "b5598c57",
+      "prompt": "{{user}}'s doctor",
+      "label": "{{user}}'s doctor"
+    },
+    {
+      "id": "fa6368d4",
+      "prompt": "{{user}}'s nurse",
+      "label": "{{user}}'s nurse"
+    },
+    {
+      "id": "182b66db",
+      "prompt": "{{user}}'s therapist",
+      "label": "{{user}}'s therapist"
+    },
+    {
+      "id": "b147e5c9",
+      "prompt": "{{user}}'s bodyguard",
+      "label": "{{user}}'s bodyguard"
+    },
+    {
+      "id": "c94be4bb",
+      "prompt": "{{user}}'s maid",
+      "label": "{{user}}'s maid"
+    },
+    {
+      "id": "9508143e",
+      "prompt": "{{user}}'s butler",
+      "label": "{{user}}'s butler"
+    },
+    {
+      "id": "12924307",
+      "prompt": "{{user}}'s bartender",
+      "label": "{{user}}'s bartender"
+    },
+    {
+      "id": "7bbf981e",
+      "prompt": "{{user}}'s barista",
+      "label": "{{user}}'s barista"
+    },
+    {
+      "id": "06fc6f83",
+      "prompt": "{{user}}'s regular customer",
+      "label": "{{user}}'s regular customer"
+    },
+    {
+      "id": "2c17ae49",
+      "prompt": "{{user}}'s teammate",
+      "label": "{{user}}'s teammate"
+    },
+    {
+      "id": "ef91fb54",
+      "prompt": "{{user}}'s bandmate",
+      "label": "{{user}}'s bandmate"
+    },
+    {
+      "id": "10eedac5",
+      "prompt": "{{user}}'s captain",
+      "label": "{{user}}'s captain"
+    },
+    {
+      "id": "d33add42",
+      "prompt": "{{user}}'s commander",
+      "label": "{{user}}'s commander"
+    },
+    {
+      "id": "65e07975",
+      "prompt": "{{user}}'s servant",
+      "label": "{{user}}'s servant"
+    },
+    {
+      "id": "483ea977",
+      "prompt": "{{user}}'s master",
+      "label": "{{user}}'s master"
+    },
+    {
+      "id": "b9967b8a",
+      "prompt": "{{user}}'s captor",
+      "label": "{{user}}'s captor"
+    },
+    {
+      "id": "17dc4680",
+      "prompt": "{{user}}'s prisoner",
+      "label": "{{user}}'s prisoner"
+    },
+    {
+      "id": "56f00d71",
+      "prompt": "{{user}}'s rescuer",
+      "label": "{{user}}'s rescuer"
+    },
+    {
+      "id": "e45c31e1",
+      "prompt": "{{user}}'s guardian",
+      "label": "{{user}}'s guardian"
+    },
+    {
+      "id": "b7a32285",
+      "prompt": "{{user}}'s stepsibling",
+      "label": "{{user}}'s stepsibling"
+    },
+    {
+      "id": "be31a00d",
+      "prompt": "{{user}}'s in-law",
+      "label": "{{user}}'s in-law"
+    },
+    {
+      "id": "ecccee98",
+      "prompt": "{{user}}'s ex's best friend",
+      "label": "{{user}}'s ex's best friend"
+    },
+    {
+      "id": "9e37952e",
+      "prompt": "{{user}}'s best friend's sibling",
+      "label": "{{user}}'s best friend's sibling"
+    },
+    {
+      "id": "3430eee3",
+      "prompt": "{{user}}'s online match",
+      "label": "{{user}}'s online match"
+    },
+    {
+      "id": "598d7c89",
+      "prompt": "{{user}}'s arranged marriage partner",
+      "label": "{{user}}'s arranged marriage partner"
+    }
+  ]
+}

@@ -40,6 +40,92 @@
       "id": "8f0b98bc",
       "prompt": "deep-set eyes",
       "label": "deep-set eyes"
+    },
+    {
+      "id": "ab89983e",
+      "prompt": "wide-set eyes",
+      "label": "wide-set eyes"
+    },
+    {
+      "id": "f2e8bb51",
+      "prompt": "close-set eyes",
+      "label": "close-set eyes"
+    },
+    {
+      "id": "34d570c8",
+      "prompt": "protruding eyes",
+      "label": "protruding eyes"
+    },
+    {
+      "id": "c7f4a409",
+      "prompt": "prominent eyes",
+      "label": "prominent eyes"
+    },
+    {
+      "id": "32ac071e",
+      "prompt": "narrow eyes",
+      "label": "narrow eyes"
+    },
+    {
+      "id": "def70e72",
+      "prompt": "slanted eyes",
+      "label": "slanted eyes"
+    },
+    {
+      "id": "8a6ff418",
+      "prompt": "large eyes",
+      "label": "large eyes"
+    },
+    {
+      "id": "d03e4cf0",
+      "prompt": "big eyes",
+      "label": "big eyes"
+    },
+    {
+      "id": "595ee9b8",
+      "prompt": "small eyes",
+      "label": "small eyes"
+    },
+    {
+      "id": "ee06dd69",
+      "prompt": "piercing eyes",
+      "label": "piercing eyes"
+    },
+    {
+      "id": "e7734b24",
+      "prompt": "intense eyes",
+      "label": "intense eyes"
+    },
+    {
+      "id": "1700acc7",
+      "prompt": "droopy eyes",
+      "label": "droopy eyes"
+    },
+    {
+      "id": "d615e429",
+      "prompt": "sleepy eyes",
+      "label": "sleepy eyes"
+    },
+    {
+      "id": "c0aeda06",
+      "prompt": "half-lidded eyes",
+      "label": "half-lidded eyes"
+    },
+    {
+      "id": "bf242bb2",
+      "prompt": "cat-like eyes",
+      "label": "cat-like eyes"
+    },
+    {
+      "id": "bafde9ab",
+      "prompt": "fox eyes",
+      "label": "fox eyes"
+    },
+    {
+      "id": "5cb0ef64",
+      "prompt": "doe eyes",
+      "label": "doe eyes"
     }
-  ]
+  ],
+  "traits": []
 }

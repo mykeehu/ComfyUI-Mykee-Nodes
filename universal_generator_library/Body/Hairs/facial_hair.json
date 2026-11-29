@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "label": "Facial hair",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "4ca14d1d",
+      "prompt": "clean-shaven face",
+      "label": "clean-shaven face"
+    },
+    {
+      "id": "618277dd",
+      "prompt": "stubble",
+      "label": "stubble"
+    },
+    {
+      "id": "856b738d",
+      "prompt": "heavy stubble",
+      "label": "heavy stubble"
+    },
+    {
+      "id": "28e99255",
+      "prompt": "five o'clock shadow",
+      "label": "five o'clock shadow"
+    },
+    {
+      "id": "81513107",
+      "prompt": "goatee",
+      "label": "goatee"
+    },
+    {
+      "id": "8f6d3681",
+      "prompt": "full goatee",
+      "label": "full goatee"
+    },
+    {
+      "id": "36af3cd6",
+      "prompt": "circle beard",
+      "label": "circle beard"
+    },
+    {
+      "id": "bfe34b65",
+      "prompt": "anchor beard",
+      "label": "anchor beard"
+    },
+    {
+      "id": "11eb4e2d",
+      "prompt": "van dyke beard",
+      "label": "van dyke beard"
+    },
+    {
+      "id": "508038ef",
+      "prompt": "balbo beard",
+      "label": "balbo beard"
+    },
+    {
+      "id": "8160772b",
+      "prompt": "chin strap beard",
+      "label": "chin strap beard"
+    },
+    {
+      "id": "d7127efb",
+      "prompt": "neckbeard",
+      "label": "neckbeard"
+    },
+    {
+      "id": "5a500ee8",
+      "prompt": "short beard",
+      "label": "short beard"
+    },
+    {
+      "id": "a3c00ece",
+      "prompt": "medium beard",
+      "label": "medium beard"
+    },
+    {
+      "id": "5100b5e7",
+      "prompt": "full beard",
+      "label": "full beard"
+    },
+    {
+      "id": "5f18b495",
+      "prompt": "long beard",
+      "label": "long beard"
+    },
+    {
+      "id": "df37e995",
+      "prompt": "thick beard",
+      "label": "thick beard"
+    },
+    {
+      "id": "12cdfe6f",
+      "prompt": "dense beard",
+      "label": "dense beard"
+    },
+    {
+      "id": "695c3a2a",
+      "prompt": "patchy beard",
+      "label": "patchy beard"
+    },
+    {
+      "id": "da5ee962",
+      "prompt": "trimmed beard",
+      "label": "trimmed beard"
+    },
+    {
+      "id": "4167f665",
+      "prompt": "neat beard",
+      "label": "neat beard"
+    },
+    {
+      "id": "8b0b6b8e",
+      "prompt": "scruffy beard",
+      "label": "scruffy beard"
+    },
+    {
+      "id": "8c8ea236",
+      "prompt": "messy beard",
+      "label": "messy beard"
+    },
+    {
+      "id": "5aba9f6c",
+      "prompt": "curly beard",
+      "label": "curly beard"
+    },
+    {
+      "id": "d63f5e90",
+      "prompt": "straight beard",
+      "label": "straight beard"
+    },
+    {
+      "id": "a1430564",
+      "prompt": "mustache",
+      "label": "mustache"
+    },
+    {
+      "id": "d6b8ae45",
+      "prompt": "handlebar mustache",
+      "label": "handlebar mustache"
+    },
+    {
+      "id": "f6d09845",
+      "prompt": "walrus mustache",
+      "label": "walrus mustache"
+    },
+    {
+      "id": "be2373d2",
+      "prompt": "chevron mustache",
+      "label": "chevron mustache"
+    },
+    {
+      "id": "84872dc5",
+      "prompt": "pencil mustache",
+      "label": "pencil mustache"
+    },
+    {
+      "id": "3f65fe40",
+      "prompt": "horseshoe mustache",
+      "label": "horseshoe mustache"
+    },
+    {
+      "id": "a4aae3bb",
+      "prompt": "sideburns",
+      "label": "sideburns"
+    },
+    {
+      "id": "e04db479",
+      "prompt": "long sideburns",
+      "label": "long sideburns"
+    },
+    {
+      "id": "57e88c74",
+      "prompt": "mutton chops",
+      "label": "mutton chops"
+    }
+  ],
+  "traits": []
+}

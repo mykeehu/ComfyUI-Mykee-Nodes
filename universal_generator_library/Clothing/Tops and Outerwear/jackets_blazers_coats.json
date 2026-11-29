@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "label": "Jackets, Blazers & Coats",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/sleeve_lengths_and_cuts",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "3f2f3b05",
+      "prompt": "jacket",
+      "label": "jacket"
+    },
+    {
+      "id": "bbcbad54",
+      "prompt": "denim jacket",
+      "label": "denim jacket"
+    },
+    {
+      "id": "fef495ca",
+      "prompt": "leather jacket",
+      "label": "leather jacket"
+    },
+    {
+      "id": "c69e5baf",
+      "prompt": "biker jacket",
+      "label": "biker jacket"
+    },
+    {
+      "id": "54a4bdb6",
+      "prompt": "moto jacket",
+      "label": "moto jacket"
+    },
+    {
+      "id": "10f6474b",
+      "prompt": "bomber jacket",
+      "label": "bomber jacket"
+    },
+    {
+      "id": "c6be4162",
+      "prompt": "varsity jacket",
+      "label": "varsity jacket"
+    },
+    {
+      "id": "d391daca",
+      "prompt": "windbreaker",
+      "label": "windbreaker"
+    },
+    {
+      "id": "d5f68e18",
+      "prompt": "track jacket",
+      "label": "track jacket"
+    },
+    {
+      "id": "efedbf55",
+      "prompt": "puffer jacket",
+      "label": "puffer jacket"
+    },
+    {
+      "id": "05d9eddc",
+      "prompt": "quilted jacket",
+      "label": "quilted jacket"
+    },
+    {
+      "id": "624fe116",
+      "prompt": "fleece jacket",
+      "label": "fleece jacket"
+    },
+    {
+      "id": "584c030c",
+      "prompt": "utility jacket",
+      "label": "utility jacket"
+    },
+    {
+      "id": "308a2d92",
+      "prompt": "cargo jacket",
+      "label": "cargo jacket"
+    },
+    {
+      "id": "ecce3490",
+      "prompt": "field jacket",
+      "label": "field jacket"
+    },
+    {
+      "id": "cf58a6c9",
+      "prompt": "cropped jacket",
+      "label": "cropped jacket"
+    },
+    {
+      "id": "6382229e",
+      "prompt": "blazer",
+      "label": "blazer"
+    },
+    {
+      "id": "2d85cfa6",
+      "prompt": "oversized blazer",
+      "label": "oversized blazer"
+    },
+    {
+      "id": "17716624",
+      "prompt": "fitted blazer",
+      "label": "fitted blazer"
+    },
+    {
+      "id": "39880a89",
+      "prompt": "tailored blazer",
+      "label": "tailored blazer"
+    },
+    {
+      "id": "c0737da6",
+      "prompt": "suit jacket",
+      "label": "suit jacket"
+    },
+    {
+      "id": "df19cc19",
+      "prompt": "tuxedo jacket",
+      "label": "tuxedo jacket"
+    },
+    {
+      "id": "07eb6326",
+      "prompt": "waistcoat",
+      "label": "waistcoat"
+    },
+    {
+      "id": "5f3285e5",
+      "prompt": "vest",
+      "label": "vest"
+    },
+    {
+      "id": "7758327e",
+      "prompt": "puffer vest",
+      "label": "puffer vest"
+    },
+    {
+      "id": "dee062ec",
+      "prompt": "coat",
+      "label": "coat"
+    },
+    {
+      "id": "15564afc",
+      "prompt": "trench coat",
+      "label": "trench coat"
+    },
+    {
+      "id": "5d78f0e6",
+      "prompt": "overcoat",
+      "label": "overcoat"
+    },
+    {
+      "id": "b1463068",
+      "prompt": "wool coat",
+      "label": "wool coat"
+    },
+    {
+      "id": "68d47401",
+      "prompt": "pea coat",
+      "label": "pea coat"
+    },
+    {
+      "id": "7d2c1113",
+      "prompt": "duffle coat",
+      "label": "duffle coat"
+    },
+    {
+      "id": "53607d1c",
+      "prompt": "parka",
+      "label": "parka"
+    },
+    {
+      "id": "e38c2b59",
+      "prompt": "fur coat",
+      "label": "fur coat"
+    },
+    {
+      "id": "6d961d5a",
+      "prompt": "faux fur coat",
+      "label": "faux fur coat"
+    },
+    {
+      "id": "e884565f",
+      "prompt": "shearling coat",
+      "label": "shearling coat"
+    },
+    {
+      "id": "07c3de02",
+      "prompt": "duster coat",
+      "label": "duster coat"
+    },
+    {
+      "id": "ce441171",
+      "prompt": "cape",
+      "label": "cape"
+    },
+    {
+      "id": "bc44f011",
+      "prompt": "poncho",
+      "label": "poncho"
+    },
+    {
+      "id": "db7138e0",
+      "prompt": "shrug",
+      "label": "shrug"
+    },
+    {
+      "id": "14e02dc0",
+      "prompt": "bolero",
+      "label": "bolero"
+    }
+  ]
+}

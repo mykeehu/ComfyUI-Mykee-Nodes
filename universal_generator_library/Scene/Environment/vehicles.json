@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "label": "Vehicles",
+  "type": "multi",
+  "max": 2,
+  "order": 100,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors"
+  ],
+  "items": [
+    {
+      "id": "dc0c3cff",
+      "prompt": "sports car",
+      "label": "sports car"
+    },
+    {
+      "id": "3021c97b",
+      "prompt": "classic convertible",
+      "label": "classic convertible"
+    },
+    {
+      "id": "afa70c0f",
+      "prompt": "muscle car",
+      "label": "muscle car"
+    },
+    {
+      "id": "0520dbbf",
+      "prompt": "luxury sedan",
+      "label": "luxury sedan"
+    },
+    {
+      "id": "34b69dde",
+      "prompt": "limousine",
+      "label": "limousine"
+    },
+    {
+      "id": "dd2e7d38",
+      "prompt": "suv",
+      "label": "suv"
+    },
+    {
+      "id": "2cfddd3c",
+      "prompt": "pickup truck",
+      "label": "pickup truck"
+    },
+    {
+      "id": "be67d77b",
+      "prompt": "jeep",
+      "label": "jeep"
+    },
+    {
+      "id": "4dff366a",
+      "prompt": "taxi",
+      "label": "taxi"
+    },
+    {
+      "id": "defb8eb4",
+      "prompt": "yellow cab",
+      "label": "yellow cab"
+    },
+    {
+      "id": "5854490b",
+      "prompt": "police car",
+      "label": "police car"
+    },
+    {
+      "id": "9a9df2ea",
+      "prompt": "ambulance",
+      "label": "ambulance"
+    },
+    {
+      "id": "3f82fe6a",
+      "prompt": "fire truck",
+      "label": "fire truck"
+    },
+    {
+      "id": "1862fb1e",
+      "prompt": "bus",
+      "label": "bus"
+    },
+    {
+      "id": "a31ea209",
+      "prompt": "double-decker bus",
+      "label": "double-decker bus"
+    },
+    {
+      "id": "51a36d62",
+      "prompt": "school bus",
+      "label": "school bus"
+    },
+    {
+      "id": "b9462ae0",
+      "prompt": "tram",
+      "label": "tram"
+    },
+    {
+      "id": "597862de",
+      "prompt": "streetcar",
+      "label": "streetcar"
+    },
+    {
+      "id": "44e1d0a1",
+      "prompt": "train",
+      "label": "train"
+    },
+    {
+      "id": "4afe4f2e",
+      "prompt": "steam locomotive",
+      "label": "steam locomotive"
+    },
+    {
+      "id": "548ae2ee",
+      "prompt": "subway train",
+      "label": "subway train"
+    },
+    {
+      "id": "6dcf03b9",
+      "prompt": "bullet train",
+      "label": "bullet train"
+    },
+    {
+      "id": "4ef75016",
+      "prompt": "sport bike",
+      "label": "sport bike"
+    },
+    {
+      "id": "25a4874a",
+      "prompt": "cruiser motorcycle",
+      "label": "cruiser motorcycle"
+    },
+    {
+      "id": "b91d4f27",
+      "prompt": "chopper",
+      "label": "chopper"
+    },
+    {
+      "id": "c3cb60e7",
+      "prompt": "vespa scooter",
+      "label": "vespa scooter"
+    },
+    {
+      "id": "30410511",
+      "prompt": "moped",
+      "label": "moped"
+    },
+    {
+      "id": "a5e95265",
+      "prompt": "vintage bicycle",
+      "label": "vintage bicycle"
+    },
+    {
+      "id": "38d050dc",
+      "prompt": "mountain bike",
+      "label": "mountain bike"
+    },
+    {
+      "id": "963a317c",
+      "prompt": "tandem bicycle",
+      "label": "tandem bicycle"
+    },
+    {
+      "id": "60b90490",
+      "prompt": "horse-drawn carriage",
+      "label": "horse-drawn carriage"
+    },
+    {
+      "id": "fd8ac06f",
+      "prompt": "stagecoach",
+      "label": "stagecoach"
+    },
+    {
+      "id": "44b05838",
+      "prompt": "rickshaw",
+      "label": "rickshaw"
+    },
+    {
+      "id": "f1f98bc6",
+      "prompt": "tuk-tuk",
+      "label": "tuk-tuk"
+    },
+    {
+      "id": "456861cb",
+      "prompt": "camper van",
+      "label": "camper van"
+    },
+    {
+      "id": "b594a750",
+      "prompt": "vintage van",
+      "label": "vintage van"
+    },
+    {
+      "id": "273570d8",
+      "prompt": "delivery truck",
+      "label": "delivery truck"
+    },
+    {
+      "id": "956a223e",
+      "prompt": "semi truck",
+      "label": "semi truck"
+    },
+    {
+      "id": "9ca1077b",
+      "prompt": "tractor",
+      "label": "tractor"
+    },
+    {
+      "id": "3aad659d",
+      "prompt": "sailboat",
+      "label": "sailboat"
+    },
+    {
+      "id": "c36231b3",
+      "prompt": "speedboat",
+      "label": "speedboat"
+    },
+    {
+      "id": "18f3e460",
+      "prompt": "rowboat",
+      "label": "rowboat"
+    },
+    {
+      "id": "48550940",
+      "prompt": "canoe",
+      "label": "canoe"
+    },
+    {
+      "id": "4cc29300",
+      "prompt": "gondola",
+      "label": "gondola"
+    },
+    {
+      "id": "aa7f5dc4",
+      "prompt": "ferry",
+      "label": "ferry"
+    },
+    {
+      "id": "4dcfb732",
+      "prompt": "cruise ship",
+      "label": "cruise ship"
+    },
+    {
+      "id": "eb3ca2b0",
+      "prompt": "pirate ship",
+      "label": "pirate ship"
+    },
+    {
+      "id": "ecc2ce68",
+      "prompt": "submarine",
+      "label": "submarine"
+    },
+    {
+      "id": "f45ece46",
+      "prompt": "hot air balloon",
+      "label": "hot air balloon"
+    },
+    {
+      "id": "de01fa8d",
+      "prompt": "airplane",
+      "label": "airplane"
+    },
+    {
+      "id": "5b7eca16",
+      "prompt": "private jet",
+      "label": "private jet"
+    },
+    {
+      "id": "ace226c4",
+      "prompt": "vintage biplane",
+      "label": "vintage biplane"
+    },
+    {
+      "id": "2602a743",
+      "prompt": "helicopter",
+      "label": "helicopter"
+    },
+    {
+      "id": "ca8c554d",
+      "prompt": "spaceship",
+      "label": "spaceship"
+    },
+    {
+      "id": "c0976482",
+      "prompt": "hovercar",
+      "label": "hovercar"
+    },
+    {
+      "id": "667e37e8",
+      "prompt": "mech",
+      "label": "mech"
+    },
+    {
+      "id": "80dc186a",
+      "prompt": "tank",
+      "label": "tank"
+    }
+  ]
+}

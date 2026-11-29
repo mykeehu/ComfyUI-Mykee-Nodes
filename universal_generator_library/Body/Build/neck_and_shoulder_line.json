@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "label": "Neck and shoulder line",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "b646d8a4",
+      "prompt": "long neck",
+      "label": "long neck"
+    },
+    {
+      "id": "0109d712",
+      "prompt": "short neck",
+      "label": "short neck"
+    },
+    {
+      "id": "339fccbf",
+      "prompt": "slender neck",
+      "label": "slender neck"
+    },
+    {
+      "id": "abc47e06",
+      "prompt": "thin neck",
+      "label": "thin neck"
+    },
+    {
+      "id": "1106ca52",
+      "prompt": "thick neck",
+      "label": "thick neck"
+    },
+    {
+      "id": "678f7d34",
+      "prompt": "muscular neck",
+      "label": "muscular neck"
+    },
+    {
+      "id": "a9e3c2d8",
+      "prompt": "defined collarbones",
+      "label": "defined collarbones"
+    },
+    {
+      "id": "7b54d264",
+      "prompt": "prominent collarbones",
+      "label": "prominent collarbones"
+    },
+    {
+      "id": "4dc79298",
+      "prompt": "broad shoulders",
+      "label": "broad shoulders"
+    },
+    {
+      "id": "72004ef5",
+      "prompt": "narrow shoulders",
+      "label": "narrow shoulders"
+    },
+    {
+      "id": "13f5113d",
+      "prompt": "sloping shoulders",
+      "label": "sloping shoulders"
+    },
+    {
+      "id": "bc8bea57",
+      "prompt": "squared shoulders",
+      "label": "squared shoulders"
+    },
+    {
+      "id": "7578772f",
+      "prompt": "muscular shoulders",
+      "label": "muscular shoulders"
+    },
+    {
+      "id": "bbab8fe1",
+      "prompt": "delicate shoulders",
+      "label": "delicate shoulders"
+    }
+  ],
+  "traits": []
+}

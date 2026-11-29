@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "label": "Bras and Bralettes",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "c785e4cb",
+      "prompt": "bra",
+      "label": "bra"
+    },
+    {
+      "id": "685481f3",
+      "prompt": "bralette",
+      "label": "bralette"
+    },
+    {
+      "id": "21994995",
+      "prompt": "lace bralette",
+      "label": "lace bralette"
+    },
+    {
+      "id": "591aa08d",
+      "prompt": "push-up bra",
+      "label": "push-up bra"
+    },
+    {
+      "id": "3baa16ca",
+      "prompt": "balconette bra",
+      "label": "balconette bra"
+    },
+    {
+      "id": "f18d1397",
+      "prompt": "demi bra",
+      "label": "demi bra"
+    },
+    {
+      "id": "be77a0f4",
+      "prompt": "plunge bra",
+      "label": "plunge bra"
+    },
+    {
+      "id": "234cc1af",
+      "prompt": "strapless bra",
+      "label": "strapless bra"
+    },
+    {
+      "id": "af9b0976",
+      "prompt": "bandeau bra",
+      "label": "bandeau bra"
+    },
+    {
+      "id": "31dfa35a",
+      "prompt": "sports bra",
+      "label": "sports bra"
+    },
+    {
+      "id": "e5998b1f",
+      "prompt": "racerback sports bra",
+      "label": "racerback sports bra"
+    },
+    {
+      "id": "49e18f79",
+      "prompt": "wireless bra",
+      "label": "wireless bra"
+    },
+    {
+      "id": "bd365b42",
+      "prompt": "unlined bra",
+      "label": "unlined bra"
+    },
+    {
+      "id": "ccbea43c",
+      "prompt": "sheer bra",
+      "label": "sheer bra"
+    },
+    {
+      "id": "4e47dca5",
+      "prompt": "mesh bra",
+      "label": "mesh bra"
+    },
+    {
+      "id": "1ccd7639",
+      "prompt": "lace bra",
+      "label": "lace bra"
+    },
+    {
+      "id": "60a9a41b",
+      "prompt": "satin bra",
+      "label": "satin bra"
+    },
+    {
+      "id": "3f490d7a",
+      "prompt": "cupless bra",
+      "label": "cupless bra"
+    },
+    {
+      "id": "618a13d9",
+      "prompt": "shelf bra",
+      "label": "shelf bra"
+    },
+    {
+      "id": "0032a7aa",
+      "prompt": "bustier",
+      "label": "bustier"
+    },
+    {
+      "id": "297b39a2",
+      "prompt": "longline bra",
+      "label": "longline bra"
+    }
+  ]
+}

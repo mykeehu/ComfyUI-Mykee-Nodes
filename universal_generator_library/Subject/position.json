@@ -5,6 +5,10 @@
   "max": 2,
   "order": 1,
   "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
   "items": [
     {
       "id": "d179f556",
@@ -45,6 +49,336 @@
       "id": "cad6ed33",
       "prompt": "partly hidden behind an object",
       "label": "partly hidden behind an object"
+    },
+    {
+      "id": "8e59a5db",
+      "prompt": "in the midground",
+      "label": "in the midground"
+    },
+    {
+      "id": "9dc01a4f",
+      "prompt": "in the far background",
+      "label": "in the far background"
+    },
+    {
+      "id": "b13ab463",
+      "prompt": "in the center",
+      "label": "in the center"
+    },
+    {
+      "id": "bce9ed29",
+      "prompt": "centered",
+      "label": "centered"
+    },
+    {
+      "id": "71032fe3",
+      "prompt": "on the left",
+      "label": "on the left"
+    },
+    {
+      "id": "ffcf1389",
+      "prompt": "on the left side",
+      "label": "on the left side"
+    },
+    {
+      "id": "b35d13e1",
+      "prompt": "on the far left",
+      "label": "on the far left"
+    },
+    {
+      "id": "89250165",
+      "prompt": "on the right",
+      "label": "on the right"
+    },
+    {
+      "id": "09e57f89",
+      "prompt": "on the right side",
+      "label": "on the right side"
+    },
+    {
+      "id": "d4ec7b0a",
+      "prompt": "on the far right",
+      "label": "on the far right"
+    },
+    {
+      "id": "08e44e27",
+      "prompt": "in the upper left",
+      "label": "in the upper left"
+    },
+    {
+      "id": "8f0486b3",
+      "prompt": "in the upper right",
+      "label": "in the upper right"
+    },
+    {
+      "id": "8d786216",
+      "prompt": "in the lower left",
+      "label": "in the lower left"
+    },
+    {
+      "id": "1b878d55",
+      "prompt": "in the lower right",
+      "label": "in the lower right"
+    },
+    {
+      "id": "d9bd2ae7",
+      "prompt": "at the top",
+      "label": "at the top"
+    },
+    {
+      "id": "7a0127d4",
+      "prompt": "at the bottom",
+      "label": "at the bottom"
+    },
+    {
+      "id": "6669ae4b",
+      "prompt": "along the edge",
+      "label": "along the edge"
+    },
+    {
+      "id": "a31a5fc8",
+      "prompt": "near the border",
+      "label": "near the border"
+    },
+    {
+      "id": "4b42bd80",
+      "prompt": "in the corner",
+      "label": "in the corner"
+    },
+    {
+      "id": "ef4cbc15",
+      "prompt": "off to the side",
+      "label": "off to the side"
+    },
+    {
+      "id": "cb39d9ec",
+      "prompt": "in front of",
+      "label": "in front of"
+    },
+    {
+      "id": "6e70220a",
+      "prompt": "behind",
+      "label": "behind"
+    },
+    {
+      "id": "573af261",
+      "prompt": "next to",
+      "label": "next to"
+    },
+    {
+      "id": "00f33a5f",
+      "prompt": "beside",
+      "label": "beside"
+    },
+    {
+      "id": "b44fac56",
+      "prompt": "adjacent to",
+      "label": "adjacent to"
+    },
+    {
+      "id": "03bce979",
+      "prompt": "beside each other",
+      "label": "beside each other"
+    },
+    {
+      "id": "64acbb01",
+      "prompt": "side by side",
+      "label": "side by side"
+    },
+    {
+      "id": "2129ca60",
+      "prompt": "facing each other",
+      "label": "facing each other"
+    },
+    {
+      "id": "e6cd1a5c",
+      "prompt": "back to back",
+      "label": "back to back"
+    },
+    {
+      "id": "b218cc81",
+      "prompt": "across from",
+      "label": "across from"
+    },
+    {
+      "id": "f4843468",
+      "prompt": "opposite",
+      "label": "opposite"
+    },
+    {
+      "id": "03dc8877",
+      "prompt": "above",
+      "label": "above"
+    },
+    {
+      "id": "920ee820",
+      "prompt": "over",
+      "label": "over"
+    },
+    {
+      "id": "ec07d2a5",
+      "prompt": "overhead",
+      "label": "overhead"
+    },
+    {
+      "id": "84f6796f",
+      "prompt": "below",
+      "label": "below"
+    },
+    {
+      "id": "f19b56b6",
+      "prompt": "under",
+      "label": "under"
+    },
+    {
+      "id": "bdcce1f1",
+      "prompt": "beneath",
+      "label": "beneath"
+    },
+    {
+      "id": "1ddbff90",
+      "prompt": "underneath",
+      "label": "underneath"
+    },
+    {
+      "id": "34bfbbaf",
+      "prompt": "on top of",
+      "label": "on top of"
+    },
+    {
+      "id": "9c68e784",
+      "prompt": "atop",
+      "label": "atop"
+    },
+    {
+      "id": "9b17f896",
+      "prompt": "inside",
+      "label": "inside"
+    },
+    {
+      "id": "3da33a25",
+      "prompt": "within",
+      "label": "within"
+    },
+    {
+      "id": "b4eb51ab",
+      "prompt": "outside",
+      "label": "outside"
+    },
+    {
+      "id": "3983537d",
+      "prompt": "around",
+      "label": "around"
+    },
+    {
+      "id": "a3879dc0",
+      "prompt": "surrounding",
+      "label": "surrounding"
+    },
+    {
+      "id": "49062f55",
+      "prompt": "encircling",
+      "label": "encircling"
+    },
+    {
+      "id": "17e8dca9",
+      "prompt": "between",
+      "label": "between"
+    },
+    {
+      "id": "ac86b9af",
+      "prompt": "in the middle of",
+      "label": "in the middle of"
+    },
+    {
+      "id": "6a02f32a",
+      "prompt": "among",
+      "label": "among"
+    },
+    {
+      "id": "0ad4f7f4",
+      "prompt": "amidst",
+      "label": "amidst"
+    },
+    {
+      "id": "1e89dcea",
+      "prompt": "alongside",
+      "label": "alongside"
+    },
+    {
+      "id": "6587baf1",
+      "prompt": "overlapping",
+      "label": "overlapping"
+    },
+    {
+      "id": "35e6b714",
+      "prompt": "partially obscured",
+      "label": "partially obscured"
+    },
+    {
+      "id": "7f6b7a48",
+      "prompt": "partially hidden",
+      "label": "partially hidden"
+    },
+    {
+      "id": "8a082053",
+      "prompt": "peeking from behind",
+      "label": "peeking from behind"
+    },
+    {
+      "id": "6568331d",
+      "prompt": "emerging from",
+      "label": "emerging from"
+    },
+    {
+      "id": "ce1d2af8",
+      "prompt": "standing before",
+      "label": "standing before"
+    },
+    {
+      "id": "a95ed508",
+      "prompt": "kneeling before",
+      "label": "kneeling before"
+    },
+    {
+      "id": "20df4ca4",
+      "prompt": "lying across",
+      "label": "lying across"
+    },
+    {
+      "id": "d700cca2",
+      "prompt": "draped over",
+      "label": "draped over"
+    },
+    {
+      "id": "8ea5f38d",
+      "prompt": "hanging from",
+      "label": "hanging from"
+    },
+    {
+      "id": "787c790e",
+      "prompt": "resting on",
+      "label": "resting on"
+    },
+    {
+      "id": "3ee02eba",
+      "prompt": "leaning against",
+      "label": "leaning against"
+    },
+    {
+      "id": "e5d5501b",
+      "prompt": "seated on",
+      "label": "seated on"
+    },
+    {
+      "id": "e10e5065",
+      "prompt": "floating above",
+      "label": "floating above"
+    },
+    {
+      "id": "5bd6b2ea",
+      "prompt": "sunk into",
+      "label": "sunk into"
     }
   ]
 }

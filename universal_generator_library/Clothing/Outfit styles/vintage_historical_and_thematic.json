@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "label": "Vintage, Historical and Thematic",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "5735c6a7",
+      "prompt": "vintage outfit",
+      "label": "vintage outfit"
+    },
+    {
+      "id": "fce7b558",
+      "prompt": "retro outfit",
+      "label": "retro outfit"
+    },
+    {
+      "id": "cabf0778",
+      "prompt": "1920s style",
+      "label": "1920s style"
+    },
+    {
+      "id": "102997f6",
+      "prompt": "1950s style",
+      "label": "1950s style"
+    },
+    {
+      "id": "57dd7394",
+      "prompt": "1970s style",
+      "label": "1970s style"
+    },
+    {
+      "id": "a1701337",
+      "prompt": "1980s style",
+      "label": "1980s style"
+    },
+    {
+      "id": "695f62a3",
+      "prompt": "1990s style",
+      "label": "1990s style"
+    },
+    {
+      "id": "112da4f2",
+      "prompt": "y2k outfit",
+      "label": "y2k outfit"
+    },
+    {
+      "id": "429b946d",
+      "prompt": "medieval outfit",
+      "label": "medieval outfit"
+    },
+    {
+      "id": "9faed419",
+      "prompt": "renaissance attire",
+      "label": "renaissance attire"
+    },
+    {
+      "id": "924b210f",
+      "prompt": "victorian outfit",
+      "label": "victorian outfit"
+    },
+    {
+      "id": "d2cbfac3",
+      "prompt": "pin-up outfit",
+      "label": "pin-up outfit"
+    },
+    {
+      "id": "3b1407f4",
+      "prompt": "military style",
+      "label": "military style"
+    },
+    {
+      "id": "3bf986cf",
+      "prompt": "uniform style",
+      "label": "uniform style"
+    },
+    {
+      "id": "f3859530",
+      "prompt": "resort wear",
+      "label": "resort wear"
+    },
+    {
+      "id": "9a8e90e6",
+      "prompt": "beachwear",
+      "label": "beachwear"
+    },
+    {
+      "id": "c134ffbf",
+      "prompt": "swimwear",
+      "label": "swimwear"
+    },
+    {
+      "id": "faa36c97",
+      "prompt": "festival outfit",
+      "label": "festival outfit"
+    }
+  ],
+  "traits": []
+}

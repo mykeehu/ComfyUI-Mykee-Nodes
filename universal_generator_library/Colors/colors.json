@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "label": "Colors",
+  "type": "single",
+  "max": 0,
+  "order": 0,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "c272352e",
+      "prompt": "red",
+      "label": "red"
+    },
+    {
+      "id": "14935023",
+      "prompt": "crimson",
+      "label": "crimson"
+    },
+    {
+      "id": "535b1edb",
+      "prompt": "burgundy",
+      "label": "burgundy"
+    },
+    {
+      "id": "a446c034",
+      "prompt": "pink",
+      "label": "pink"
+    },
+    {
+      "id": "96bfa8a2",
+      "prompt": "hot pink",
+      "label": "hot pink"
+    },
+    {
+      "id": "d7d7e47c",
+      "prompt": "orange",
+      "label": "orange"
+    },
+    {
+      "id": "377b9bb5",
+      "prompt": "coral",
+      "label": "coral"
+    },
+    {
+      "id": "f0ae6994",
+      "prompt": "yellow",
+      "label": "yellow"
+    },
+    {
+      "id": "6d7195e8",
+      "prompt": "mustard",
+      "label": "mustard"
+    },
+    {
+      "id": "a6e84902",
+      "prompt": "gold",
+      "label": "gold"
+    },
+    {
+      "id": "51c9d462",
+      "prompt": "green",
+      "label": "green"
+    },
+    {
+      "id": "3db8d8b1",
+      "prompt": "olive",
+      "label": "olive"
+    },
+    {
+      "id": "8b98b843",
+      "prompt": "emerald green",
+      "label": "emerald green"
+    },
+    {
+      "id": "b1efef8a",
+      "prompt": "mint green",
+      "label": "mint green"
+    },
+    {
+      "id": "0392eb25",
+      "prompt": "teal",
+      "label": "teal"
+    },
+    {
+      "id": "c718a2c1",
+      "prompt": "turquoise",
+      "label": "turquoise"
+    },
+    {
+      "id": "e2daf312",
+      "prompt": "light blue",
+      "label": "light blue"
+    },
+    {
+      "id": "1dd638d1",
+      "prompt": "sky blue",
+      "label": "sky blue"
+    },
+    {
+      "id": "0d5b68b1",
+      "prompt": "navy blue",
+      "label": "navy blue"
+    },
+    {
+      "id": "a880f9fa",
+      "prompt": "royal blue",
+      "label": "royal blue"
+    },
+    {
+      "id": "d3a48350",
+      "prompt": "purple",
+      "label": "purple"
+    },
+    {
+      "id": "c9e71caa",
+      "prompt": "lavender",
+      "label": "lavender"
+    },
+    {
+      "id": "8e3c90d0",
+      "prompt": "brown",
+      "label": "brown"
+    },
+    {
+      "id": "d9852bb0",
+      "prompt": "beige",
+      "label": "beige"
+    },
+    {
+      "id": "005ee3f6",
+      "prompt": "tan",
+      "label": "tan"
+    },
+    {
+      "id": "6aed8a8f",
+      "prompt": "cream",
+      "label": "cream"
+    },
+    {
+      "id": "224f1582",
+      "prompt": "white",
+      "label": "white"
+    },
+    {
+      "id": "0cdbb334",
+      "prompt": "ivory",
+      "label": "ivory"
+    },
+    {
+      "id": "dba4d0af",
+      "prompt": "black",
+      "label": "black"
+    },
+    {
+      "id": "c2305261",
+      "prompt": "grey",
+      "label": "grey"
+    },
+    {
+      "id": "7eeca864",
+      "prompt": "charcoal",
+      "label": "charcoal"
+    },
+    {
+      "id": "148f1846",
+      "prompt": "silver",
+      "label": "silver"
+    },
+    {
+      "id": "4b792c9d",
+      "prompt": "jet black",
+      "label": "jet black"
+    },
+    {
+      "id": "a142c1f9",
+      "prompt": "dark gray",
+      "label": "dark gray"
+    },
+    {
+      "id": "27a52a9f",
+      "prompt": "gray",
+      "label": "gray"
+    },
+    {
+      "id": "7a1c583c",
+      "prompt": "light gray",
+      "label": "light gray"
+    },
+    {
+      "id": "5781b20d",
+      "prompt": "off-white",
+      "label": "off-white"
+    },
+    {
+      "id": "b80d1cf8",
+      "prompt": "eggshell",
+      "label": "eggshell"
+    },
+    {
+      "id": "bfe39642",
+      "prompt": "khaki",
+      "label": "khaki"
+    },
+    {
+      "id": "6c2c6fd8",
+      "prompt": "camel",
+      "label": "camel"
+    },
+    {
+      "id": "e81df4c9",
+      "prompt": "taupe",
+      "label": "taupe"
+    },
+    {
+      "id": "4428e44a",
+      "prompt": "light brown",
+      "label": "light brown"
+    },
+    {
+      "id": "84ea3fed",
+      "prompt": "chocolate brown",
+      "label": "chocolate brown"
+    },
+    {
+      "id": "1b20cfe8",
+      "prompt": "dark brown",
+      "label": "dark brown"
+    },
+    {
+      "id": "0bedf775",
+      "prompt": "espresso",
+      "label": "espresso"
+    },
+    {
+      "id": "03713f7e",
+      "prompt": "bright red",
+      "label": "bright red"
+    },
+    {
+      "id": "f7bf6219",
+      "prompt": "scarlet",
+      "label": "scarlet"
+    },
+    {
+      "id": "1cb171e5",
+      "prompt": "ruby red",
+      "label": "ruby red"
+    },
+    {
+      "id": "47d41b21",
+      "prompt": "cherry red",
+      "label": "cherry red"
+    },
+    {
+      "id": "da8163d9",
+      "prompt": "dark red",
+      "label": "dark red"
+    },
+    {
+      "id": "7455743f",
+      "prompt": "maroon",
+      "label": "maroon"
+    },
+    {
+      "id": "70e2bdea",
+      "prompt": "wine red",
+      "label": "wine red"
+    },
+    {
+      "id": "aa3365d8",
+      "prompt": "rust",
+      "label": "rust"
+    },
+    {
+      "id": "5a0a269c",
+      "prompt": "terracotta",
+      "label": "terracotta"
+    },
+    {
+      "id": "859901a3",
+      "prompt": "pastel pink",
+      "label": "pastel pink"
+    },
+    {
+      "id": "68e29f4b",
+      "prompt": "baby pink",
+      "label": "baby pink"
+    },
+    {
+      "id": "86947206",
+      "prompt": "blush pink",
+      "label": "blush pink"
+    },
+    {
+      "id": "1fc449f1",
+      "prompt": "rose pink",
+      "label": "rose pink"
+    },
+    {
+      "id": "1f8c2c45",
+      "prompt": "dusty rose",
+      "label": "dusty rose"
+    },
+    {
+      "id": "3f4af31b",
+      "prompt": "magenta",
+      "label": "magenta"
+    },
+    {
+      "id": "035ee0dc",
+      "prompt": "fuchsia",
+      "label": "fuchsia"
+    },
+    {
+      "id": "e9e1da45",
+      "prompt": "salmon",
+      "label": "salmon"
+    },
+    {
+      "id": "de103e44",
+      "prompt": "peach",
+      "label": "peach"
+    },
+    {
+      "id": "1e6cf1ab",
+      "prompt": "bright orange",
+      "label": "bright orange"
+    },
+    {
+      "id": "c5ce4d84",
+      "prompt": "burnt orange",
+      "label": "burnt orange"
+    },
+    {
+      "id": "aa66ed80",
+      "prompt": "tangerine",
+      "label": "tangerine"
+    },
+    {
+      "id": "02ce3668",
+      "prompt": "amber",
+      "label": "amber"
+    },
+    {
+      "id": "3e6faf83",
+      "prompt": "pastel yellow",
+      "label": "pastel yellow"
+    },
+    {
+      "id": "ae09e77c",
+      "prompt": "lemon yellow",
+      "label": "lemon yellow"
+    },
+    {
+      "id": "51efb16d",
+      "prompt": "mustard yellow",
+      "label": "mustard yellow"
+    },
+    {
+      "id": "94110a6f",
+      "prompt": "pastel green",
+      "label": "pastel green"
+    },
+    {
+      "id": "c4eeb15d",
+      "prompt": "sage green",
+      "label": "sage green"
+    },
+    {
+      "id": "5e435a24",
+      "prompt": "olive green",
+      "label": "olive green"
+    },
+    {
+      "id": "e5518738",
+      "prompt": "forest green",
+      "label": "forest green"
+    },
+    {
+      "id": "479e849a",
+      "prompt": "hunter green",
+      "label": "hunter green"
+    },
+    {
+      "id": "1fa5657f",
+      "prompt": "lime green",
+      "label": "lime green"
+    },
+    {
+      "id": "67feb880",
+      "prompt": "neon green",
+      "label": "neon green"
+    },
+    {
+      "id": "1a21a7c8",
+      "prompt": "aqua",
+      "label": "aqua"
+    },
+    {
+      "id": "c4988254",
+      "prompt": "cyan",
+      "label": "cyan"
+    },
+    {
+      "id": "f49c6281",
+      "prompt": "blue",
+      "label": "blue"
+    },
+    {
+      "id": "54d11f50",
+      "prompt": "pastel blue",
+      "label": "pastel blue"
+    },
+    {
+      "id": "ebc00fc5",
+      "prompt": "baby blue",
+      "label": "baby blue"
+    },
+    {
+      "id": "0eab3953",
+      "prompt": "powder blue",
+      "label": "powder blue"
+    },
+    {
+      "id": "0769e799",
+      "prompt": "cornflower blue",
+      "label": "cornflower blue"
+    },
+    {
+      "id": "8ec94415",
+      "prompt": "cobalt blue",
+      "label": "cobalt blue"
+    },
+    {
+      "id": "bb6b7c76",
+      "prompt": "midnight blue",
+      "label": "midnight blue"
+    },
+    {
+      "id": "9c8e6b33",
+      "prompt": "indigo",
+      "label": "indigo"
+    },
+    {
+      "id": "c511df4c",
+      "prompt": "denim blue",
+      "label": "denim blue"
+    },
+    {
+      "id": "4f57c299",
+      "prompt": "lilac",
+      "label": "lilac"
+    },
+    {
+      "id": "cc0f1763",
+      "prompt": "pastel purple",
+      "label": "pastel purple"
+    },
+    {
+      "id": "7b8d1073",
+      "prompt": "violet",
+      "label": "violet"
+    },
+    {
+      "id": "a1e6e7fe",
+      "prompt": "plum",
+      "label": "plum"
+    },
+    {
+      "id": "56105bc0",
+      "prompt": "aubergine",
+      "label": "aubergine"
+    },
+    {
+      "id": "e6cecd13",
+      "prompt": "deep purple",
+      "label": "deep purple"
+    },
+    {
+      "id": "ade07c8f",
+      "prompt": "neon",
+      "label": "neon"
+    },
+    {
+      "id": "7cd0aa62",
+      "prompt": "iridescent",
+      "label": "iridescent"
+    },
+    {
+      "id": "312366c9",
+      "prompt": "metallic",
+      "label": "metallic"
+    },
+    {
+      "id": "1a5fbe0c",
+      "prompt": "multicolored",
+      "label": "multicolored"
+    },
+    {
+      "id": "4dae8bfe",
+      "prompt": "pastel",
+      "label": "pastel"
+    },
+    {
+      "id": "03ebb4e7",
+      "prompt": "monochrome",
+      "label": "monochrome"
+    },
+    {
+      "id": "80e53b92",
+      "prompt": "earth-toned",
+      "label": "earth tones"
+    },
+    {
+      "id": "ac856da9",
+      "prompt": "neutral-toned",
+      "label": "neutral tones"
+    }
+  ]
+}

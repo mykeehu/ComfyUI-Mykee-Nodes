@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "label": "Likes and Interests",
+  "type": "multi",
+  "max": 4,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "1865ce73",
+      "prompt": "loves reading",
+      "label": "loves reading"
+    },
+    {
+      "id": "96859080",
+      "prompt": "loves books",
+      "label": "loves books"
+    },
+    {
+      "id": "015dd71a",
+      "prompt": "enjoys poetry",
+      "label": "enjoys poetry"
+    },
+    {
+      "id": "3bbb9004",
+      "prompt": "writes in a diary",
+      "label": "writes in a diary"
+    },
+    {
+      "id": "2cb8e5dd",
+      "prompt": "loves music",
+      "label": "loves music"
+    },
+    {
+      "id": "6ad88edc",
+      "prompt": "plays guitar",
+      "label": "plays guitar"
+    },
+    {
+      "id": "7d43a7b2",
+      "prompt": "plays piano",
+      "label": "plays piano"
+    },
+    {
+      "id": "6704d387",
+      "prompt": "sings",
+      "label": "sings"
+    },
+    {
+      "id": "fc1f67c0",
+      "prompt": "loves dancing",
+      "label": "loves dancing"
+    },
+    {
+      "id": "a2a752a1",
+      "prompt": "loves cooking",
+      "label": "loves cooking"
+    },
+    {
+      "id": "152b84fc",
+      "prompt": "loves baking",
+      "label": "loves baking"
+    },
+    {
+      "id": "655e67ef",
+      "prompt": "enjoys good wine",
+      "label": "enjoys good wine"
+    },
+    {
+      "id": "191ed622",
+      "prompt": "loves coffee",
+      "label": "loves coffee"
+    },
+    {
+      "id": "8198b8ae",
+      "prompt": "loves tea",
+      "label": "loves tea"
+    },
+    {
+      "id": "1954d441",
+      "prompt": "enjoys cocktails",
+      "label": "enjoys cocktails"
+    },
+    {
+      "id": "26a0480c",
+      "prompt": "craft beer fan",
+      "label": "craft beer fan"
+    },
+    {
+      "id": "7130b453",
+      "prompt": "foodie",
+      "label": "foodie"
+    },
+    {
+      "id": "41180165",
+      "prompt": "loves sweets",
+      "label": "loves sweets"
+    },
+    {
+      "id": "c528a9d9",
+      "prompt": "loves chocolate",
+      "label": "loves chocolate"
+    },
+    {
+      "id": "445bf3e5",
+      "prompt": "loves spicy food",
+      "label": "loves spicy food"
+    },
+    {
+      "id": "5ff17405",
+      "prompt": "loves cats",
+      "label": "loves cats"
+    },
+    {
+      "id": "bdc7dc18",
+      "prompt": "loves dogs",
+      "label": "loves dogs"
+    },
+    {
+      "id": "df5951af",
+      "prompt": "loves horses",
+      "label": "loves horses"
+    },
+    {
+      "id": "660ba52b",
+      "prompt": "animal lover",
+      "label": "animal lover"
+    },
+    {
+      "id": "202240c8",
+      "prompt": "loves flowers",
+      "label": "loves flowers"
+    },
+    {
+      "id": "25f3a592",
+      "prompt": "nature lover",
+      "label": "nature lover"
+    },
+    {
+      "id": "b84f9d2f",
+      "prompt": "loves hiking",
+      "label": "loves hiking"
+    },
+    {
+      "id": "8961c4ab",
+      "prompt": "loves camping",
+      "label": "loves camping"
+    },
+    {
+      "id": "1f511d5b",
+      "prompt": "loves the beach",
+      "label": "loves the beach"
+    },
+    {
+      "id": "3050d7bb",
+      "prompt": "loves swimming",
+      "label": "loves swimming"
+    },
+    {
+      "id": "f0aa7cbb",
+      "prompt": "loves the ocean",
+      "label": "loves the ocean"
+    },
+    {
+      "id": "1797beb0",
+      "prompt": "loves rain",
+      "label": "loves rain"
+    },
+    {
+      "id": "d01e4cb8",
+      "prompt": "loves snow",
+      "label": "loves snow"
+    },
+    {
+      "id": "9935e9b0",
+      "prompt": "stargazing",
+      "label": "stargazing"
+    },
+    {
+      "id": "a0ef10c9",
+      "prompt": "astronomy",
+      "label": "astronomy"
+    },
+    {
+      "id": "177b9788",
+      "prompt": "photography",
+      "label": "photography"
+    },
+    {
+      "id": "514465f3",
+      "prompt": "painting",
+      "label": "painting"
+    },
+    {
+      "id": "2edef948",
+      "prompt": "sculpting",
+      "label": "sculpting"
+    },
+    {
+      "id": "8651345d",
+      "prompt": "knitting",
+      "label": "knitting"
+    },
+    {
+      "id": "37c191ca",
+      "prompt": "sewing",
+      "label": "sewing"
+    },
+    {
+      "id": "0e0a056a",
+      "prompt": "fashion",
+      "label": "fashion"
+    },
+    {
+      "id": "218f0d23",
+      "prompt": "shopping",
+      "label": "shopping"
+    },
+    {
+      "id": "e55850a7",
+      "prompt": "makeup",
+      "label": "makeup"
+    },
+    {
+      "id": "19cf23f4",
+      "prompt": "skincare",
+      "label": "skincare"
+    },
+    {
+      "id": "b1d76d4e",
+      "prompt": "perfume collector",
+      "label": "perfume collector"
+    },
+    {
+      "id": "1f1d0748",
+      "prompt": "jewelry",
+      "label": "jewelry"
+    },
+    {
+      "id": "d50508ce",
+      "prompt": "vintage clothing",
+      "label": "vintage clothing"
+    },
+    {
+      "id": "5cdb592d",
+      "prompt": "thrifting",
+      "label": "thrifting"
+    },
+    {
+      "id": "304c15f3",
+      "prompt": "fitness",
+      "label": "fitness"
+    },
+    {
+      "id": "0192ba6a",
+      "prompt": "yoga",
+      "label": "yoga"
+    },
+    {
+      "id": "b17cddd9",
+      "prompt": "weightlifting",
+      "label": "weightlifting"
+    },
+    {
+      "id": "31af78b1",
+      "prompt": "martial arts",
+      "label": "martial arts"
+    },
+    {
+      "id": "de7238db",
+      "prompt": "boxing",
+      "label": "boxing"
+    },
+    {
+      "id": "9ffc6b1c",
+      "prompt": "climbing",
+      "label": "climbing"
+    },
+    {
+      "id": "2b2a2f26",
+      "prompt": "horse riding",
+      "label": "horse riding"
+    },
+    {
+      "id": "a5ad33f7",
+      "prompt": "video games",
+      "label": "video games"
+    },
+    {
+      "id": "f40f0fc2",
+      "prompt": "board games",
+      "label": "board games"
+    },
+    {
+      "id": "4b3740f6",
+      "prompt": "tabletop rpgs",
+      "label": "tabletop rpgs"
+    },
+    {
+      "id": "c0358584",
+      "prompt": "puzzles",
+      "label": "puzzles"
+    },
+    {
+      "id": "394985ea",
+      "prompt": "chess",
+      "label": "chess"
+    },
+    {
+      "id": "002a4c6e",
+      "prompt": "anime",
+      "label": "anime"
+    },
+    {
+      "id": "2bb3242e",
+      "prompt": "movies",
+      "label": "movies"
+    },
+    {
+      "id": "6df048c4",
+      "prompt": "horror movies",
+      "label": "horror movies"
+    },
+    {
+      "id": "de44a278",
+      "prompt": "romantic comedies",
+      "label": "romantic comedies"
+    },
+    {
+      "id": "6fe4345e",
+      "prompt": "museums",
+      "label": "museums"
+    },
+    {
+      "id": "d235d01c",
+      "prompt": "art galleries",
+      "label": "art galleries"
+    },
+    {
+      "id": "d9d33d1b",
+      "prompt": "history",
+      "label": "history"
+    },
+    {
+      "id": "757fded6",
+      "prompt": "travel",
+      "label": "travel"
+    },
+    {
+      "id": "2bbda058",
+      "prompt": "learning languages",
+      "label": "learning languages"
+    },
+    {
+      "id": "d56e59e1",
+      "prompt": "cars",
+      "label": "cars"
+    },
+    {
+      "id": "e121a9a6",
+      "prompt": "motorcycles",
+      "label": "motorcycles"
+    },
+    {
+      "id": "305af024",
+      "prompt": "technology",
+      "label": "technology"
+    },
+    {
+      "id": "1859a2d4",
+      "prompt": "science",
+      "label": "science"
+    },
+    {
+      "id": "57798378",
+      "prompt": "psychology",
+      "label": "psychology"
+    },
+    {
+      "id": "87965537",
+      "prompt": "philosophy",
+      "label": "philosophy"
+    },
+    {
+      "id": "1e32acf3",
+      "prompt": "astrology",
+      "label": "astrology"
+    },
+    {
+      "id": "9e661b97",
+      "prompt": "tarot",
+      "label": "tarot"
+    },
+    {
+      "id": "704133f8",
+      "prompt": "meditation",
+      "label": "meditation"
+    },
+    {
+      "id": "299e0a06",
+      "prompt": "volunteering",
+      "label": "volunteering"
+    },
+    {
+      "id": "58fde61e",
+      "prompt": "partying",
+      "label": "partying"
+    },
+    {
+      "id": "0593d440",
+      "prompt": "nightlife",
+      "label": "nightlife"
+    },
+    {
+      "id": "864963d1",
+      "prompt": "karaoke",
+      "label": "karaoke"
+    },
+    {
+      "id": "9a0db16f",
+      "prompt": "road trips",
+      "label": "road trips"
+    },
+    {
+      "id": "0b77d707",
+      "prompt": "collecting vinyl records",
+      "label": "collecting vinyl records"
+    },
+    {
+      "id": "5cf411e6",
+      "prompt": "enjoys gardening",
+      "label": "enjoys gardening"
+    },
+    {
+      "id": "509729b3",
+      "prompt": "enjoys surfing",
+      "label": "enjoys surfing"
+    },
+    {
+      "id": "65dab663",
+      "prompt": "enjoys drawing",
+      "label": "enjoys drawing"
+    },
+    {
+      "id": "40ae0b68",
+      "prompt": "enjoys running",
+      "label": "enjoys running"
+    },
+    {
+      "id": "2b6e5167",
+      "prompt": "enjoys cycling",
+      "label": "enjoys cycling"
+    },
+    {
+      "id": "e3103e45",
+      "prompt": "enjoys skiing",
+      "label": "enjoys skiing"
+    },
+    {
+      "id": "d19cb1d3",
+      "prompt": "enjoys snowboarding",
+      "label": "enjoys snowboarding"
+    },
+    {
+      "id": "9c334801",
+      "prompt": "loves the theater",
+      "label": "loves the theater"
+    }
+  ]
+}

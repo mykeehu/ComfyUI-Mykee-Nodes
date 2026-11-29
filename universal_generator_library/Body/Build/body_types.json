@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "label": "Body types",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "5c44e533",
+      "prompt": "slim body",
+      "label": "slim body"
+    },
+    {
+      "id": "fb287157",
+      "prompt": "slender body",
+      "label": "slender body"
+    },
+    {
+      "id": "5f2dd3b4",
+      "prompt": "thin body",
+      "label": "thin body"
+    },
+    {
+      "id": "5e4b523f",
+      "prompt": "skinny body",
+      "label": "skinny body"
+    },
+    {
+      "id": "7d8099ba",
+      "prompt": "lean body",
+      "label": "lean body"
+    },
+    {
+      "id": "d373eb0b",
+      "prompt": "athletic body",
+      "label": "athletic body"
+    },
+    {
+      "id": "9c528aa3",
+      "prompt": "fit body",
+      "label": "fit body"
+    },
+    {
+      "id": "6f60127f",
+      "prompt": "toned body",
+      "label": "toned body"
+    },
+    {
+      "id": "69f76f8a",
+      "prompt": "curvy body",
+      "label": "curvy body"
+    },
+    {
+      "id": "b88114f7",
+      "prompt": "voluptuous body",
+      "label": "voluptuous body"
+    },
+    {
+      "id": "c8088df6",
+      "prompt": "plus-size body",
+      "label": "plus-size body"
+    },
+    {
+      "id": "c8312914",
+      "prompt": "chubby body",
+      "label": "chubby body"
+    },
+    {
+      "id": "027dcbb0",
+      "prompt": "plump body",
+      "label": "plump body"
+    },
+    {
+      "id": "d554a503",
+      "prompt": "curvy plus-size body",
+      "label": "curvy plus-size body"
+    },
+    {
+      "id": "2bd33575",
+      "prompt": "petite body",
+      "label": "petite body"
+    },
+    {
+      "id": "e71fa614",
+      "prompt": "pear-shaped body",
+      "label": "pear-shaped body"
+    },
+    {
+      "id": "33981964",
+      "prompt": "apple-shaped body",
+      "label": "apple-shaped body"
+    },
+    {
+      "id": "f38f25c8",
+      "prompt": "inverted triangle body",
+      "label": "inverted triangle body"
+    },
+    {
+      "id": "6087ea53",
+      "prompt": "hourglass body",
+      "label": "hourglass body"
+    },
+    {
+      "id": "44b8aa3f",
+      "prompt": "soft body",
+      "label": "soft body"
+    },
+    {
+      "id": "d34e930d",
+      "prompt": "average body",
+      "label": "average body"
+    }
+  ],
+  "traits": []
+}

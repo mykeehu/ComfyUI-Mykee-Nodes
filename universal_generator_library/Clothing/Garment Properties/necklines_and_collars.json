@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "label": "Necklines and Collars",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "bdc4b99b",
+      "prompt": "crew-neck",
+      "label": "crew neck"
+    },
+    {
+      "id": "bf351528",
+      "prompt": "round-neck",
+      "label": "round neck"
+    },
+    {
+      "id": "64477d91",
+      "prompt": "v-neck",
+      "label": "v-neck"
+    },
+    {
+      "id": "7d8b8c5e",
+      "prompt": "deep v-neck",
+      "label": "deep v-neck"
+    },
+    {
+      "id": "5a0eb384",
+      "prompt": "plunging-neckline",
+      "label": "plunging neckline"
+    },
+    {
+      "id": "9a6d876a",
+      "prompt": "scoop-neck",
+      "label": "scoop neck"
+    },
+    {
+      "id": "9e08c1a0",
+      "prompt": "square-neck",
+      "label": "square neck"
+    },
+    {
+      "id": "099fe84f",
+      "prompt": "sweetheart-neckline",
+      "label": "sweetheart neckline"
+    },
+    {
+      "id": "7128df87",
+      "prompt": "boat-neck",
+      "label": "boat neck"
+    },
+    {
+      "id": "9b7f7d77",
+      "prompt": "bateau-neck",
+      "label": "bateau neck"
+    },
+    {
+      "id": "64b3b3fe",
+      "prompt": "off-the-shoulder",
+      "label": "off-shoulder neckline"
+    },
+    {
+      "id": "77685651",
+      "prompt": "one-shoulder",
+      "label": "one-shoulder neckline"
+    },
+    {
+      "id": "e5cfd335",
+      "prompt": "halter-neck",
+      "label": "halter neck"
+    },
+    {
+      "id": "e3c4ba28",
+      "prompt": "high-neck",
+      "label": "high neck"
+    },
+    {
+      "id": "dfcb8cd8",
+      "prompt": "turtleneck",
+      "label": "turtleneck"
+    },
+    {
+      "id": "835ace86",
+      "prompt": "mock-neck",
+      "label": "mock neck"
+    },
+    {
+      "id": "a3457ec9",
+      "prompt": "cowl-neck",
+      "label": "cowl neck"
+    },
+    {
+      "id": "68536c2b",
+      "prompt": "keyhole-neckline",
+      "label": "keyhole neckline"
+    },
+    {
+      "id": "dd6a685e",
+      "prompt": "strapless",
+      "label": "strapless"
+    },
+    {
+      "id": "3e6a077c",
+      "prompt": "collared",
+      "label": "collared"
+    },
+    {
+      "id": "cb1eafdd",
+      "prompt": "button-collar",
+      "label": "button-up collar"
+    },
+    {
+      "id": "51c1f738",
+      "prompt": "peter-pan-collared",
+      "label": "peter pan collar"
+    },
+    {
+      "id": "adb0cf3b",
+      "prompt": "lapel-collared",
+      "label": "lapel collar"
+    },
+    {
+      "id": "d860edb2",
+      "prompt": "notched-lapel",
+      "label": "notched lapel"
+    },
+    {
+      "id": "d2f9da2a",
+      "prompt": "shawl-collared",
+      "label": "shawl collar"
+    }
+  ]
+}

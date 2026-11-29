@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "label": "Eyelashes",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "456de876",
+      "prompt": "long eyelashes",
+      "label": "long eyelashes"
+    },
+    {
+      "id": "9c750e75",
+      "prompt": "short eyelashes",
+      "label": "short eyelashes"
+    },
+    {
+      "id": "90977b69",
+      "prompt": "thick eyelashes",
+      "label": "thick eyelashes"
+    },
+    {
+      "id": "3ed37301",
+      "prompt": "sparse eyelashes",
+      "label": "sparse eyelashes"
+    },
+    {
+      "id": "df0a467b",
+      "prompt": "curled eyelashes",
+      "label": "curled eyelashes"
+    },
+    {
+      "id": "2265753f",
+      "prompt": "straight eyelashes",
+      "label": "straight eyelashes"
+    },
+    {
+      "id": "2ec97e67",
+      "prompt": "fluttery lashes",
+      "label": "fluttery lashes"
+    },
+    {
+      "id": "632220c2",
+      "prompt": "doll lashes",
+      "label": "doll lashes"
+    },
+    {
+      "id": "74869969",
+      "prompt": "dramatic false eyelashes",
+      "label": "dramatic false eyelashes"
+    },
+    {
+      "id": "78e09711",
+      "prompt": "natural lashes",
+      "label": "natural lashes"
+    },
+    {
+      "id": "20f8ea28",
+      "prompt": "dark lashes",
+      "label": "dark lashes"
+    },
+    {
+      "id": "c3dc61b0",
+      "prompt": "light lashes",
+      "label": "light lashes"
+    },
+    {
+      "id": "ce1151fd",
+      "prompt": "blonde eyelashes",
+      "label": "blonde eyelashes"
+    },
+    {
+      "id": "da553898",
+      "prompt": "lash extensions",
+      "label": "lash extensions"
+    },
+    {
+      "id": "7201d49e",
+      "prompt": "clumpy mascara lashes",
+      "label": "clumpy mascara lashes"
+    },
+    {
+      "id": "e7cb5ce8",
+      "prompt": "mascara-coated lashes",
+      "label": "mascara-coated lashes"
+    },
+    {
+      "id": "bd76f58d",
+      "prompt": "colored eyelashes",
+      "label": "colored eyelashes"
+    },
+    {
+      "id": "73ebf328",
+      "prompt": "dewy lashes",
+      "label": "dewy lashes"
+    },
+    {
+      "id": "c719c135",
+      "prompt": "feathery lashes",
+      "label": "feathery lashes"
+    },
+    {
+      "id": "fc17ee6e",
+      "prompt": "upturned lashes",
+      "label": "upturned lashes"
+    },
+    {
+      "id": "ed597290",
+      "prompt": "heavy lashes",
+      "label": "heavy lashes"
+    },
+    {
+      "id": "9d3b798c",
+      "prompt": "lower lashes emphasized",
+      "label": "lower lashes emphasized"
+    },
+    {
+      "id": "607d3f3f",
+      "prompt": "spiky lashes",
+      "label": "spiky lashes"
+    }
+  ]
+}

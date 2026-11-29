@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "label": "Boots",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/fabrics_and_textiles"
+  ],
+  "items": [
+    {
+      "id": "cef528e9",
+      "prompt": "boots",
+      "label": "boots"
+    },
+    {
+      "id": "4b5f1e2b",
+      "prompt": "ankle boots",
+      "label": "ankle boots"
+    },
+    {
+      "id": "3d26976f",
+      "prompt": "booties",
+      "label": "booties"
+    },
+    {
+      "id": "f04b06a4",
+      "prompt": "chelsea boots",
+      "label": "chelsea boots"
+    },
+    {
+      "id": "4bbf4538",
+      "prompt": "combat boots",
+      "label": "combat boots"
+    },
+    {
+      "id": "628c2d6f",
+      "prompt": "lace-up boots",
+      "label": "lace-up boots"
+    },
+    {
+      "id": "6299ce2f",
+      "prompt": "military boots",
+      "label": "military boots"
+    },
+    {
+      "id": "9912b0b8",
+      "prompt": "chukka boots",
+      "label": "chukka boots"
+    },
+    {
+      "id": "b297d421",
+      "prompt": "desert boots",
+      "label": "desert boots"
+    },
+    {
+      "id": "4cf05479",
+      "prompt": "work boots",
+      "label": "work boots"
+    },
+    {
+      "id": "ccc938fe",
+      "prompt": "hiking boots",
+      "label": "hiking boots"
+    },
+    {
+      "id": "445b305d",
+      "prompt": "rain boots",
+      "label": "rain boots"
+    },
+    {
+      "id": "e586af80",
+      "prompt": "wellingtons",
+      "label": "wellingtons"
+    },
+    {
+      "id": "5c9de5b2",
+      "prompt": "snow boots",
+      "label": "snow boots"
+    },
+    {
+      "id": "b5f3e66b",
+      "prompt": "winter boots",
+      "label": "winter boots"
+    },
+    {
+      "id": "f8d9c1d8",
+      "prompt": "shearling boots",
+      "label": "shearling boots"
+    },
+    {
+      "id": "eb2440c1",
+      "prompt": "ugg boots",
+      "label": "ugg boots"
+    },
+    {
+      "id": "dd2079e0",
+      "prompt": "cowboy boots",
+      "label": "cowboy boots"
+    },
+    {
+      "id": "6144d88c",
+      "prompt": "western boots",
+      "label": "western boots"
+    },
+    {
+      "id": "c4577341",
+      "prompt": "biker boots",
+      "label": "biker boots"
+    },
+    {
+      "id": "09319764",
+      "prompt": "moto boots",
+      "label": "moto boots"
+    },
+    {
+      "id": "4500a166",
+      "prompt": "harness boots",
+      "label": "harness boots"
+    },
+    {
+      "id": "9cd155b7",
+      "prompt": "slouch boots",
+      "label": "slouch boots"
+    },
+    {
+      "id": "fde67f95",
+      "prompt": "sock boots",
+      "label": "sock boots"
+    },
+    {
+      "id": "e208435b",
+      "prompt": "mid-calf boots",
+      "label": "mid-calf boots"
+    },
+    {
+      "id": "7ac23838",
+      "prompt": "knee-high boots",
+      "label": "knee-high boots"
+    },
+    {
+      "id": "e8e4ef29",
+      "prompt": "riding boots",
+      "label": "riding boots"
+    },
+    {
+      "id": "1e50499f",
+      "prompt": "over-the-knee boots",
+      "label": "over-the-knee boots"
+    },
+    {
+      "id": "de09fea3",
+      "prompt": "thigh-high boots",
+      "label": "thigh-high boots"
+    },
+    {
+      "id": "edc65918",
+      "prompt": "platform boots",
+      "label": "platform boots"
+    },
+    {
+      "id": "fab6578a",
+      "prompt": "heeled boots",
+      "label": "heeled boots"
+    },
+    {
+      "id": "26fe8425",
+      "prompt": "stiletto boots",
+      "label": "stiletto boots"
+    },
+    {
+      "id": "53b9a8aa",
+      "prompt": "wedge boots",
+      "label": "wedge boots"
+    }
+  ]
+}

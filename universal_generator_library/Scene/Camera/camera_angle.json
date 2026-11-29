@@ -5,6 +5,10 @@
   "max": 0,
   "order": 81,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "860f46dd",
@@ -40,6 +44,156 @@
       "id": "3d26ecbf",
       "prompt": "profile view",
       "label": "profile view"
+    },
+    {
+      "id": "29e9f264",
+      "prompt": "eye-level",
+      "label": "eye-level"
+    },
+    {
+      "id": "cb92a67e",
+      "prompt": "high-angle",
+      "label": "high-angle"
+    },
+    {
+      "id": "a2a4fff8",
+      "prompt": "low-angle",
+      "label": "low-angle"
+    },
+    {
+      "id": "622bd4e0",
+      "prompt": "worm's-eye view",
+      "label": "worm's-eye view"
+    },
+    {
+      "id": "0eae2e04",
+      "prompt": "bird's-eye view",
+      "label": "bird's-eye view"
+    },
+    {
+      "id": "50fa4b6e",
+      "prompt": "top-down view",
+      "label": "top-down view"
+    },
+    {
+      "id": "65169175",
+      "prompt": "flat lay",
+      "label": "flat lay"
+    },
+    {
+      "id": "dca92f40",
+      "prompt": "tilted angle",
+      "label": "tilted angle"
+    },
+    {
+      "id": "0bcb9e5a",
+      "prompt": "canted angle",
+      "label": "canted angle"
+    },
+    {
+      "id": "64a3108b",
+      "prompt": "over-the-shoulder",
+      "label": "over-the-shoulder"
+    },
+    {
+      "id": "4f571964",
+      "prompt": "point of view",
+      "label": "point of view"
+    },
+    {
+      "id": "7507f838",
+      "prompt": "pov",
+      "label": "pov"
+    },
+    {
+      "id": "1ba5aa3a",
+      "prompt": "first-person view",
+      "label": "first-person view"
+    },
+    {
+      "id": "485d0644",
+      "prompt": "front view",
+      "label": "front view"
+    },
+    {
+      "id": "95132b17",
+      "prompt": "straight-on view",
+      "label": "straight-on view"
+    },
+    {
+      "id": "4e056a55",
+      "prompt": "side view",
+      "label": "side view"
+    },
+    {
+      "id": "56a51372",
+      "prompt": "side profile",
+      "label": "side profile"
+    },
+    {
+      "id": "9c04d04f",
+      "prompt": "three-quarter view",
+      "label": "three-quarter view"
+    },
+    {
+      "id": "7bf16bb5",
+      "prompt": "three-quarter angle",
+      "label": "three-quarter angle"
+    },
+    {
+      "id": "9c3e5a52",
+      "prompt": "back view",
+      "label": "back view"
+    },
+    {
+      "id": "2ab0fcd4",
+      "prompt": "from behind",
+      "label": "from behind"
+    },
+    {
+      "id": "bb579701",
+      "prompt": "rear view",
+      "label": "rear view"
+    },
+    {
+      "id": "7d88d05c",
+      "prompt": "from below",
+      "label": "from below"
+    },
+    {
+      "id": "9ed37236",
+      "prompt": "from above",
+      "label": "from above"
+    },
+    {
+      "id": "2409cfe9",
+      "prompt": "ground-level",
+      "label": "ground-level"
+    },
+    {
+      "id": "d135a5ca",
+      "prompt": "hip-level",
+      "label": "hip-level"
+    },
+    {
+      "id": "58a97115",
+      "prompt": "knee-level",
+      "label": "knee-level"
+    },
+    {
+      "id": "fa79d9a4",
+      "prompt": "shoulder-level",
+      "label": "shoulder-level"
+    },
+    {
+      "id": "e4c0e558",
+      "prompt": "aerial view",
+      "label": "aerial view"
+    },
+    {
+      "id": "674b59bd",
+      "prompt": "drone view",
+      "label": "drone view"
     }
   ]
 }

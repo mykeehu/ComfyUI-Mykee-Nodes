@@ -7,44 +7,9 @@
   "scope": "subject",
   "items": [
     {
-      "id": "790f2f3a",
-      "prompt": "straight hair",
-      "label": "straight hair"
-    },
-    {
-      "id": "752d0ad5",
-      "prompt": "wavy hair",
-      "label": "wavy hair"
-    },
-    {
-      "id": "ac90cf55",
-      "prompt": "curly hair",
-      "label": "curly hair"
-    },
-    {
       "id": "34f72752",
       "prompt": "coily hair",
       "label": "coily hair"
-    },
-    {
-      "id": "6d512e59",
-      "prompt": "ponytail",
-      "label": "ponytail"
-    },
-    {
-      "id": "978a4df1",
-      "prompt": "high bun",
-      "label": "high bun"
-    },
-    {
-      "id": "aecce884",
-      "prompt": "messy bun",
-      "label": "messy bun"
-    },
-    {
-      "id": "11814949",
-      "prompt": "braided hair",
-      "label": "braided hair"
     },
     {
       "id": "96cdb270",
@@ -52,14 +17,480 @@
       "label": "side part"
     },
     {
-      "id": "1daa3679",
+      "id": "b10b1b72",
+      "prompt": "cropped hair",
+      "label": "cropped hair"
+    },
+    {
+      "id": "37fdfbc8",
+      "prompt": "crew cut",
+      "label": "crew cut"
+    },
+    {
+      "id": "d39ee04e",
+      "prompt": "pixie cut",
+      "label": "pixie cut"
+    },
+    {
+      "id": "23f5fbf8",
+      "prompt": "bob cut",
+      "label": "bob cut"
+    },
+    {
+      "id": "c6f2fa7b",
+      "prompt": "lob cut",
+      "label": "lob cut"
+    },
+    {
+      "id": "bd2c9a51",
+      "prompt": "long bob",
+      "label": "long bob"
+    },
+    {
+      "id": "5a96077f",
+      "prompt": "asymmetrical bob",
+      "label": "asymmetrical bob"
+    },
+    {
+      "id": "025620da",
+      "prompt": "angled bob",
+      "label": "angled bob"
+    },
+    {
+      "id": "18e25c13",
+      "prompt": "inverted bob",
+      "label": "inverted bob"
+    },
+    {
+      "id": "fd5e5563",
+      "prompt": "blunt bob",
+      "label": "blunt bob"
+    },
+    {
+      "id": "88ae0dc1",
+      "prompt": "textured bob",
+      "label": "textured bob"
+    },
+    {
+      "id": "0d0bb597",
+      "prompt": "shag cut",
+      "label": "shag cut"
+    },
+    {
+      "id": "3f62dd90",
+      "prompt": "wolf cut",
+      "label": "wolf cut"
+    },
+    {
+      "id": "30f0e847",
+      "prompt": "mullet",
+      "label": "mullet"
+    },
+    {
+      "id": "15b0783d",
+      "prompt": "undercut",
+      "label": "undercut"
+    },
+    {
+      "id": "eaff1717",
+      "prompt": "side-shaved hair",
+      "label": "side-shaved hair"
+    },
+    {
+      "id": "8a0fbe98",
+      "prompt": "mohawk",
+      "label": "mohawk"
+    },
+    {
+      "id": "543e366c",
+      "prompt": "faux hawk",
+      "label": "faux hawk"
+    },
+    {
+      "id": "a403c2ee",
+      "prompt": "fade haircut",
+      "label": "fade haircut"
+    },
+    {
+      "id": "2e01f4bc",
+      "prompt": "taper fade",
+      "label": "taper fade"
+    },
+    {
+      "id": "179ce251",
+      "prompt": "skin fade",
+      "label": "skin fade"
+    },
+    {
+      "id": "52881107",
+      "prompt": "pompadour",
+      "label": "pompadour"
+    },
+    {
+      "id": "43cc3dcc",
+      "prompt": "quiff",
+      "label": "quiff"
+    },
+    {
+      "id": "7856747a",
+      "prompt": "slicked-back hair",
+      "label": "slicked-back hair"
+    },
+    {
+      "id": "411eb81d",
+      "prompt": "side-parted hair",
+      "label": "side-parted hair"
+    },
+    {
+      "id": "b7c11d08",
+      "prompt": "middle-parted hair",
+      "label": "middle-parted hair"
+    },
+    {
+      "id": "5c5f5c89",
+      "prompt": "center-parted hair",
+      "label": "center-parted hair"
+    },
+    {
+      "id": "671c9aff",
+      "prompt": "messy hair",
+      "label": "messy hair"
+    },
+    {
+      "id": "21e78756",
+      "prompt": "tousled hair",
+      "label": "tousled hair"
+    },
+    {
+      "id": "a4310e10",
+      "prompt": "bedhead hair",
+      "label": "bedhead hair"
+    },
+    {
+      "id": "17686922",
+      "prompt": "windswept hair",
+      "label": "windswept hair"
+    },
+    {
+      "id": "e2d63b3c",
+      "prompt": "spiky hair",
+      "label": "spiky hair"
+    },
+    {
+      "id": "92f2bd38",
+      "prompt": "straight hair",
+      "label": "straight hair"
+    },
+    {
+      "id": "a42edf24",
+      "prompt": "pin-straight hair",
+      "label": "pin-straight hair"
+    },
+    {
+      "id": "430d2169",
+      "prompt": "sleek hair",
+      "label": "sleek hair"
+    },
+    {
+      "id": "c1dd49ad",
+      "prompt": "silky hair",
+      "label": "silky hair"
+    },
+    {
+      "id": "20ef7632",
+      "prompt": "wavy hair",
+      "label": "wavy hair"
+    },
+    {
+      "id": "cd72a4ae",
+      "prompt": "beach waves",
+      "label": "beach waves"
+    },
+    {
+      "id": "b00f515b",
+      "prompt": "loose waves",
+      "label": "loose waves"
+    },
+    {
+      "id": "d9b54620",
+      "prompt": "soft waves",
+      "label": "soft waves"
+    },
+    {
+      "id": "0041513b",
+      "prompt": "curly hair",
+      "label": "curly hair"
+    },
+    {
+      "id": "999a3285",
+      "prompt": "tight curls",
+      "label": "tight curls"
+    },
+    {
+      "id": "564287ae",
+      "prompt": "ringlets",
+      "label": "ringlets"
+    },
+    {
+      "id": "b48dfe87",
+      "prompt": "kinky hair",
+      "label": "kinky hair"
+    },
+    {
+      "id": "4de17948",
+      "prompt": "afro",
+      "label": "afro"
+    },
+    {
+      "id": "c52ec2af",
+      "prompt": "frizz hair",
+      "label": "frizz hair"
+    },
+    {
+      "id": "ebf04c67",
+      "prompt": "voluminous hair",
+      "label": "voluminous hair"
+    },
+    {
+      "id": "ea5ebb05",
+      "prompt": "layered hair",
+      "label": "layered hair"
+    },
+    {
+      "id": "752e3217",
+      "prompt": "feathered hair",
+      "label": "feathered hair"
+    },
+    {
+      "id": "ae10dd2d",
+      "prompt": "choppy layers",
+      "label": "choppy layers"
+    },
+    {
+      "id": "eccc395d",
       "prompt": "bangs",
       "label": "bangs"
     },
     {
-      "id": "6018f111",
-      "prompt": "slicked back hair",
-      "label": "slicked back hair"
+      "id": "18682ff8",
+      "prompt": "fringe",
+      "label": "fringe"
+    },
+    {
+      "id": "8e99dbf4",
+      "prompt": "blunt bangs",
+      "label": "blunt bangs"
+    },
+    {
+      "id": "fe88fba7",
+      "prompt": "wispy bangs",
+      "label": "wispy bangs"
+    },
+    {
+      "id": "6428230c",
+      "prompt": "side-swept bangs",
+      "label": "side-swept bangs"
+    },
+    {
+      "id": "a5e6df27",
+      "prompt": "curtain bangs",
+      "label": "curtain bangs"
+    },
+    {
+      "id": "488fb458",
+      "prompt": "baby bangs",
+      "label": "baby bangs"
+    },
+    {
+      "id": "e72685e7",
+      "prompt": "ponytail",
+      "label": "ponytail"
+    },
+    {
+      "id": "df50a742",
+      "prompt": "high ponytail",
+      "label": "high ponytail"
+    },
+    {
+      "id": "ebdc6ea2",
+      "prompt": "low ponytail",
+      "label": "low ponytail"
+    },
+    {
+      "id": "0639536d",
+      "prompt": "side ponytail",
+      "label": "side ponytail"
+    },
+    {
+      "id": "aa2dd728",
+      "prompt": "messy ponytail",
+      "label": "messy ponytail"
+    },
+    {
+      "id": "bdd610e3",
+      "prompt": "sleek ponytail",
+      "label": "sleek ponytail"
+    },
+    {
+      "id": "a939924b",
+      "prompt": "pigtails",
+      "label": "pigtails"
+    },
+    {
+      "id": "df72bae6",
+      "prompt": "twin tails",
+      "label": "twin tails"
+    },
+    {
+      "id": "028760c8",
+      "prompt": "high pigtails",
+      "label": "high pigtails"
+    },
+    {
+      "id": "53a144e8",
+      "prompt": "low pigtails",
+      "label": "low pigtails"
+    },
+    {
+      "id": "9920eb89",
+      "prompt": "bun",
+      "label": "bun"
+    },
+    {
+      "id": "9d02a275",
+      "prompt": "messy bun",
+      "label": "messy bun"
+    },
+    {
+      "id": "913dcd60",
+      "prompt": "top knot",
+      "label": "top knot"
+    },
+    {
+      "id": "625af49f",
+      "prompt": "high bun",
+      "label": "high bun"
+    },
+    {
+      "id": "9df54e54",
+      "prompt": "low bun",
+      "label": "low bun"
+    },
+    {
+      "id": "46ac6fcb",
+      "prompt": "chignon",
+      "label": "chignon"
+    },
+    {
+      "id": "513c0061",
+      "prompt": "space buns",
+      "label": "space buns"
+    },
+    {
+      "id": "ac3921f2",
+      "prompt": "double buns",
+      "label": "double buns"
+    },
+    {
+      "id": "6b39e006",
+      "prompt": "half-up half-down",
+      "label": "half-up half-down"
+    },
+    {
+      "id": "0cbf79af",
+      "prompt": "braid",
+      "label": "braid"
+    },
+    {
+      "id": "c20ac3fd",
+      "prompt": "braids",
+      "label": "braids"
+    },
+    {
+      "id": "9d1ffe96",
+      "prompt": "braided hair",
+      "label": "braided hair"
+    },
+    {
+      "id": "969fabfe",
+      "prompt": "single braid",
+      "label": "single braid"
+    },
+    {
+      "id": "d440efb3",
+      "prompt": "twin braids",
+      "label": "twin braids"
+    },
+    {
+      "id": "64cd7149",
+      "prompt": "french braid",
+      "label": "french braid"
+    },
+    {
+      "id": "77bb824d",
+      "prompt": "dutch braid",
+      "label": "dutch braid"
+    },
+    {
+      "id": "16f27c27",
+      "prompt": "fishtail braid",
+      "label": "fishtail braid"
+    },
+    {
+      "id": "30a6fe5d",
+      "prompt": "box braids",
+      "label": "box braids"
+    },
+    {
+      "id": "6be76545",
+      "prompt": "cornrows",
+      "label": "cornrows"
+    },
+    {
+      "id": "97107e44",
+      "prompt": "dreadlocks",
+      "label": "dreadlocks"
+    },
+    {
+      "id": "ab6d2880",
+      "prompt": "locs",
+      "label": "locs"
+    },
+    {
+      "id": "d8806796",
+      "prompt": "twists",
+      "label": "twists"
+    },
+    {
+      "id": "5e6ec08c",
+      "prompt": "bantu knots",
+      "label": "bantu knots"
+    },
+    {
+      "id": "a628999c",
+      "prompt": "updo",
+      "label": "updo"
+    },
+    {
+      "id": "9c28f87d",
+      "prompt": "elegant updo",
+      "label": "elegant updo"
+    },
+    {
+      "id": "f7850f26",
+      "prompt": "pinned-up hair",
+      "label": "pinned-up hair"
+    },
+    {
+      "id": "6992d019",
+      "prompt": "wet hair",
+      "label": "wet hair"
+    },
+    {
+      "id": "a4bc28b4",
+      "prompt": "damp hair",
+      "label": "damp hair"
     }
-  ]
+  ],
+  "traits": []
 }

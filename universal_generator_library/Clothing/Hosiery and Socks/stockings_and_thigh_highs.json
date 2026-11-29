@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "label": "Stockings and Thigh-Highs",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials"
+  ],
+  "items": [
+    {
+      "id": "c9c9cf9b",
+      "prompt": "stockings",
+      "label": "stockings"
+    },
+    {
+      "id": "1c120764",
+      "prompt": "thigh-highs",
+      "label": "thigh-highs"
+    },
+    {
+      "id": "6542e39d",
+      "prompt": "thigh-high stockings",
+      "label": "thigh-high stockings"
+    },
+    {
+      "id": "faf9b7d6",
+      "prompt": "sheer stockings",
+      "label": "sheer stockings"
+    },
+    {
+      "id": "77271266",
+      "prompt": "opaque thigh-highs",
+      "label": "opaque thigh-highs"
+    },
+    {
+      "id": "5425e8e7",
+      "prompt": "lace-top stockings",
+      "label": "lace-top stockings"
+    },
+    {
+      "id": "70f371e8",
+      "prompt": "stay-up stockings",
+      "label": "stay-up stockings"
+    },
+    {
+      "id": "3bf35f05",
+      "prompt": "silicone-top stockings",
+      "label": "silicone-top stockings"
+    },
+    {
+      "id": "69098f18",
+      "prompt": "garter stockings",
+      "label": "garter stockings"
+    },
+    {
+      "id": "c39baa59",
+      "prompt": "seamed stockings",
+      "label": "seamed stockings"
+    },
+    {
+      "id": "21fe7e17",
+      "prompt": "fishnet stockings",
+      "label": "fishnet stockings"
+    },
+    {
+      "id": "ee2db73b",
+      "prompt": "knit thigh-highs",
+      "label": "knit thigh-highs"
+    },
+    {
+      "id": "333f7e40",
+      "prompt": "striped thigh-highs",
+      "label": "striped thigh-highs"
+    },
+    {
+      "id": "b93e8fc5",
+      "prompt": "over-the-knee socks",
+      "label": "over-the-knee socks"
+    },
+    {
+      "id": "f64af9ed",
+      "prompt": "otk socks",
+      "label": "otk socks"
+    }
+  ]
+}

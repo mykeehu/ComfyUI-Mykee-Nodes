@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "label": "Formal, Business and Evening",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "81649ee1",
+      "prompt": "formal outfit",
+      "label": "formal outfit"
+    },
+    {
+      "id": "6b094026",
+      "prompt": "business casual",
+      "label": "business casual"
+    },
+    {
+      "id": "a18d014e",
+      "prompt": "corporate attire",
+      "label": "corporate attire"
+    },
+    {
+      "id": "1ef0e6be",
+      "prompt": "office wear",
+      "label": "office wear"
+    },
+    {
+      "id": "5f70a128",
+      "prompt": "smart casual",
+      "label": "smart casual"
+    },
+    {
+      "id": "ea7ae6bb",
+      "prompt": "evening wear",
+      "label": "evening wear"
+    },
+    {
+      "id": "fb4baad5",
+      "prompt": "cocktail attire",
+      "label": "cocktail attire"
+    },
+    {
+      "id": "6d19737c",
+      "prompt": "black tie outfit",
+      "label": "black tie outfit"
+    },
+    {
+      "id": "92bb678d",
+      "prompt": "red carpet look",
+      "label": "red carpet look"
+    },
+    {
+      "id": "ae6241cb",
+      "prompt": "gala outfit",
+      "label": "gala outfit"
+    },
+    {
+      "id": "abd5e36f",
+      "prompt": "suit and tie",
+      "label": "suit and tie"
+    },
+    {
+      "id": "4635ece8",
+      "prompt": "tailored suit",
+      "label": "tailored suit"
+    },
+    {
+      "id": "e93fbd26",
+      "prompt": "evening gown",
+      "label": "evening gown"
+    },
+    {
+      "id": "520b5183",
+      "prompt": "ballgown",
+      "label": "ballgown"
+    }
+  ],
+  "traits": []
+}

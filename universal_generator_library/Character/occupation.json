@@ -1,0 +1,539 @@
+{
+  "version": 1,
+  "label": "Occupation",
+  "type": "single",
+  "max": 0,
+  "order": 102,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "91b39bfe",
+      "prompt": "student",
+      "label": "student"
+    },
+    {
+      "id": "732fbe43",
+      "prompt": "teacher",
+      "label": "teacher"
+    },
+    {
+      "id": "f532d296",
+      "prompt": "nurse",
+      "label": "nurse"
+    },
+    {
+      "id": "12751454",
+      "prompt": "doctor",
+      "label": "doctor"
+    },
+    {
+      "id": "02922c47",
+      "prompt": "office worker",
+      "label": "office worker"
+    },
+    {
+      "id": "599158a5",
+      "prompt": "artist",
+      "label": "artist"
+    },
+    {
+      "id": "071ffbc2",
+      "prompt": "musician",
+      "label": "musician"
+    },
+    {
+      "id": "eab15123",
+      "prompt": "writer",
+      "label": "writer"
+    },
+    {
+      "id": "b28b10d4",
+      "prompt": "bartender",
+      "label": "bartender"
+    },
+    {
+      "id": "859d35cf",
+      "prompt": "chef",
+      "label": "chef"
+    },
+    {
+      "id": "2f64fb49",
+      "prompt": "police officer",
+      "label": "police officer"
+    },
+    {
+      "id": "b3686c9e",
+      "prompt": "soldier",
+      "label": "soldier"
+    },
+    {
+      "id": "267cdaa2",
+      "prompt": "mercenary",
+      "label": "mercenary"
+    },
+    {
+      "id": "981ff376",
+      "prompt": "noble",
+      "label": "noble"
+    },
+    {
+      "id": "a37e330a",
+      "prompt": "farmer",
+      "label": "farmer"
+    },
+    {
+      "id": "851ed1db",
+      "prompt": "shopkeeper",
+      "label": "shopkeeper"
+    },
+    {
+      "id": "2b90a281",
+      "prompt": "scientist",
+      "label": "scientist"
+    },
+    {
+      "id": "cfc874a5",
+      "prompt": "detective",
+      "label": "detective"
+    },
+    {
+      "id": "b45522f9",
+      "prompt": "surgeon",
+      "label": "surgeon"
+    },
+    {
+      "id": "553cc305",
+      "prompt": "paramedic",
+      "label": "paramedic"
+    },
+    {
+      "id": "03169c0c",
+      "prompt": "dentist",
+      "label": "dentist"
+    },
+    {
+      "id": "4896639a",
+      "prompt": "psychologist",
+      "label": "psychologist"
+    },
+    {
+      "id": "cb38593c",
+      "prompt": "therapist",
+      "label": "therapist"
+    },
+    {
+      "id": "3976091e",
+      "prompt": "chemist",
+      "label": "chemist"
+    },
+    {
+      "id": "9e3dafea",
+      "prompt": "biologist",
+      "label": "biologist"
+    },
+    {
+      "id": "879c4dde",
+      "prompt": "astronomer",
+      "label": "astronomer"
+    },
+    {
+      "id": "ff52e47c",
+      "prompt": "engineer",
+      "label": "engineer"
+    },
+    {
+      "id": "9c38b762",
+      "prompt": "architect",
+      "label": "architect"
+    },
+    {
+      "id": "00f85507",
+      "prompt": "software developer",
+      "label": "software developer"
+    },
+    {
+      "id": "1185967b",
+      "prompt": "hacker",
+      "label": "hacker"
+    },
+    {
+      "id": "0be3e442",
+      "prompt": "mechanic",
+      "label": "mechanic"
+    },
+    {
+      "id": "8b0088c8",
+      "prompt": "electrician",
+      "label": "electrician"
+    },
+    {
+      "id": "fb34f085",
+      "prompt": "carpenter",
+      "label": "carpenter"
+    },
+    {
+      "id": "61951cb9",
+      "prompt": "plumber",
+      "label": "plumber"
+    },
+    {
+      "id": "9357d47f",
+      "prompt": "construction worker",
+      "label": "construction worker"
+    },
+    {
+      "id": "6dafe684",
+      "prompt": "welder",
+      "label": "welder"
+    },
+    {
+      "id": "75e6f7e2",
+      "prompt": "blacksmith",
+      "label": "blacksmith"
+    },
+    {
+      "id": "8211f8e1",
+      "prompt": "gardener",
+      "label": "gardener"
+    },
+    {
+      "id": "aabbb04c",
+      "prompt": "florist",
+      "label": "florist"
+    },
+    {
+      "id": "a0487299",
+      "prompt": "baker",
+      "label": "baker"
+    },
+    {
+      "id": "1aaf0426",
+      "prompt": "barista",
+      "label": "barista"
+    },
+    {
+      "id": "bd81b101",
+      "prompt": "waiter",
+      "label": "waiter"
+    },
+    {
+      "id": "15b4b7a4",
+      "prompt": "sommelier",
+      "label": "sommelier"
+    },
+    {
+      "id": "5935a336",
+      "prompt": "professor",
+      "label": "professor"
+    },
+    {
+      "id": "a7e26136",
+      "prompt": "librarian",
+      "label": "librarian"
+    },
+    {
+      "id": "36735c70",
+      "prompt": "archivist",
+      "label": "archivist"
+    },
+    {
+      "id": "278879c7",
+      "prompt": "researcher",
+      "label": "researcher"
+    },
+    {
+      "id": "b35167fe",
+      "prompt": "lawyer",
+      "label": "lawyer"
+    },
+    {
+      "id": "b535668a",
+      "prompt": "judge",
+      "label": "judge"
+    },
+    {
+      "id": "d948e127",
+      "prompt": "private investigator",
+      "label": "private investigator"
+    },
+    {
+      "id": "890a0366",
+      "prompt": "firefighter",
+      "label": "firefighter"
+    },
+    {
+      "id": "a3478497",
+      "prompt": "bodyguard",
+      "label": "bodyguard"
+    },
+    {
+      "id": "fcdd8abf",
+      "prompt": "secret agent",
+      "label": "secret agent"
+    },
+    {
+      "id": "9bfe48ab",
+      "prompt": "spy",
+      "label": "spy"
+    },
+    {
+      "id": "20a3f5dc",
+      "prompt": "pilot",
+      "label": "pilot"
+    },
+    {
+      "id": "60978da1",
+      "prompt": "flight attendant",
+      "label": "flight attendant"
+    },
+    {
+      "id": "b68d2ca4",
+      "prompt": "astronaut",
+      "label": "astronaut"
+    },
+    {
+      "id": "73a33648",
+      "prompt": "sailor",
+      "label": "sailor"
+    },
+    {
+      "id": "bbc81427",
+      "prompt": "captain",
+      "label": "captain"
+    },
+    {
+      "id": "3d6fbec1",
+      "prompt": "train conductor",
+      "label": "train conductor"
+    },
+    {
+      "id": "33b32f94",
+      "prompt": "taxi driver",
+      "label": "taxi driver"
+    },
+    {
+      "id": "d931a8b1",
+      "prompt": "truck driver",
+      "label": "truck driver"
+    },
+    {
+      "id": "945843cf",
+      "prompt": "courier",
+      "label": "courier"
+    },
+    {
+      "id": "bf7e6970",
+      "prompt": "journalist",
+      "label": "journalist"
+    },
+    {
+      "id": "95044459",
+      "prompt": "photographer",
+      "label": "photographer"
+    },
+    {
+      "id": "15e957c9",
+      "prompt": "videographer",
+      "label": "videographer"
+    },
+    {
+      "id": "8c900370",
+      "prompt": "filmmaker",
+      "label": "filmmaker"
+    },
+    {
+      "id": "6dc7bc54",
+      "prompt": "actor",
+      "label": "actor"
+    },
+    {
+      "id": "c9ef8eb3",
+      "prompt": "singer",
+      "label": "singer"
+    },
+    {
+      "id": "a1d844ad",
+      "prompt": "dj",
+      "label": "dj"
+    },
+    {
+      "id": "2b3e0272",
+      "prompt": "dancer",
+      "label": "dancer"
+    },
+    {
+      "id": "9e2cf3bf",
+      "prompt": "painter",
+      "label": "painter"
+    },
+    {
+      "id": "4297cc81",
+      "prompt": "sculptor",
+      "label": "sculptor"
+    },
+    {
+      "id": "4e947708",
+      "prompt": "fashion designer",
+      "label": "fashion designer"
+    },
+    {
+      "id": "5f595f13",
+      "prompt": "interior designer",
+      "label": "interior designer"
+    },
+    {
+      "id": "847c7fa9",
+      "prompt": "graphic designer",
+      "label": "graphic designer"
+    },
+    {
+      "id": "56fde16b",
+      "prompt": "author",
+      "label": "author"
+    },
+    {
+      "id": "2d033076",
+      "prompt": "poet",
+      "label": "poet"
+    },
+    {
+      "id": "3a448f22",
+      "prompt": "editor",
+      "label": "editor"
+    },
+    {
+      "id": "27086b6a",
+      "prompt": "model",
+      "label": "model"
+    },
+    {
+      "id": "b34ad021",
+      "prompt": "makeup artist",
+      "label": "makeup artist"
+    },
+    {
+      "id": "e1d2812b",
+      "prompt": "hairstylist",
+      "label": "hairstylist"
+    },
+    {
+      "id": "f07d14a3",
+      "prompt": "tattoo artist",
+      "label": "tattoo artist"
+    },
+    {
+      "id": "7d17651b",
+      "prompt": "personal trainer",
+      "label": "personal trainer"
+    },
+    {
+      "id": "e458d154",
+      "prompt": "yoga instructor",
+      "label": "yoga instructor"
+    },
+    {
+      "id": "eb261b75",
+      "prompt": "athlete",
+      "label": "athlete"
+    },
+    {
+      "id": "eb5a5d7c",
+      "prompt": "boxer",
+      "label": "boxer"
+    },
+    {
+      "id": "4008c055",
+      "prompt": "martial artist",
+      "label": "martial artist"
+    },
+    {
+      "id": "c0b00ebc",
+      "prompt": "ceo",
+      "label": "ceo"
+    },
+    {
+      "id": "35e50c1f",
+      "prompt": "executive",
+      "label": "executive"
+    },
+    {
+      "id": "3e8dbbd5",
+      "prompt": "entrepreneur",
+      "label": "entrepreneur"
+    },
+    {
+      "id": "eec1d749",
+      "prompt": "accountant",
+      "label": "accountant"
+    },
+    {
+      "id": "3a5641d4",
+      "prompt": "banker",
+      "label": "banker"
+    },
+    {
+      "id": "12edfc36",
+      "prompt": "real estate agent",
+      "label": "real estate agent"
+    },
+    {
+      "id": "86448d6a",
+      "prompt": "receptionist",
+      "label": "receptionist"
+    },
+    {
+      "id": "ec2b1422",
+      "prompt": "secretary",
+      "label": "secretary"
+    },
+    {
+      "id": "0bb11b32",
+      "prompt": "cashier",
+      "label": "cashier"
+    },
+    {
+      "id": "a2b586db",
+      "prompt": "tailor",
+      "label": "tailor"
+    },
+    {
+      "id": "dd928097",
+      "prompt": "watchmaker",
+      "label": "watchmaker"
+    },
+    {
+      "id": "3c8dfcad",
+      "prompt": "jeweler",
+      "label": "jeweler"
+    },
+    {
+      "id": "074bcd70",
+      "prompt": "priest",
+      "label": "priest"
+    },
+    {
+      "id": "42860033",
+      "prompt": "monk",
+      "label": "monk"
+    },
+    {
+      "id": "5f3b9701",
+      "prompt": "nun",
+      "label": "nun"
+    },
+    {
+      "id": "7819cca7",
+      "prompt": "fortune teller",
+      "label": "fortune teller"
+    },
+    {
+      "id": "d4f379d5",
+      "prompt": "magician",
+      "label": "magician"
+    }
+  ]
+}

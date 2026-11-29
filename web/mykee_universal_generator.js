@@ -135,6 +135,38 @@ const str = (v, limit) => (typeof v === "string" ? v.replace(/[\u0000-\u0008\u00
 const int = (v, lo, hi, d) => (typeof v === "number" && Number.isFinite(v) ? Math.min(hi, Math.max(lo, Math.trunc(v))) : d);
 const propKey = (category, file) => `${category}\u0001${file}`;
 const catTitle = (path) => path.split("/").join(" › ");
+// Two values are the same when they differ only in case, spacing or trailing
+// punctuation (the Python side uses the same rule).
+const MAX_TEMPLATE = 120;
+const TEMPLATE_MARK = "{value}";
+// A template must hold {value}; anything else means "no template".
+const cleanTemplate = (v) => {
+    const t = str(v, MAX_TEMPLATE).replace(/\s+/g, " ").trim();
+    return t.includes(TEMPLATE_MARK) ? t : "";
+};
+const splitPath = (path) => {
+    const i = path.lastIndexOf("/");
+    return [path.slice(0, i), path.slice(i + 1)];
+};
+const applyTpl = (tpl, value) => (tpl ? tpl.split(TEMPLATE_MARK).join(value) : value);
+// The tree's sort order (name / order) is a per-browser convenience.
+const SORT_KEY = "mykee.ugen.treeSort";
+function loadTreeSort() {
+    try {
+        return localStorage.getItem(SORT_KEY) === "order" ? "order" : "name";
+    } catch {
+        return "name";
+    }
+}
+function saveTreeSort(v) {
+    try {
+        localStorage.setItem(SORT_KEY, v);
+    } catch {
+        /* storage not available - the choice lasts while the window is open */
+    }
+}
+const byName = (a, b) => a.localeCompare(b, undefined, { sensitivity: "base", numeric: true });
+const dedupeKey = (t) => String(t).normalize("NFKC").toLowerCase().replace(/\s+/g, " ").trim().replace(/[ .,;:!]+$/, "");
 
 function validName(name) {
     if (typeof name !== "string" || name !== name.trim() || name.length < 1 || name.length > MAX_NAME) return false;
@@ -143,6 +175,27 @@ function validName(name) {
     const stem = name.split(".")[0].toUpperCase();
     if (/^(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/.test(stem)) return false;
     return name.toLowerCase() !== "_trash";
+}
+
+// Property file names: lower-case ASCII with underscores (the Python side
+// applies the same rule on save). The display name keeps the typed text.
+function slugFileName(name) {
+    let t = String(name ?? "").replace(/['\u2019`]/g, "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+    t = t.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, MAX_NAME).replace(/_+$/g, "");
+    if (!t) return "";
+    return validName(t) ? t : `${t}_list`;
+}
+
+// Asks for a list's display name (any text with a letter or digit).
+function askListName(message, value = "") {
+    const v = window.prompt(message, value);
+    if (v === null) return null;
+    const name = v.replace(/\s+/g, " ").trim().slice(0, MAX_LABEL);
+    if (!slugFileName(name)) {
+        toast("The name needs at least one letter or digit.", "error");
+        return null;
+    }
+    return name;
 }
 
 function askName(message, value = "") {
@@ -160,16 +213,80 @@ function askName(message, value = "") {
 // Recipe state (mirror of clean_recipe() in the Python file)
 // ---------------------------------------------------------------------------
 
+const MAX_TRAITS = 12;
+const MAX_TRAIT_VALUES = 50;
+
+function cleanPath(v) {
+    if (typeof v !== "string" || !v.includes("/") || v.length > 300) return "";
+    const [cat, file] = splitPath(v);
+    const parts = cat.split("/");
+    return parts.length <= MAX_DEPTH && parts.every(validName) && validName(file) ? v : "";
+}
+
+function cleanPaths(v) {
+    const out = [];
+    for (const x of Array.isArray(v) ? v.slice(0, MAX_TRAITS * 2) : []) {
+        const c = cleanPath(x);
+        if (c && !out.includes(c)) out.push(c);
+    }
+    return out.slice(0, MAX_TRAITS);
+}
+
+function cleanValueList(v, limit) {
+    const out = [];
+    for (const x of Array.isArray(v) ? v.slice(0, limit) : []) {
+        if (!x || typeof x !== "object") continue;
+        const prompt = str(x.prompt, MAX_ITEM_TEXT).trim();
+        if (prompt) out.push({ id: typeof x.id === "string" && ID_RE.test(x.id) ? x.id : "", prompt });
+    }
+    return out;
+}
+
+// One trait of a recipe item (mirror of _clean_trait_snapshot in Python).
+function cleanTraitSnap(t) {
+    if (!t || typeof t !== "object") return null;
+    const path = cleanPath(t.path);
+    if (!path) return null;
+    const mode = t.mode === "random" ? "random" : "fixed";
+    const type = t.type === "multi" ? "multi" : "single";
+    let values = mode === "fixed" ? cleanValueList(t.values, MAX_TRAIT_VALUES) : [];
+    const pool = mode === "random" ? cleanValueList(t.pool, MAX_ITEMS) : [];
+    if ((mode === "fixed" && !values.length) || (mode === "random" && !pool.length)) return null;
+    if (type === "single") values = values.slice(0, 1);
+    return {
+        path, label: str(t.label, MAX_LABEL).trim() || splitPath(path)[1], type,
+        max: int(t.max, 0, MAX_TRAIT_VALUES, 0), mode, values, pool,
+    };
+}
+
 function cleanItem(it) {
     if (!it || typeof it !== "object") return null;
     const prompt = str(it.prompt, MAX_ITEM_TEXT).trim();
     if (!prompt) return null;
-    return {
+    const out = {
         id: typeof it.id === "string" && ID_RE.test(it.id) ? it.id : "",
         prompt,
         label: str(it.label, MAX_LABEL).trim() || prompt.slice(0, MAX_LABEL),
     };
+    const traits = (Array.isArray(it.traits) ? it.traits.slice(0, MAX_TRAITS) : []).map(cleanTraitSnap).filter(Boolean);
+    if (traits.length) out.traits = traits;
+    return out;
 }
+
+const joinAnd = (vals) => {
+    const v = vals.filter(Boolean);
+    return v.length <= 1 ? v.join("") : `${v.slice(0, -1).join(", ")} and ${v[v.length - 1]}`;
+};
+
+// The phrase of one picked item: trait words in order, then the item
+// (a random trait shows as "(random color)" until the node runs).
+function composeItem(item, template) {
+    const words = (item.traits || []).map((t) => (t.mode === "random"
+        ? `(random ${t.label.toLowerCase()})` : joinAnd(t.values.map((v) => v.prompt)))).filter(Boolean);
+    return [...words, applyTpl(template, item.prompt)].join(" ");
+}
+
+const hasRandomTraits = (items) => items.some((i) => (i.traits || []).some((t) => t.mode === "random"));
 
 function cleanRecipe(data) {
     const src = data && typeof data === "object" && !Array.isArray(data) ? data : {};
@@ -208,6 +325,7 @@ function cleanRecipe(data) {
             ptype: e.ptype === "single" ? "single" : "multi",
             mode, min: lo, max: hi, items, edited,
             text: edited ? str(e.text, MAX_EDIT_TEXT) : "",
+            template: cleanTemplate(e.template),
         });
     }
     const collapsed = Array.isArray(src.ui?.collapsed)
@@ -290,7 +408,12 @@ function tabName(recipe, tab) {
 }
 
 function entryValuesText(e, picks) {
-    if (e.mode === "fixed") return e.edited ? e.text : e.items.map((i) => i.prompt).join(", ");
+    if (e.mode === "fixed") {
+        if (e.edited) return e.text;
+        const p = picks?.[e.uid];
+        if (hasRandomTraits(e.items) && Array.isArray(p) && p.length) return p.join(", ");
+        return e.items.map((i) => composeItem(i, e.template)).join(", ");
+    }
     const p = picks?.[e.uid];
     return Array.isArray(p) && p.length ? p.join(", ") : "";
 }
@@ -309,7 +432,14 @@ async function loadLibrary(force = false) {
         const properties = new Map();
         for (const p of Array.isArray(raw.properties) ? raw.properties : []) {
             if (!p || typeof p.category !== "string" || typeof p.file !== "string") continue;
-            const items = (Array.isArray(p.items) ? p.items : []).map(cleanItem).filter((i) => i && i.id);
+            const items = (Array.isArray(p.items) ? p.items : []).map((raw) => {
+                const c = cleanItem(raw);
+                if (c) {
+                    delete c.traits;
+                    c.traitsOff = cleanPaths(raw.traits_off);
+                }
+                return c;
+            }).filter((i) => i && i.id);
             properties.set(propKey(p.category, p.file), {
                 category: p.category, file: p.file,
                 label: str(p.label, MAX_LABEL) || p.file,
@@ -317,6 +447,10 @@ async function loadLibrary(force = false) {
                 max: int(p.max, 0, MAX_ITEMS, 0),
                 order: int(p.order, -9999, 9999, 100),
                 scope: SCOPES.includes(p.scope) ? p.scope : "",
+                template: cleanTemplate(p.template),
+                source: typeof p.source === "string" && p.source.length <= 300 ? p.source : "",
+                trait: !!p.trait,
+                traits: cleanPaths(p.traits),
                 items,
             });
         }
@@ -345,87 +479,123 @@ async function loadLibrary(force = false) {
 function injectStyle() {
     if (document.getElementById("mugen-style")) return;
     const css = `
-.mugen{box-sizing:border-box;width:100%;overflow:hidden;font:12px/1.35 Inter,system-ui,sans-serif;color:#ddd;pointer-events:auto}
+/* Colours follow the ComfyUI theme (dark or light) through its CSS
+   variables; the fallbacks are the dark theme. */
+.mugen,.mugen-overlay{
+--mg-bg:var(--comfy-menu-bg,#262626);
+--mg-bg2:var(--comfy-menu-secondary-bg,#1f1f1f);
+--mg-input:var(--comfy-input-bg,#1e1e1e);
+--mg-fg:var(--input-text,#e0e0e0);
+--mg-dim:var(--descrip-text,#9a9a9a);
+--mg-border:var(--border-color,#3c3c3c);
+--mg-hover:rgba(127,127,127,.16);
+--mg-sel:rgba(80,130,210,.28);
+--mg-sel2:rgba(80,130,210,.14);
+--mg-accent:#3a6fb8;
+--mg-accent-hover:#4a80c8;
+--mg-link:#3d86e0;
+--mg-red:#d0574a;
+--mg-green:#3c9a4f;
+--mg-purple:#8a6fd1;
+--mg-teal:#2a9d8f;
+}
+.mugen{box-sizing:border-box;width:100%;overflow:hidden;font:12px/1.35 Inter,system-ui,sans-serif;color:var(--mg-fg);pointer-events:auto}
 .mugen *{box-sizing:border-box}
 .mugen-inner{display:flex;flex-direction:column;gap:6px;padding:2px 2px 0}
-.mugen-btn{cursor:pointer;background:#383838;color:#e0e0e0;border:1px solid #4a4a4a;border-radius:5px;padding:3px 8px;font:inherit;white-space:nowrap}
-.mugen-btn:hover{background:#444}
-.mugen-btn.primary{background:#3a5f99;border-color:#3a5f99;color:#fff;font-weight:600}
-.mugen-btn.primary:hover{background:#4670b0}
-.mugen-btn.danger{background:#4a2a2a;border-color:#6a3a3a;color:#f2b8b0}
-.mugen-btn.ok{background:#3d7a4a;border-color:#3d7a4a;color:#fff;font-weight:600}
-.mugen-btn.icon{background:none;border:none;color:#9a9a9a;padding:1px 4px}
-.mugen-btn.icon:hover{color:#fff;background:#3a3a3a}
-.mugen-btn.link{background:none;border:none;color:#7fb0ff;padding:2px 0}
+.mugen-btn{cursor:pointer;background:var(--mg-input);color:var(--mg-fg);border:1px solid var(--mg-border);border-radius:5px;padding:3px 8px;font:inherit;white-space:nowrap}
+.mugen-btn:hover{background:var(--mg-hover)}
+.mugen-btn.primary{background:var(--mg-accent);border-color:var(--mg-accent);color:#fff;font-weight:600}
+.mugen-btn.primary:hover{background:var(--mg-accent-hover)}
+.mugen-btn.danger{background:rgba(208,87,74,.16);border-color:var(--mg-red);color:var(--mg-red)}
+.mugen-btn.ok{background:var(--mg-green);border-color:var(--mg-green);color:#fff;font-weight:600}
+.mugen-btn.icon{background:none;border:none;color:var(--mg-dim);padding:1px 4px}
+.mugen-btn.icon:hover{color:var(--mg-fg);background:var(--mg-hover)}
+.mugen-btn.link{background:none;border:none;color:var(--mg-link);padding:2px 0}
 .mugen-btn:disabled{opacity:.4;cursor:default}
 .mugen-row{display:flex;gap:6px;align-items:center}
-.mugen-input{flex:1;min-width:0;background:#1e1e1e;border:1px solid #444;border-radius:5px;color:#e0e0e0;padding:4px 7px;font:inherit}
-.mugen-input:focus{outline:none;border-color:#5b8fd9}
-.mugen-results{background:#1c1c1c;border:1px solid #3c3c3c;border-radius:5px;max-height:none}
+.mugen-input{flex:1;min-width:0;background:var(--mg-input);border:1px solid var(--mg-border);border-radius:5px;color:var(--mg-fg);padding:4px 7px;font:inherit}
+.mugen-input:focus{outline:none;border-color:var(--mg-accent)}
+.mugen-results{background:var(--mg-input);border:1px solid var(--mg-border);border-radius:5px;max-height:none}
 .mugen-result{cursor:pointer;padding:4px 8px;display:flex;gap:4px}
-.mugen-result:hover{background:#2a3a55}
-.mugen-dim{color:#9a9a9a}
+.mugen-result:hover{background:var(--mg-sel)}
+.mugen-dim{color:var(--mg-dim)}
 .mugen-head{display:flex;justify-content:space-between;align-items:center;gap:6px}
-.mugen-title{font-weight:600;letter-spacing:.04em;color:#bdbdbd;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.mugen-group{background:#242424;border:1px solid #3a3a3a;border-radius:6px}
-.mugen-group.manual{border-style:dashed;border-color:#3f5a55}
+.mugen-title{font-weight:600;letter-spacing:.04em;color:var(--mg-dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mugen-group{background:var(--mg-bg2);border:1px solid var(--mg-border);border-radius:6px}
+.mugen-group.manual{border-style:dashed;border-color:var(--mg-teal)}
+.mugen-manual-title{color:var(--mg-teal)}
 .mugen-ghead{display:flex;align-items:center;gap:6px;padding:4px 6px;cursor:pointer;user-select:none}
 .mugen-gname{flex:1;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.mugen-gbody{display:flex;flex-direction:column;gap:3px;padding:3px 6px 6px;border-top:1px solid #3a3a3a}
+.mugen-gbody{display:flex;flex-direction:column;gap:3px;padding:3px 6px 6px;border-top:1px solid var(--mg-border)}
 .mugen-line{display:flex;gap:6px;align-items:center;min-height:22px}
-.mugen-plabel{width:92px;flex:none;color:#9a9a9a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mugen-plabel{width:92px;flex:none;color:var(--mg-dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .mugen-val{flex:1;min-width:0;display:flex;gap:5px;align-items:center;flex-wrap:wrap;cursor:text;word-break:break-word}
-.mugen-badge{border-radius:4px;padding:0 5px;font-size:10.5px;white-space:nowrap}
-.mugen-badge.rnd{background:#3b3155;color:#cdb8ff}
-.mugen-badge.edit{background:#4a3b1f;color:#f0c674}
-.mugen-badge.miss{background:#4a2626;color:#f2a69c}
-.mugen-badge.count{background:#333;color:#bbb}
-.mugen-out{background:#1e1e1e;border:1px solid #3a3a3a;border-radius:6px;padding:5px 8px;white-space:pre-wrap;word-break:break-word;user-select:text;cursor:text}
-.mugen-outlabel{font-size:10.5px;color:#9a9a9a;margin-bottom:2px;display:flex;justify-content:space-between}
-.mugen-empty{color:#8a8a8a;padding:6px 2px}
-.mugen-tabs{display:flex;flex-wrap:wrap;gap:3px;border-bottom:1px solid #3a3a3a;padding-bottom:4px}
-.mugen-tab{cursor:pointer;background:#2c2c2c;color:#bdbdbd;border:1px solid #3a3a3a;border-radius:5px 5px 0 0;padding:3px 9px;font:inherit;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.mugen-tab:hover{background:#353535}
-.mugen-tab.on{background:#3a5f99;border-color:#3a5f99;color:#fff;font-weight:600}
-.mugen-tab.add{background:none;border-style:dashed;color:#7fb0ff}
-.mugen-overlay{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;font:13px/1.35 Inter,system-ui,sans-serif;color:#e0e0e0}
-.mugen-dialog{width:min(1200px,94vw);height:min(800px,90vh);background:#262626;border:1px solid #3c3c3c;border-radius:12px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.mugen-badge{border-radius:4px;padding:0 5px;font-size:10.5px;white-space:nowrap;color:var(--mg-fg)}
+.mugen-badge.rnd{background:rgba(138,111,209,.28)}
+.mugen-badge.edit{background:rgba(214,160,40,.3)}
+.mugen-badge.miss{background:rgba(208,87,74,.3)}
+.mugen-badge.count{background:var(--mg-hover)}
+.mugen-out{background:var(--mg-input);border:1px solid var(--mg-border);border-radius:6px;padding:5px 8px;white-space:pre-wrap;word-break:break-word;user-select:text;cursor:text}
+.mugen-outlabel{font-size:10.5px;color:var(--mg-dim);margin-bottom:2px;display:flex;justify-content:space-between}
+.mugen-empty{color:var(--mg-dim);padding:6px 2px}
+.mugen-tabs{display:flex;flex-wrap:wrap;gap:3px;border-bottom:1px solid var(--mg-border);padding-bottom:4px}
+.mugen-tab{cursor:pointer;background:var(--mg-input);color:var(--mg-fg);border:1px solid var(--mg-border);border-radius:5px 5px 0 0;padding:3px 9px;font:inherit;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mugen-tab:hover{background:var(--mg-hover)}
+.mugen-tab.on{background:var(--mg-accent);border-color:var(--mg-accent);color:#fff;font-weight:600}
+.mugen-tab.add{background:none;border-style:dashed;color:var(--mg-link)}
+.mugen-overlay{position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;font:13px/1.35 Inter,system-ui,sans-serif;color:var(--mg-fg)}
+.mugen-dialog{width:min(1200px,94vw);height:min(800px,90vh);background:var(--mg-bg);color:var(--mg-fg);border:1px solid var(--mg-border);border-radius:12px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.45)}
 .mugen-dialog *{box-sizing:border-box}
-.mugen-dhead,.mugen-dfoot{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#1f1f1f}
-.mugen-dhead{border-bottom:1px solid #3a3a3a}
-.mugen-dfoot{border-top:1px solid #3a3a3a;justify-content:space-between}
+.mugen-dhead,.mugen-dfoot{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--mg-bg2)}
+.mugen-dhead{border-bottom:1px solid var(--mg-border)}
+.mugen-dfoot{border-top:1px solid var(--mg-border);justify-content:space-between}
 .mugen-dbody{flex:1;display:flex;min-height:0}
-.mugen-tree{width:260px;flex:none;border-right:1px solid #3a3a3a;display:flex;flex-direction:column;min-height:0}
+.mugen-tree{width:260px;flex:none;border-right:1px solid var(--mg-border);display:flex;flex-direction:column;min-height:0}
 .mugen-treelist{flex:1;overflow:auto;padding:4px 6px}
 .mugen-tnode{display:flex;align-items:center;gap:4px;padding:4px 6px;border-radius:4px;cursor:pointer;user-select:none}
-.mugen-tnode:hover{background:#2e2e2e}
-.mugen-tnode.sel{background:#2f4466}
+.mugen-tnode:hover{background:var(--mg-hover)}
+.mugen-tnode.sel{background:var(--mg-sel)}
 .mugen-tnode .mugen-tname{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .mugen-tnode .mugen-tacts{display:none}
 .mugen-tnode:hover .mugen-tacts{display:flex}
 .mugen-main{flex:1;display:flex;flex-direction:column;min-width:0;min-height:0}
-.mugen-mhead{padding:12px 16px;border-bottom:1px solid #3a3a3a;display:flex;flex-direction:column;gap:8px}
+.mugen-mhead{padding:12px 16px;border-bottom:1px solid var(--mg-border);display:flex;flex-direction:column;gap:8px}
 .mugen-mbody{flex:1;overflow:auto;padding:10px 16px}
 .mugen-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px}
 .mugen-item{display:flex;gap:8px;align-items:center;padding:5px 8px;border-radius:5px;cursor:pointer;user-select:none}
-.mugen-item:hover{background:#2e2e2e}
-.mugen-item.on{background:#2c3a50}
+.mugen-item:hover{background:var(--mg-hover)}
+.mugen-item.on{background:var(--mg-sel)}
 .mugen-item.off{opacity:.5;cursor:default}
-.mugen-check{width:14px;height:14px;flex:none;border:1px solid #777;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff}
-.mugen-item.on .mugen-check{background:#5b8fd9;border-color:#5b8fd9}
-.mugen-seg{display:flex;background:#2e2e2e;border-radius:6px;padding:2px}
-.mugen-seg button{cursor:pointer;background:none;border:0;color:#bdbdbd;border-radius:5px;padding:4px 10px;font:inherit}
-.mugen-seg button.on{background:#3a5f99;color:#fff}
-.mugen-side{width:280px;flex:none;border-left:1px solid #3a3a3a;background:#222;display:flex;flex-direction:column;min-height:0}
+.mugen-titem{grid-column:1/-1;background:var(--mg-sel2);border-radius:6px}
+.mugen-traits{display:flex;flex-wrap:wrap;gap:6px;padding:2px 10px 8px 32px}
+.mugen-chip{cursor:pointer;background:var(--mg-input);border:1px solid var(--mg-border);border-radius:12px;color:var(--mg-fg);padding:2px 9px;font:inherit;font-size:12px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mugen-chip:hover{border-color:var(--mg-link)}
+.mugen-chip.set{border-color:var(--mg-accent);background:var(--mg-sel)}
+.mugen-chip.rnd{border-color:var(--mg-purple);background:rgba(138,111,209,.22)}
+.mugen-chip.open{outline:2px solid var(--mg-link)}
+.mugen-tpanel{margin:0 10px 10px 32px;background:var(--mg-bg);border:1px solid var(--mg-border);border-radius:6px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.mugen-tlist{display:flex;flex-wrap:wrap;gap:4px;max-height:180px;overflow:auto}
+.mugen-check{width:14px;height:14px;flex:none;border:1px solid var(--mg-dim);border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:10px;color:#fff}
+.mugen-item.on .mugen-check{background:var(--mg-accent);border-color:var(--mg-accent)}
+.mugen-seg{display:flex;background:var(--mg-input);border:1px solid var(--mg-border);border-radius:6px;padding:2px}
+.mugen-seg button{cursor:pointer;background:none;border:0;color:var(--mg-fg);border-radius:5px;padding:4px 10px;font:inherit}
+.mugen-seg button.on{background:var(--mg-accent);color:#fff}
+.mugen-side{width:280px;flex:none;border-left:1px solid var(--mg-border);background:var(--mg-bg2);display:flex;flex-direction:column;min-height:0}
 .mugen-sidelist{flex:1;overflow:auto;padding:0 14px 10px;display:flex;flex-direction:column;gap:8px}
-.mugen-add{color:#8fd18f}.mugen-rem{color:#f2a69c}.mugen-chg{color:#cdb8ff}
+.mugen-sidenote{padding:10px 14px;border-top:1px solid var(--mg-border);font-size:12px}
+.mugen-add{color:var(--mg-green)}.mugen-rem{color:var(--mg-red)}.mugen-chg{color:var(--mg-purple)}
 .mugen-field{display:flex;flex-direction:column;gap:3px;min-width:0}
 .mugen-field>.mugen-input,.mugen-field>.mugen-select{width:100%;min-width:0;flex:none}
-.mugen-field>span{font-size:11px;color:#9a9a9a}
-.mugen-select{background:#1e1e1e;border:1px solid #444;border-radius:5px;color:#e0e0e0;padding:4px 6px;font:inherit}
+.mugen-field>span{font-size:11px;color:var(--mg-dim)}
+.mugen-select{background:var(--mg-input);border:1px solid var(--mg-border);border-radius:5px;color:var(--mg-fg);padding:4px 6px;font:inherit}
 .mugen-num{width:70px;flex:none}
 .mugen-erow{display:flex;gap:8px;align-items:center;margin-bottom:4px}
-.mugen-textarea{width:100%;min-height:120px;background:#1e1e1e;border:1px solid #444;border-radius:5px;color:#e0e0e0;padding:6px;font:inherit;resize:vertical}
+.mugen-erow>.mugen-input{min-width:140px}
+.mugen-ewrap{margin-bottom:6px}
+.mugen-ewrap>.mugen-erow{margin-bottom:2px}
+.mugen-tswitch{flex-wrap:wrap;gap:3px;padding:0 0 4px 4px}
+.mugen-tswitch>.mugen-chip{max-width:180px;font-size:11px;padding:1px 8px}
+.mugen-textarea{width:100%;min-height:120px;background:var(--mg-input);border:1px solid var(--mg-border);border-radius:5px;color:var(--mg-fg);padding:6px;font:inherit;resize:vertical}
 `;
     document.head.append(el("style", { id: "mugen-style", text: css }));
 }
@@ -476,11 +646,12 @@ function addItemFromSearch(node, prop, item) {
     }
     const e = findEntry(st, tab, prop.category, prop.file);
     const snap = { id: item.id, prompt: item.prompt, label: item.label };
+    if (e) e.template = prop.template; // follow the library's current template
     if (!e) {
         insertLibEntry(st, {
             uid: newId(new Set(st.entries.map((x) => x.uid))), subject: tab, kind: "lib",
             category: prop.category, property: prop.file, propLabel: prop.label, order: prop.order,
-            ptype: prop.type, mode: "fixed", min: 1, max: 1, items: [snap], edited: false, text: "",
+            ptype: prop.type, mode: "fixed", min: 1, max: 1, items: [snap], edited: false, text: "", template: prop.template,
         });
         if (tab !== st.ui.active) toast(`'${prop.label}' is a scene property - added to the Scene tab.`, "info", 2500);
     } else if (e.mode === "random_all") {
@@ -623,7 +794,7 @@ function buildPanel(node) {
                     results.replaceChildren();
                     results.style.display = "none";
                 },
-            }, [el("span", { className: "mugen-dim", text: `${catTitle(p.category)} › ${p.label} › ` }), el("span", { text: it.prompt })]));
+            }, [el("span", { className: "mugen-dim", text: `${catTitle(p.category)} › ${p.label} › ` }), el("span", { text: applyTpl(p.template, it.prompt) })]));
         }
         results.style.display = "";
     };
@@ -827,7 +998,7 @@ function buildPanel(node) {
                 },
             }, [
                 el("span", { className: "mugen-dim", text: collapsed ? "▸" : "▾" }),
-                el("span", { className: "mugen-gname", text: manual ? "Manual" : catTitle(g.name), style: manual ? "color:#8fd8cb" : "" }),
+                el("span", { className: manual ? "mugen-gname mugen-manual-title" : "mugen-gname", text: manual ? "Manual" : catTitle(g.name) }),
                 collapsed && g.entries.length ? el("span", { className: "mugen-badge count", text: String(g.entries.length) }) : null,
                 g.entries.length ? btn("↺", () => {
                     if (!window.confirm(`Remove every line of '${manual ? "Manual" : catTitle(g.name)}'?`)) return;
@@ -999,6 +1170,44 @@ function tabForKey(key, lib, active) {
     return prop ? targetTab(prop, active) : active;
 }
 
+function traitDraftOfItem(item) {
+    const m = new Map();
+    for (const t of item.traits || []) {
+        m.set(t.path, { mode: t.mode, ids: new Set(t.mode === "fixed" ? t.values.map((v) => v.id).filter(Boolean) : []) });
+    }
+    return m;
+}
+
+// A comparable signature of one item's trait settings in a draft.
+function traitSig(d, id) {
+    const m = d?.traits?.get(id);
+    if (!m) return "";
+    return JSON.stringify([...m].filter(([, v]) => v.mode === "random" || v.ids.size)
+        .map(([p, v]) => [p, v.mode, v.mode === "random" ? [] : [...v.ids].sort()]).sort());
+}
+
+// The recipe snapshot of one picked item with its traits.
+function buildItemSnap(prop, it, tmap, lib) {
+    const snap = { id: it.id, prompt: it.prompt, label: it.label };
+    if (!prop || !tmap) return snap;
+    const traits = [];
+    for (const path of prop.traits || []) {
+        if ((it.traitsOff || []).includes(path)) continue;
+        const set = tmap.get(path);
+        const tl = lib.properties.get(propKey(...splitPath(path)));
+        if (!set || !tl) continue;
+        if (set.mode === "random") {
+            if (tl.items.length) traits.push({ path, label: tl.label, type: tl.type, max: tl.max, mode: "random", values: [], pool: tl.items.map((v) => ({ id: v.id, prompt: v.prompt })) });
+        } else {
+            let values = tl.items.filter((v) => set.ids.has(v.id)).map((v) => ({ id: v.id, prompt: v.prompt }));
+            if (tl.type === "single") values = values.slice(0, 1);
+            if (values.length) traits.push({ path, label: tl.label, type: tl.type, max: tl.max, mode: "fixed", values, pool: [] });
+        }
+    }
+    if (traits.length) snap.traits = traits;
+    return snap;
+}
+
 function draftFromRecipe(recipe, active, lib) {
     const draft = new Map();
     for (const e of recipe.entries) {
@@ -1009,6 +1218,7 @@ function draftFromRecipe(recipe, active, lib) {
             mode: e.mode, min: e.min, max: e.max,
             // random from all uses every value: nothing is "ticked" by hand
             checked: new Set(e.mode === "random_all" ? [] : e.items.map((i) => i.id).filter(Boolean)),
+            traits: new Map(e.items.filter((i) => i.id).map((i) => [i.id, traitDraftOfItem(i)])),
         });
     }
     return draft;
@@ -1050,8 +1260,14 @@ function computeChanges(orig, draft, recipe, lib, active) {
             }
             if (d.mode !== "random_all") {
                 const before = oa && o.mode !== "random_all" ? o.checked : new Set();
-                for (const id of d.checked) if (!before.has(id)) lines.push(["add", textOf(key, id)]);
+                const prop = lib.properties.get(key);
+                const phrase = (id) => {
+                    const it = prop?.items.find((i) => i.id === id);
+                    return it ? composeItem(buildItemSnap(prop, it, d.traits?.get(id), lib), prop.template) : textOf(key, id);
+                };
+                for (const id of d.checked) if (!before.has(id)) lines.push(["add", phrase(id)]);
                 for (const id of before) if (!d.checked.has(id)) lines.push(["rem", textOf(key, id)]);
+                for (const id of d.checked) if (before.has(id) && traitSig(o, id) !== traitSig(d, id)) lines.push(["chg", phrase(id)]);
             }
         }
         if (!lines.length) continue;
@@ -1072,7 +1288,8 @@ function applyDraft(node, orig, draft, lib, active) {
         const o = orig.get(key);
         const d = draft.get(key);
         const same = draftActive(o) === draftActive(d) && (!draftActive(d)
-            || (o.mode === d.mode && o.min === d.min && o.max === d.max && sameSet(o.checked, d.checked)));
+            || (o.mode === d.mode && o.min === d.min && o.max === d.max && sameSet(o.checked, d.checked)
+                && [...d.checked].every((id) => traitSig(o, id) === traitSig(d, id))));
         if (same) continue; // untouched: leave the line exactly as it is
         const [cat, file] = key.split("\u0001");
         const prop = lib.properties.get(key);
@@ -1092,8 +1309,9 @@ function applyDraft(node, orig, draft, lib, active) {
             const order = prop ? prop.items.map((i) => i.id) : [...d.checked];
             items = [];
             for (const id of order) if (d.checked.has(id)) {
-                const it = prop?.items.find((i) => i.id === id) || old.get(id);
-                if (it) items.push({ id: it.id, prompt: it.prompt, label: it.label });
+                const libItem = prop?.items.find((i) => i.id === id);
+                if (libItem) items.push(buildItemSnap(prop, libItem, d.traits?.get(id), lib));
+                else if (old.get(id)) items.push({ ...old.get(id) });
             }
             for (const id of d.checked) if (!order.includes(id) && old.get(id)) items.push({ ...old.get(id) });
         }
@@ -1108,12 +1326,13 @@ function applyDraft(node, orig, draft, lib, active) {
                 entry.propLabel = prop.label;
                 entry.order = prop.order;
                 entry.ptype = prop.type;
+                entry.template = prop.template;
             }
         } else if (prop) {
             insertLibEntry(st, {
                 uid: newId(new Set(st.entries.map((x) => x.uid))), subject: tab, kind: "lib",
                 category: cat, property: file, propLabel: prop.label, order: prop.order,
-                ptype: prop.type, mode: d.mode, min: d.min, max: d.max, items, edited: false, text: "",
+                ptype: prop.type, mode: d.mode, min: d.min, max: d.max, items, edited: false, text: "", template: prop.template,
             });
         }
     }
@@ -1154,7 +1373,8 @@ async function openLibrary(node) {
     let draft = draftFromRecipe(S(node), target, lib);
     const ui = {
         selCat: null, selProp: null, view: "browse", expanded: new Set(), filter: "",
-        edit: null, dirty: false,
+        edit: null, dirty: false, sort: loadTreeSort(),
+        openTrait: null, traitFilter: "", // the trait picker open under a ticked item
     };
     // open the categories that have something picked
     for (const key of orig.keys()) {
@@ -1220,10 +1440,26 @@ async function openLibrary(node) {
     ]));
 
     const treeList = el("div", { className: "mugen-treelist" });
+    const sortSeg = el("div", { className: "mugen-seg", title: "Name: alphabetical · Order: the order the lists go into the prompt" });
+    const renderSortSeg = () => {
+        sortSeg.replaceChildren(...[["name", "Name"], ["order", "Order"]].map(([v, t]) => el("button", {
+            type: "button", className: ui.sort === v ? "on" : "", text: t,
+            onclick: () => {
+                ui.sort = v;
+                saveTreeSort(v);
+                renderSortSeg();
+                renderTree();
+            },
+        })));
+    };
     const tree = el("div", { className: "mugen-tree" }, [
         el("div", { className: "mugen-row", style: "padding:8px" }, [
             btn("+ Category", () => newCategory(), "", "New category (inside the selected top-level category, or at the top)"),
             btn("+ Property", () => newProperty(), "", "New property (list) in the selected category"),
+        ]),
+        el("div", { className: "mugen-row", style: "padding:0 8px 6px" }, [
+            el("span", { className: "mugen-dim", text: "Sort" }),
+            sortSeg,
         ]),
         treeList,
     ]);
@@ -1232,7 +1468,7 @@ async function openLibrary(node) {
     const side = el("div", { className: "mugen-side" }, [
         el("div", { text: "Changes to send", style: "padding:12px 14px 8px;font-weight:600" }),
         sideList,
-        el("div", { className: "mugen-dim", style: "padding:10px 14px;border-top:1px solid #3a3a3a;font-size:12px", text: "Manual lines, untouched lines and lines whose library file is gone stay as they are." }),
+        el("div", { className: "mugen-dim mugen-sidenote", text: "Manual lines, untouched lines and lines whose library file is gone stay as they are." }),
     ]);
     dialog.append(el("div", { className: "mugen-dbody" }, [tree, main, side]));
 
@@ -1261,10 +1497,12 @@ async function openLibrary(node) {
 
     // --- data helpers ------------------------------------------------------
     const propsOf = (cat) => [...lib.properties.values()].filter((p) => p.category === cat)
-        .sort((a, b) => a.order - b.order || a.label.localeCompare(b.label));
-    const childrenOf = (path) => lib.categories.filter((c) => (path === null ? c.depth === 1 : c.depth === path.split("/").length + 1 && c.path.startsWith(path + "/")));
+        .sort((a, b) => (ui.sort === "order" ? a.order - b.order : 0) || byName(a.label, b.label));
+    const childrenOf = (path) => lib.categories
+        .filter((c) => (path === null ? c.depth === 1 : c.depth === path.split("/").length + 1 && c.path.startsWith(path + "/")))
+        .sort((a, b) => byName(a.name, b.name));
     const getDraft = (key, prop) => {
-        if (!draft.has(key)) draft.set(key, { mode: "fixed", min: 1, max: Math.max(1, Math.min(2, prop?.items.length || 1)), checked: new Set() });
+        if (!draft.has(key)) draft.set(key, { mode: "fixed", min: 1, max: Math.max(1, Math.min(2, prop?.items.length || 1)), checked: new Set(), traits: new Map() });
         return draft.get(key);
     };
 
@@ -1423,6 +1661,8 @@ async function openLibrary(node) {
                 el("div", {}, [
                     el("div", { className: "mugen-dim", text: catTitle(prop.category) + (dest !== target ? `  →  goes to ${tabName(S(node), dest)}` : ""), style: "font-size:12px" }),
                     el("div", { style: "font-size:17px;font-weight:600" }, [prop.label, el("span", { className: "mugen-dim", style: "font-size:12px;font-weight:400", text: ` · ${typeText} · ${prop.file}.json` })]),
+                    prop.template || prop.source ? el("div", { className: "mugen-dim", style: "font-size:12px", text:
+                        [prop.template ? `template: ${prop.template}` : "", prop.source ? `values from: ${catTitle(prop.source)}` : ""].filter(Boolean).join("  ·  ") }) : null,
                 ]),
                 btn("Edit property", () => {
                     ui.view = "edit";
@@ -1445,9 +1685,10 @@ async function openLibrary(node) {
         ]));
         const grid = el("div", { className: "mugen-grid" });
         const single = prop.type === "single" && d.mode === "fixed";
+        const withTraits = prop.traits.length > 0 && d.mode !== "random_all";
         for (const it of prop.items) {
             const on = d.mode === "random_all" || d.checked.has(it.id);
-            grid.append(el("div", {
+            const row = el("div", {
                 className: `mugen-item${on ? " on" : ""}${d.mode === "random_all" ? " off" : ""}`,
                 title: it.prompt,
                 onclick: () => {
@@ -1465,13 +1706,122 @@ async function openLibrary(node) {
                 },
             }, [
                 el("span", { className: "mugen-check", text: on ? "✓" : "" }),
-                el("span", { text: it.prompt, style: "flex:1;min-width:0;overflow-wrap:anywhere" }),
+                el("span", {
+                    text: on && withTraits ? composeItem(buildItemSnap(prop, it, d.traits.get(it.id), lib), prop.template) : applyTpl(prop.template, it.prompt),
+                    style: "flex:1;min-width:0;overflow-wrap:anywhere",
+                }),
                 it.label !== it.prompt ? el("span", { className: "mugen-dim", text: it.label }) : null,
-            ]));
+            ]);
+            const traitPaths = prop.traits.filter((path) => !(it.traitsOff || []).includes(path));
+            if (on && withTraits && traitPaths.length) {
+                grid.append(el("div", { className: "mugen-titem" }, [row, ...renderTraitRow(prop, it, d, traitPaths)]));
+            } else {
+                grid.append(row);
+            }
         }
         const body = el("div", { className: "mugen-mbody" }, [grid]);
+        if (prop.traits.length && d.mode === "random_all") {
+            body.prepend(el("div", { className: "mugen-empty", style: "padding:0 0 8px", text: "Traits apply to ticked values - use Fixed or Random from checked to set them." }));
+        } else if (prop.traits.length && !d.checked.size) {
+            body.prepend(el("div", { className: "mugen-empty", style: "padding:0 0 8px", text: "Tick a value to set its traits." }));
+        }
         if (!prop.items.length) body.append(el("div", { className: "mugen-empty", text: "This list is empty - press Edit property to add values." }));
         main.append(body);
+    }
+
+    // --- trait pickers under a ticked item ---------------------------------------
+    function renderTraitRow(prop, it, d, traitPaths) {
+        if (!d.traits.has(it.id)) d.traits.set(it.id, new Map());
+        const tmap = d.traits.get(it.id);
+        const chips = el("div", { className: "mugen-traits" });
+        let panel = null;
+        for (const path of traitPaths) {
+            const tl = lib.properties.get(propKey(...splitPath(path)));
+            if (!tl) continue;
+            const set = tmap.get(path);
+            const openKey = `${it.id}|${path}`;
+            const isOpen = ui.openTrait === openKey;
+            let text = "—";
+            if (set?.mode === "random") text = "random";
+            else if (set?.ids.size) text = joinAnd(tl.items.filter((v) => set.ids.has(v.id)).map((v) => v.label));
+            chips.append(el("button", {
+                type: "button",
+                className: `mugen-chip${set?.mode === "random" ? " rnd" : set?.ids.size ? " set" : ""}${isOpen ? " open" : ""}`,
+                text: `${tl.label}: ${text}`, title: `${tl.label} (${tl.type})`,
+                onclick: (ev) => {
+                    ev.stopPropagation();
+                    ui.openTrait = isOpen ? null : openKey;
+                    ui.traitFilter = "";
+                    renderAll();
+                },
+            }));
+            if (isOpen) panel = renderTraitPanel(tl, path, tmap);
+        }
+        return panel ? [chips, panel] : [chips];
+    }
+
+    function renderTraitPanel(tl, path, tmap) {
+        const set = tmap.get(path) || { mode: "fixed", ids: new Set() };
+        const commit = () => {
+            tmap.set(path, set);
+            renderAll();
+        };
+        const filter = el("input", { className: "mugen-input", type: "text", value: ui.traitFilter, placeholder: `Filter ${tl.label.toLowerCase()}…`, spellcheck: false });
+        const list = el("div", { className: "mugen-tlist" });
+        const fillList = () => {
+            list.replaceChildren();
+            const q = ui.traitFilter.trim().toLowerCase();
+            for (const v of tl.items) {
+                if (q && !`${v.prompt} ${v.label}`.toLowerCase().includes(q)) continue;
+                const onV = set.mode === "fixed" && set.ids.has(v.id);
+                list.append(el("button", {
+                    type: "button", className: `mugen-chip${onV ? " set" : ""}`, text: v.label, title: v.prompt,
+                    onclick: (ev) => {
+                        ev.stopPropagation();
+                        set.mode = "fixed";
+                        if (tl.type === "single") {
+                            set.ids = onV ? new Set() : new Set([v.id]);
+                            ui.openTrait = null; // one value: done
+                        } else if (onV) {
+                            set.ids.delete(v.id);
+                        } else {
+                            if (tl.max > 0 && set.ids.size >= tl.max) {
+                                toast(`'${tl.label}' allows at most ${tl.max} value(s).`, "warn", 2500);
+                                return;
+                            }
+                            set.ids.add(v.id);
+                        }
+                        commit();
+                    },
+                }));
+            }
+            if (!list.childElementCount) list.append(el("span", { className: "mugen-dim", text: "No match." }));
+        };
+        filter.addEventListener("input", () => {
+            ui.traitFilter = filter.value;
+            fillList();
+        });
+        fillList();
+        setTimeout(() => filter.focus(), 0);
+        return el("div", { className: "mugen-tpanel", onclick: (ev) => ev.stopPropagation() }, [
+            el("div", { className: "mugen-row" }, [
+                filter,
+                btn(set.mode === "random" ? "✓ Random" : "Random", () => {
+                    set.mode = set.mode === "random" ? "fixed" : "random";
+                    set.ids = new Set();
+                    ui.openTrait = null;
+                    commit();
+                }, set.mode === "random" ? "primary" : "", `Draw a ${tl.label.toLowerCase()} with the seed on every run`),
+                btn("None", () => {
+                    set.mode = "fixed";
+                    set.ids = new Set();
+                    ui.openTrait = null;
+                    commit();
+                }, "", "Leave this trait out"),
+                btn("Done", () => { ui.openTrait = null; renderAll(); }, "primary"),
+            ]),
+            list,
+        ]);
     }
 
     // --- middle: edit --------------------------------------------------------
@@ -1486,10 +1836,15 @@ async function openLibrary(node) {
         if (!ui.edit) {
             ui.edit = {
                 file: prop.file, category: prop.category, label: prop.label, type: prop.type, max: prop.max, order: prop.order, scope: prop.scope,
-                items: prop.items.map((i) => ({ id: i.id, prompt: i.prompt, label: i.label === i.prompt ? "" : i.label })),
+                template: prop.template, source: prop.source, trait: prop.trait, traits: [...prop.traits],
+                // the lists that take this one as a trait ("Used by")
+                usedBy: new Set([...lib.properties.values()].filter((p) => p.traits.includes(`${prop.category}/${prop.file}`)).map((p) => `${p.category}/${p.file}`)),
+                usedByFilter: "",
+                items: prop.items.map((i) => ({ id: i.id, prompt: i.prompt, label: i.label === i.prompt ? "" : i.label, traitsOff: [...(i.traitsOff || [])] })),
                 paste: false,
             };
         }
+        if (!ui.edit.usedByOrig) ui.edit.usedByOrig = new Set(ui.edit.usedBy);
         const ed = ui.edit;
         const dirty = () => {
             ui.dirty = true;
@@ -1499,7 +1854,13 @@ async function openLibrary(node) {
 
         const field = (label, input) => el("label", { className: "mugen-field" }, [el("span", { text: label }), input]);
         const fileIn = el("input", { className: "mugen-input", type: "text", value: ed.file, spellcheck: false });
-        fileIn.addEventListener("input", () => { ed.file = fileIn.value.trim(); dirty(); });
+        const fileHint = el("span", { className: "mugen-dim", style: "font-size:11px" });
+        const showFileHint = () => {
+            const slug = slugFileName(ed.file);
+            fileHint.textContent = !slug ? "needs a letter or digit" : slug !== ed.file ? `saved as ${slug}.json` : "";
+        };
+        fileIn.addEventListener("input", () => { ed.file = fileIn.value.trim(); dirty(); showFileHint(); });
+        showFileHint();
         const labelIn = el("input", { className: "mugen-input", type: "text", value: ed.label, maxLength: MAX_LABEL });
         labelIn.addEventListener("input", () => { ed.label = labelIn.value; dirty(); });
         const typeSel = el("select", { className: "mugen-select" }, ["single", "multi"].map((t) => el("option", { value: t, text: t, selected: ed.type === t })));
@@ -1512,6 +1873,93 @@ async function openLibrary(node) {
         const scopeSel = el("select", { className: "mugen-select", title: "scene: always the Scene tab · person: always a person tab · any: the active tab" },
             [["", "any"], ["scene", "scene"], ["subject", "person"]].map(([v, t]) => el("option", { value: v, text: t, selected: ed.scope === v })));
         scopeSel.addEventListener("change", () => { ed.scope = scopeSel.value; dirty(); });
+        const tplIn = el("input", { className: "mugen-input", type: "text", value: ed.template, maxLength: MAX_TEMPLATE, placeholder: "{value}", spellcheck: false,
+            title: "Every value is written through this: {value} is replaced with the value (e.g. a colour list with '{value} skirt')" });
+        tplIn.addEventListener("input", () => { ed.template = tplIn.value; dirty(); });
+        const here = `${prop.category}/${prop.file}`;
+        const srcOptions = [...lib.properties.values()]
+            .filter((p) => !p.source && `${p.category}/${p.file}` !== here)
+            .sort((a, b) => (a.category + a.label).localeCompare(b.category + b.label));
+        const srcSel = el("select", { className: "mugen-select", title: "Take the values of another list instead of an own list" }, [
+            el("option", { value: "", text: "- its own values -", selected: !ed.source }),
+            ...srcOptions.map((p) => el("option", { value: `${p.category}/${p.file}`, text: `${catTitle(p.category)} › ${p.label}`, selected: ed.source === `${p.category}/${p.file}` })),
+        ]);
+        srcSel.addEventListener("change", () => { ed.source = srcSel.value; dirty(); showSource(); });
+        // --- traits of this list (an "object" list) ---
+        const traitCb = el("input", { type: "checkbox", checked: !!ed.trait, style: "cursor:pointer" });
+        traitCb.addEventListener("change", () => { ed.trait = traitCb.checked; dirty(); renderUsedBy(); });
+        const traitsBox = el("div", { className: "mugen-field" });
+        // --- "Used by": tick every list that should take this trait ---
+        const usedByBox = el("div", { className: "mugen-field" });
+        const renderUsedBy = () => {
+            if (!ed.trait) {
+                usedByBox.replaceChildren();
+                usedByBox.style.display = "none";
+                return;
+            }
+            usedByBox.style.display = "";
+            const here = `${prop.category}/${prop.file}`;
+            const candidates = [...lib.properties.values()]
+                .filter((p) => !p.trait && `${p.category}/${p.file}` !== here)
+                .sort((a, b) => byName(a.category, b.category) || byName(a.label, b.label));
+            const q = ed.usedByFilter.trim().toLowerCase();
+            const shown = candidates.filter((p) => !q || `${p.category} ${p.label} ${p.file}`.toLowerCase().includes(q));
+            const filterIn = el("input", { className: "mugen-input", type: "text", value: ed.usedByFilter, placeholder: "Filter lists…", spellcheck: false });
+            filterIn.addEventListener("input", () => {
+                ed.usedByFilter = filterIn.value;
+                const pos = filterIn.selectionStart;
+                renderUsedBy();
+                const f = usedByBox.querySelector("input[type=text]");
+                f?.focus();
+                f?.setSelectionRange(pos, pos);
+            });
+            const setAll = (on) => {
+                for (const p of shown) {
+                    const path = `${p.category}/${p.file}`;
+                    if (on) ed.usedBy.add(path);
+                    else ed.usedBy.delete(path);
+                }
+                dirty();
+                renderUsedBy();
+            };
+            const list = el("div", { style: "max-height:200px;overflow:auto;border:1px solid var(--mg-border);border-radius:5px;padding:4px 8px" });
+            let lastCat = null;
+            for (const p of shown) {
+                const path = `${p.category}/${p.file}`;
+                if (p.category !== lastCat) {
+                    lastCat = p.category;
+                    const inCat = shown.filter((x) => x.category === p.category).map((x) => `${x.category}/${x.file}`);
+                    const allOn = inCat.every((x) => ed.usedBy.has(x));
+                    const catCb = el("input", { type: "checkbox", checked: allOn, style: "cursor:pointer" });
+                    catCb.addEventListener("change", () => {
+                        for (const x of inCat) {
+                            if (catCb.checked) ed.usedBy.add(x);
+                            else ed.usedBy.delete(x);
+                        }
+                        dirty();
+                        renderUsedBy();
+                    });
+                    list.append(el("label", { className: "mugen-row", style: "cursor:pointer;font-weight:600;margin-top:4px" }, [catCb, el("span", { text: catTitle(p.category) })]));
+                }
+                const cb = el("input", { type: "checkbox", checked: ed.usedBy.has(path), style: "cursor:pointer" });
+                cb.addEventListener("change", () => {
+                    if (cb.checked) ed.usedBy.add(path);
+                    else ed.usedBy.delete(path);
+                    dirty();
+                    renderUsedBy();
+                });
+                const full = p.traits.length >= MAX_TRAITS && !p.traits.includes(here);
+                list.append(el("label", { className: "mugen-row", style: "cursor:pointer;padding-left:20px", title: full ? `This list already has ${MAX_TRAITS} traits` : path }, [
+                    cb, el("span", { text: p.label }), full ? el("span", { className: "mugen-badge miss", text: "full" }) : null,
+                ]));
+            }
+            if (!shown.length) list.append(el("div", { className: "mugen-dim", text: candidates.length ? "No match." : "No other lists yet." }));
+            usedByBox.replaceChildren(
+                el("span", { text: `Used by (${ed.usedBy.size}) - tick every list that should take this trait` }),
+                el("div", { className: "mugen-row" }, [filterIn, btn("All", () => setAll(true), "", "Tick every list shown"), btn("None", () => setAll(false), "", "Untick every list shown")]),
+                list,
+            );
+        };
         catSel.addEventListener("change", () => { ed.category = catSel.value; dirty(); });
 
         main.append(el("div", { className: "mugen-mhead" }, [
@@ -1530,14 +1978,62 @@ async function openLibrary(node) {
             ]),
             // two rows, so every field (and its drop-down) fits at any window width
             el("div", { style: "display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end" }, [
-                field("File name (.json)", fileIn), field("Display name", labelIn), field("Category", catSel),
+                el("label", { className: "mugen-field" }, [el("span", { text: "File name (.json)" }), fileIn, fileHint]),
+                field("Display name", labelIn), field("Category", catSel),
             ]),
             el("div", { style: "display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end" }, [
                 field("Belongs to", scopeSel), field("Type", typeSel), field("Max (0 = no limit)", maxIn), field("Order", orderIn),
             ]),
+            el("div", { style: "display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end" }, [
+                field("Template (optional, must hold {value})", tplIn), field("Values from (another list)", srcSel),
+            ]),
+            el("label", { className: "mugen-row", style: "cursor:pointer;width:max-content", title: "Other lists can attach this list as a trait (colours, prints, fabrics...)" }, [traitCb, el("span", { text: "Usable as trait" })]),
+            traitsBox,
+            usedByBox,
         ]));
 
+        const renderTraitsBox = () => {
+            const chosen = el("div", { className: "mugen-row", style: "flex-wrap:wrap" });
+            ed.traits.forEach((path, i) => {
+                const tl = lib.properties.get(propKey(...splitPath(path)));
+                const up = btn("◀", () => { [ed.traits[i - 1], ed.traits[i]] = [ed.traits[i], ed.traits[i - 1]]; dirty(); renderTraitsBox(); renderRows(); }, "icon", "Earlier (word order)");
+                const dn = btn("▶", () => { [ed.traits[i + 1], ed.traits[i]] = [ed.traits[i], ed.traits[i + 1]]; dirty(); renderTraitsBox(); renderRows(); }, "icon", "Later (word order)");
+                up.disabled = i === 0;
+                dn.disabled = i === ed.traits.length - 1;
+                chosen.append(el("span", { className: "mugen-chip set", style: "display:inline-flex;align-items:center;gap:2px;cursor:default" }, [
+                    up, el("span", { text: tl ? tl.label : `${catTitle(path)} (missing)` }), dn,
+                    btn("✕", () => { ed.traits.splice(i, 1); dirty(); renderTraitsBox(); renderRows(); }, "icon", "Remove this trait"),
+                ]));
+            });
+            const options = [...lib.properties.values()].filter((p) => p.trait && !p.traits.length
+                && `${p.category}/${p.file}` !== `${prop.category}/${prop.file}` && !ed.traits.includes(`${p.category}/${p.file}`))
+                .sort((a, b) => byName(a.label, b.label));
+            const addSel = el("select", { className: "mugen-select", disabled: ed.traits.length >= MAX_TRAITS || !options.length }, [
+                el("option", { value: "", text: options.length ? "+ add trait…" : "no trait lists (tick 'Usable as trait' on a list)" }),
+                ...options.map((p) => el("option", { value: `${p.category}/${p.file}`, text: `${p.label}  (${catTitle(p.category)})` })),
+            ]);
+            addSel.addEventListener("change", () => {
+                if (!addSel.value) return;
+                ed.traits.push(addSel.value);
+                dirty();
+                renderTraitsBox();
+                renderRows();
+            });
+            traitsBox.replaceChildren(
+                el("span", { text: "Traits (in word order: the traits, then the value - e.g. color, print, fabric, skirt)" }),
+                el("div", { className: "mugen-row", style: "flex-wrap:wrap" }, [chosen, addSel]),
+            );
+        };
+
         const rows = el("div");
+        const sourceNote = el("div", { className: "mugen-empty" });
+        const ownValues = el("div");
+        const showSource = () => {
+            const src = ed.source ? lib.properties.get(propKey(...splitPath(ed.source))) : null;
+            ownValues.style.display = ed.source ? "none" : "";
+            sourceNote.style.display = ed.source ? "" : "none";
+            sourceNote.replaceChildren(ed.source ? `The values come from '${catTitle(ed.source)}'${src ? ` (${src.items.length} values)` : ""} - edit that list to change them. The template still applies.` : "");
+        };
         const renderRows = () => {
             rows.replaceChildren(el("div", { className: "mugen-erow mugen-dim", style: "font-size:11px" }, [
                 el("span", { text: "PROMPT", style: "flex:3" }), el("span", { text: "LABEL (copied from the prompt until you change it)", style: "flex:2" }), el("span", { style: "width:78px" }),
@@ -1551,26 +2047,57 @@ async function openLibrary(node) {
                 const dn = btn("▼", () => { [ed.items[i + 1], ed.items[i]] = [ed.items[i], ed.items[i + 1]]; dirty(); renderRows(); }, "icon", "Move down");
                 up.disabled = i === 0;
                 dn.disabled = i === ed.items.length - 1;
-                rows.append(el("div", { className: "mugen-erow" }, [p, l, up, dn,
-                    btn("✕", () => { ed.items.splice(i, 1); dirty(); renderRows(); }, "icon", "Delete row")]));
+                // per-row trait switches: a trait that does not fit this value is switched off
+                // the trait switches go on their own line under the inputs, so
+                // long trait names never squeeze the prompt/label fields
+                const tsw = ed.traits.length ? el("div", { className: "mugen-row mugen-tswitch" }, ed.traits.map((path) => {
+                    const tl = lib.properties.get(propKey(...splitPath(path)));
+                    const off = it.traitsOff.includes(path);
+                    return el("button", {
+                        type: "button", className: `mugen-chip${off ? "" : " set"}`, text: tl ? tl.label : "?",
+                        title: `${tl ? tl.label : "?"}: ${off ? "off for this value - click to allow it" : "click to switch it off for this value"}`,
+                        style: off ? "text-decoration:line-through;opacity:.6" : "",
+                        onclick: (ev) => {
+                            ev.stopPropagation();
+                            it.traitsOff = off ? it.traitsOff.filter((x) => x !== path) : [...it.traitsOff, path];
+                            dirty();
+                            renderRows();
+                        },
+                    });
+                })) : null;
+                rows.append(el("div", { className: "mugen-ewrap" }, [
+                    el("div", { className: "mugen-erow" }, [p, l, up, dn,
+                        btn("✕", () => { ed.items.splice(i, 1); dirty(); renderRows(); }, "icon", "Delete row")]),
+                    tsw,
+                ]));
             });
         };
         renderRows();
+        renderTraitsBox();
+        renderUsedBy();
 
         const pasteBox = el("textarea", { className: "mugen-textarea", placeholder: "One value per line. Optional: prompt | label" });
         const pasteWrap = el("div", { style: ed.paste ? "margin-top:8px" : "display:none" }, [
             pasteBox,
             el("div", { className: "mugen-row", style: "margin-top:6px" }, [
                 btn("Add these lines", () => {
-                    const have = new Set(ed.items.map((i) => i.prompt.trim().toLowerCase()));
+                    // only values the list does not have yet are added (also
+                    // duplicates inside the pasted text are added once)
+                    const have = new Set(ed.items.map((i) => dedupeKey(i.prompt)));
                     let added = 0;
+                    let skipped = 0;
                     for (const line of pasteBox.value.split(/\r?\n/)) {
                         const [pr, ...rest] = line.split("|");
-                        const prompt = str(pr, MAX_ITEM_TEXT).trim();
-                        if (!prompt || have.has(prompt.toLowerCase()) || ed.items.length >= MAX_ITEMS) continue;
-                        have.add(prompt.toLowerCase());
+                        const prompt = str(pr, MAX_ITEM_TEXT).replace(/\s+/g, " ").trim();
+                        if (!prompt) continue;
+                        if (have.has(dedupeKey(prompt))) {
+                            skipped++;
+                            continue;
+                        }
+                        if (ed.items.length >= MAX_ITEMS) break;
+                        have.add(dedupeKey(prompt));
                         const label = str(rest.join("|"), MAX_LABEL).trim();
-                        ed.items.push({ id: "", prompt, label: label === prompt ? "" : label });
+                        ed.items.push({ id: "", prompt, label: label === prompt ? "" : label, traitsOff: [] });
                         added++;
                     }
                     pasteBox.value = "";
@@ -1578,7 +2105,7 @@ async function openLibrary(node) {
                     pasteWrap.style.display = "none";
                     if (added) dirty();
                     renderRows();
-                    toast(`${added} value(s) added.`, "info", 2000);
+                    toast(`${added} value(s) added${skipped ? `, ${skipped} skipped (already in the list)` : ""}.`, "info", 3000);
                 }, "primary"),
                 btn("Cancel", () => { ed.paste = false; pasteWrap.style.display = "none"; }),
             ]),
@@ -1594,16 +2121,23 @@ async function openLibrary(node) {
             pasteBox.focus();
         };
 
-        main.append(el("div", { className: "mugen-mbody" }, [
+        ownValues.append(
             rows,
             el("div", { className: "mugen-row", style: "margin-top:8px" }, [
-                btn("+ Add row", () => { ed.items.push({ id: "", prompt: "", label: "" }); dirty(); renderRows(); rows.querySelector(".mugen-erow:last-child input")?.focus(); }),
+                btn("+ Add row", () => { ed.items.push({ id: "", prompt: "", label: "", traitsOff: [] }); dirty(); renderRows(); rows.querySelector(".mugen-ewrap:last-child input")?.focus(); }),
                 btn("Paste list", openPaste, "", "Paste many values at once (one per line)"),
+            ]),
+            pasteWrap,
+        );
+        showSource();
+        main.append(el("div", { className: "mugen-mbody" }, [
+            sourceNote,
+            ownValues,
+            el("div", { className: "mugen-row", style: "margin-top:8px" }, [
                 el("span", { style: "flex:1" }),
                 btn("Duplicate", () => duplicateProperty(prop)),
                 btn("Move to trash", () => deleteProperty(prop), "danger"),
             ]),
-            pasteWrap,
         ]));
     }
 
@@ -1611,21 +2145,61 @@ async function openLibrary(node) {
         const prop = lib.properties.get(ui.selProp);
         const ed = ui.edit;
         if (!prop || !ed) return;
-        if (!validName(ed.file)) {
-            toast("Invalid file name: 1-80 characters, no / \\ : * ? \" < > |, no leading or trailing dot.", "error");
+        if (!slugFileName(ed.file)) {
+            toast("The file name needs at least one letter or digit.", "error");
             return;
         }
-        const items = ed.items.filter((i) => i.prompt.trim()).map((i) => ({
-            ...(i.id ? { id: i.id } : {}), prompt: i.prompt.trim(), label: i.label.trim() || i.prompt.trim(),
-        }));
-        const data = { version: 1, label: ed.label.trim() || ed.file, type: ed.type, max: ed.max, order: ed.order, scope: ed.scope, items };
+        // rows typed by hand can repeat a value too: keep the first of each
+        const seen = new Set();
+        let dropped = 0;
+        const items = [];
+        for (const i of ed.items) {
+            const prompt = i.prompt.replace(/\s+/g, " ").trim();
+            if (!prompt) continue;
+            if (seen.has(dedupeKey(prompt))) {
+                dropped++;
+                continue;
+            }
+            seen.add(dedupeKey(prompt));
+            const off = (i.traitsOff || []).filter((x) => ed.traits.includes(x));
+            items.push({ ...(i.id ? { id: i.id } : {}), prompt, label: i.label.trim() || prompt, ...(off.length ? { traits_off: off } : {}) });
+        }
+        if (dropped) toast(`${dropped} duplicate value(s) were left out.`, "info", 3000);
+        const tplRaw = ed.template.replace(/\s+/g, " ").trim();
+        if (tplRaw && !tplRaw.includes(TEMPLATE_MARK)) {
+            toast("The template must contain {value} (or leave it empty).", "error");
+            return;
+        }
+        if (!ed.trait && ed.usedByOrig?.size && !window.confirm(`'${prop.label}' is no longer a trait - remove it from the ${ed.usedByOrig.size} list(s) that use it?`)) return;
+        if (ed.trait && ed.traits.length) {
+            toast("A list cannot be a trait and have traits at the same time - untick 'Usable as trait' or remove its traits.", "error", 6000);
+            return;
+        }
+        const data = {
+            version: 1, label: ed.label.trim() || ed.file, type: ed.type, max: ed.max, order: ed.order, scope: ed.scope,
+            template: tplRaw, source: ed.source, trait: !!ed.trait, traits: ed.traits, items: ed.source ? [] : items,
+        };
         try {
             const res = await postJSON("/mykee/ugen/property/save", {
                 category: ed.category, file: ed.file, data, old_category: prop.category, old_file: prop.file,
             });
-            const newKey = propKey(ed.category, ed.file);
+            // the server stores the file under its lower-case underscore name
+            const savedFile = res.property?.file || slugFileName(ed.file);
+            const newKey = propKey(ed.category, savedFile);
+            const newPath = `${ed.category}/${savedFile}`;
+            const before = ed.usedByOrig || new Set();
+            const changedUse = ed.trait
+                ? before.size !== ed.usedBy.size || [...ed.usedBy].some((x) => !before.has(x))
+                : before.size > 0;
+            if (changedUse) {
+                // no longer a trait: it is taken off every list that used it
+                const r = await postJSON("/mykee/ugen/trait/assign", { path: newPath, targets: ed.trait ? [...ed.usedBy] : [] });
+                const msg = `Trait: added to ${r.added || 0}, removed from ${r.removed || 0} list(s).`;
+                toast(r.skipped?.length ? `${msg} Skipped (already ${MAX_TRAITS} traits): ${r.skipped.slice(0, 5).join(", ")}` : msg,
+                    r.skipped?.length ? "warn" : "info", 5000);
+            }
             if (newKey !== ui.selProp) {
-                renameRecipeRefs(node, prop.category, prop.file, ed.category, ed.file);
+                renameRecipeRefs(node, prop.category, prop.file, ed.category, savedFile);
                 for (const m of [orig, draft]) if (m.has(ui.selProp)) {
                     m.set(newKey, m.get(ui.selProp));
                     m.delete(ui.selProp);
@@ -1714,11 +2288,29 @@ async function openLibrary(node) {
             toast("Select a category on the left first.", "info");
             return;
         }
-        const name = askName(`New property (list) in '${catTitle(ui.selCat)}' - file name:`);
+        const name = askListName(`New property (list) in '${catTitle(ui.selCat)}' - name:`);
         if (!name) return;
+        const file = slugFileName(name);
+        // a list with this name exists already: open it, so new values are
+        // added to it (duplicates skipped) instead of failing
+        const existing = [...lib.properties.values()].find((p) => p.category === ui.selCat && (p.file === file || slugFileName(p.file) === file));
+        if (existing) {
+            ui.expanded.add(ui.selCat);
+            ui.selProp = propKey(existing.category, existing.file);
+            ui.view = "edit";
+            ui.edit = null;
+            ui.dirty = false;
+            renderAll();
+            if (ui.edit) {
+                ui.edit.paste = true;
+                renderAll();
+            }
+            toast(`'${existing.file}' already exists - it is open now; pasted values are added without duplicates.`, "info", 5000);
+            return;
+        }
         try {
             const res = await postJSON("/mykee/ugen/property/save", {
-                category: ui.selCat, file: name, data: { version: 1, label: name, type: "multi", max: 0, order: 100, scope: "", items: [] },
+                category: ui.selCat, file, data: { version: 1, label: name, type: "multi", max: 0, order: 100, scope: "", items: [] },
             });
             ui.expanded.add(ui.selCat);
             ui.selProp = propKey(res.property.category, res.property.file);
@@ -1732,12 +2324,14 @@ async function openLibrary(node) {
 
     async function duplicateProperty(prop) {
         if (!guardEditor()) return;
-        const name = askName("File name of the copy:", `${prop.file} copy`.slice(0, MAX_NAME));
+        const name = askListName("Name of the copy:", `${prop.label} copy`.slice(0, MAX_LABEL));
         if (!name) return;
         try {
             const res = await postJSON("/mykee/ugen/property/save", {
-                category: prop.category, file: name,
-                data: { version: 1, label: `${prop.label} copy`.slice(0, MAX_LABEL), type: prop.type, max: prop.max, order: prop.order, scope: prop.scope, items: prop.items },
+                category: prop.category, file: slugFileName(name),
+                data: { version: 1, label: name, type: prop.type, max: prop.max, order: prop.order, scope: prop.scope,
+                    template: prop.template, source: prop.source, trait: prop.trait, traits: prop.traits,
+                    items: prop.source ? [] : prop.items.map((i) => ({ id: i.id, prompt: i.prompt, label: i.label, ...(i.traitsOff?.length ? { traits_off: i.traitsOff } : {}) })) },
             });
             ui.dirty = false;
             ui.edit = null;
@@ -1787,12 +2381,16 @@ async function openLibrary(node) {
     }
 
     function renderAll() {
+        const scroll = main.querySelector(".mugen-mbody")?.scrollTop || 0;
         renderTree();
         if (ui.view === "edit") renderEdit();
         else renderBrowse();
         renderSide();
+        const body = main.querySelector(".mugen-mbody");
+        if (body) body.scrollTop = scroll; // ticking or setting a trait keeps the place
     }
 
+    renderSortSeg();
     renderAll();
 }
 
@@ -1909,4 +2507,4 @@ app.registerExtension({
 });
 
 // Exposed for the unit tests only (nothing in ComfyUI reads this).
-export const __testing = { cleanRecipe, normalize, insertLibEntry, computeChanges, applyDraft, draftFromRecipe, validName, propKey, targetTab, SCENE };
+export const __testing = { openLibrary, S, composeItem, buildItemSnap, traitSig, cleanRecipe, normalize, insertLibEntry, computeChanges, applyDraft, draftFromRecipe, validName, propKey, targetTab, SCENE };

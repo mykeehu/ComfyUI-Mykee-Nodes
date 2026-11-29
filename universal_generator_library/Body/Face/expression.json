@@ -1,50 +1,676 @@
 {
   "version": 1,
   "label": "Expression",
-  "type": "single",
+  "type": "multi",
   "max": 0,
   "order": 24,
   "scope": "subject",
   "items": [
-    {
-      "id": "e89e9209",
-      "prompt": "soft smile",
-      "label": "soft smile"
-    },
-    {
-      "id": "0970acf3",
-      "prompt": "wide smile",
-      "label": "wide smile"
-    },
-    {
-      "id": "e99bf506",
-      "prompt": "neutral expression",
-      "label": "neutral expression"
-    },
-    {
-      "id": "804e0daa",
-      "prompt": "serious expression",
-      "label": "serious expression"
-    },
-    {
-      "id": "b8c60474",
-      "prompt": "playful smirk",
-      "label": "playful smirk"
-    },
-    {
-      "id": "8955347c",
-      "prompt": "laughing",
-      "label": "laughing"
-    },
     {
       "id": "c56a3a18",
       "prompt": "pensive look",
       "label": "pensive look"
     },
     {
-      "id": "0c54a57f",
+      "id": "360da797",
+      "prompt": "neutral expression",
+      "label": "neutral expression"
+    },
+    {
+      "id": "21d8663b",
+      "prompt": "blank expression",
+      "label": "blank expression"
+    },
+    {
+      "id": "cc585f5c",
+      "prompt": "stoic expression",
+      "label": "stoic expression"
+    },
+    {
+      "id": "4ceeff05",
+      "prompt": "poker face",
+      "label": "poker face"
+    },
+    {
+      "id": "20a872dd",
+      "prompt": "calm expression",
+      "label": "calm expression"
+    },
+    {
+      "id": "43eb4069",
+      "prompt": "serene expression",
+      "label": "serene expression"
+    },
+    {
+      "id": "bf7ee47e",
+      "prompt": "peaceful expression",
+      "label": "peaceful expression"
+    },
+    {
+      "id": "b9cc56a2",
+      "prompt": "relaxed expression",
+      "label": "relaxed expression"
+    },
+    {
+      "id": "c8f0da8d",
+      "prompt": "content expression",
+      "label": "content expression"
+    },
+    {
+      "id": "dfafe425",
+      "prompt": "happy expression",
+      "label": "happy expression"
+    },
+    {
+      "id": "c098999e",
+      "prompt": "smiling",
+      "label": "smiling"
+    },
+    {
+      "id": "e4b38072",
+      "prompt": "big smile",
+      "label": "big smile"
+    },
+    {
+      "id": "84b22adc",
+      "prompt": "wide smile",
+      "label": "wide smile"
+    },
+    {
+      "id": "86c5393d",
+      "prompt": "warm smile",
+      "label": "warm smile"
+    },
+    {
+      "id": "70504609",
+      "prompt": "soft smile",
+      "label": "soft smile"
+    },
+    {
+      "id": "da27b285",
+      "prompt": "gentle smile",
+      "label": "gentle smile"
+    },
+    {
+      "id": "c4540ea1",
+      "prompt": "sweet smile",
+      "label": "sweet smile"
+    },
+    {
+      "id": "27df5963",
+      "prompt": "genuine smile",
+      "label": "genuine smile"
+    },
+    {
+      "id": "b0a5faae",
+      "prompt": "bright smile",
+      "label": "bright smile"
+    },
+    {
+      "id": "98d26260",
+      "prompt": "tooth smile",
+      "label": "tooth smile"
+    },
+    {
+      "id": "dbe67964",
+      "prompt": "closed-mouth smile",
+      "label": "closed-mouth smile"
+    },
+    {
+      "id": "7be702ae",
+      "prompt": "smirk",
+      "label": "smirk"
+    },
+    {
+      "id": "533e3870",
+      "prompt": "playful smirk",
+      "label": "playful smirk"
+    },
+    {
+      "id": "06b0b7d5",
+      "prompt": "sly smile",
+      "label": "sly smile"
+    },
+    {
+      "id": "1601d693",
+      "prompt": "knowing smile",
+      "label": "knowing smile"
+    },
+    {
+      "id": "5d9a0e76",
+      "prompt": "cocky grin",
+      "label": "cocky grin"
+    },
+    {
+      "id": "1fb45fac",
+      "prompt": "grin",
+      "label": "grin"
+    },
+    {
+      "id": "eccac2b4",
+      "prompt": "wide grin",
+      "label": "wide grin"
+    },
+    {
+      "id": "39b94726",
+      "prompt": "mischievous grin",
+      "label": "mischievous grin"
+    },
+    {
+      "id": "1a459c68",
+      "prompt": "cheeky grin",
+      "label": "cheeky grin"
+    },
+    {
+      "id": "12129eed",
+      "prompt": "laughing",
+      "label": "laughing"
+    },
+    {
+      "id": "e80bee06",
+      "prompt": "hard laugh",
+      "label": "hard laugh"
+    },
+    {
+      "id": "f4fbba1d",
+      "prompt": "giggling",
+      "label": "giggling"
+    },
+    {
+      "id": "0bc36a9c",
+      "prompt": "chuckle",
+      "label": "chuckle"
+    },
+    {
+      "id": "02acd8f9",
+      "prompt": "snicker",
+      "label": "snicker"
+    },
+    {
+      "id": "ff030480",
+      "prompt": "sad expression",
+      "label": "sad expression"
+    },
+    {
+      "id": "9ab80f72",
+      "prompt": "melancholic expression",
+      "label": "melancholic expression"
+    },
+    {
+      "id": "c7bb53f3",
+      "prompt": "sorrowful expression",
+      "label": "sorrowful expression"
+    },
+    {
+      "id": "608e7ef0",
+      "prompt": "gloomy expression",
+      "label": "gloomy expression"
+    },
+    {
+      "id": "e3bd2b41",
+      "prompt": "depressed expression",
+      "label": "depressed expression"
+    },
+    {
+      "id": "5228ebc2",
+      "prompt": "tearful expression",
+      "label": "tearful expression"
+    },
+    {
+      "id": "115a2182",
+      "prompt": "crying",
+      "label": "crying"
+    },
+    {
+      "id": "3bf4b1ed",
+      "prompt": "weeping",
+      "label": "weeping"
+    },
+    {
+      "id": "ba32f0d3",
+      "prompt": "pout",
+      "label": "pout"
+    },
+    {
+      "id": "a99a1f22",
+      "prompt": "pouting",
+      "label": "pouting"
+    },
+    {
+      "id": "24fc8c12",
+      "prompt": "frowning",
+      "label": "frowning"
+    },
+    {
+      "id": "3bd2f53b",
+      "prompt": "scowling",
+      "label": "scowling"
+    },
+    {
+      "id": "c94512ca",
+      "prompt": "glaring",
+      "label": "glaring"
+    },
+    {
+      "id": "19dcb243",
+      "prompt": "angry expression",
+      "label": "angry expression"
+    },
+    {
+      "id": "7fdd6cb3",
+      "prompt": "furious expression",
+      "label": "furious expression"
+    },
+    {
+      "id": "cd6f3623",
+      "prompt": "enraged expression",
+      "label": "enraged expression"
+    },
+    {
+      "id": "772fdf5e",
+      "prompt": "annoyed expression",
+      "label": "annoyed expression"
+    },
+    {
+      "id": "db518d80",
+      "prompt": "irritated expression",
+      "label": "irritated expression"
+    },
+    {
+      "id": "38d0e6a4",
+      "prompt": "frustrated expression",
+      "label": "frustrated expression"
+    },
+    {
+      "id": "7742f8a7",
+      "prompt": "disgusted expression",
+      "label": "disgusted expression"
+    },
+    {
+      "id": "a9d1154e",
+      "prompt": "repulsed expression",
+      "label": "repulsed expression"
+    },
+    {
+      "id": "4ed0f209",
+      "prompt": "contemptuous expression",
+      "label": "contemptuous expression"
+    },
+    {
+      "id": "4133f5e8",
+      "prompt": "sneering",
+      "label": "sneering"
+    },
+    {
+      "id": "49c4478d",
       "prompt": "surprised expression",
       "label": "surprised expression"
+    },
+    {
+      "id": "0e496c66",
+      "prompt": "shocked expression",
+      "label": "shocked expression"
+    },
+    {
+      "id": "2c5a040f",
+      "prompt": "amazed expression",
+      "label": "amazed expression"
+    },
+    {
+      "id": "002b07cd",
+      "prompt": "astonished expression",
+      "label": "astonished expression"
+    },
+    {
+      "id": "02aba3f3",
+      "prompt": "wide-eyed expression",
+      "label": "wide-eyed expression"
+    },
+    {
+      "id": "f7ce2eb6",
+      "prompt": "gasping",
+      "label": "gasping"
+    },
+    {
+      "id": "f2555ab2",
+      "prompt": "scared expression",
+      "label": "scared expression"
+    },
+    {
+      "id": "b27bb6f5",
+      "prompt": "fearful expression",
+      "label": "fearful expression"
+    },
+    {
+      "id": "a11629ad",
+      "prompt": "terrified expression",
+      "label": "terrified expression"
+    },
+    {
+      "id": "d258ec17",
+      "prompt": "afraid",
+      "label": "afraid"
+    },
+    {
+      "id": "d4e62db4",
+      "prompt": "anxious expression",
+      "label": "anxious expression"
+    },
+    {
+      "id": "5747812f",
+      "prompt": "nervous expression",
+      "label": "nervous expression"
+    },
+    {
+      "id": "9a78de99",
+      "prompt": "worried expression",
+      "label": "worried expression"
+    },
+    {
+      "id": "9d7e2aaa",
+      "prompt": "uneasy expression",
+      "label": "uneasy expression"
+    },
+    {
+      "id": "c5454111",
+      "prompt": "confused expression",
+      "label": "confused expression"
+    },
+    {
+      "id": "150adb6c",
+      "prompt": "puzzled expression",
+      "label": "puzzled expression"
+    },
+    {
+      "id": "4d9ce54e",
+      "prompt": "perplexed expression",
+      "label": "perplexed expression"
+    },
+    {
+      "id": "ea04dc9d",
+      "prompt": "curious expression",
+      "label": "curious expression"
+    },
+    {
+      "id": "ce65334b",
+      "prompt": "inquisitive expression",
+      "label": "inquisitive expression"
+    },
+    {
+      "id": "528f853a",
+      "prompt": "thoughtful expression",
+      "label": "thoughtful expression"
+    },
+    {
+      "id": "db2709d7",
+      "prompt": "pensive expression",
+      "label": "pensive expression"
+    },
+    {
+      "id": "a5a2506b",
+      "prompt": "daydreaming",
+      "label": "daydreaming"
+    },
+    {
+      "id": "97f13000",
+      "prompt": "bored expression",
+      "label": "bored expression"
+    },
+    {
+      "id": "1e510327",
+      "prompt": "indifferent expression",
+      "label": "indifferent expression"
+    },
+    {
+      "id": "5367a439",
+      "prompt": "apathetic expression",
+      "label": "apathetic expression"
+    },
+    {
+      "id": "4a5d1b5b",
+      "prompt": "tired expression",
+      "label": "tired expression"
+    },
+    {
+      "id": "77de6856",
+      "prompt": "exhausted expression",
+      "label": "exhausted expression"
+    },
+    {
+      "id": "a912c20d",
+      "prompt": "sleepy expression",
+      "label": "sleepy expression"
+    },
+    {
+      "id": "987d355f",
+      "prompt": "drowsy expression",
+      "label": "drowsy expression"
+    },
+    {
+      "id": "4dd0f252",
+      "prompt": "yawning",
+      "label": "yawning"
+    },
+    {
+      "id": "bb259f2c",
+      "prompt": "shy expression",
+      "label": "shy expression"
+    },
+    {
+      "id": "3de3954f",
+      "prompt": "bashful expression",
+      "label": "bashful expression"
+    },
+    {
+      "id": "505f6b39",
+      "prompt": "embarrassed expression",
+      "label": "embarrassed expression"
+    },
+    {
+      "id": "d1d7f8c4",
+      "prompt": "blushing",
+      "label": "blushing"
+    },
+    {
+      "id": "7a46b8a6",
+      "prompt": "flustered expression",
+      "label": "flustered expression"
+    },
+    {
+      "id": "7cf27b8f",
+      "prompt": "seductive expression",
+      "label": "seductive expression"
+    },
+    {
+      "id": "d4accca0",
+      "prompt": "sultry expression",
+      "label": "sultry expression"
+    },
+    {
+      "id": "5a535c5a",
+      "prompt": "alluring expression",
+      "label": "alluring expression"
+    },
+    {
+      "id": "59879ae3",
+      "prompt": "flirtatious expression",
+      "label": "flirtatious expression"
+    },
+    {
+      "id": "7ec09b40",
+      "prompt": "winking",
+      "label": "winking"
+    },
+    {
+      "id": "2c2ebd30",
+      "prompt": "biting lip",
+      "label": "biting lip"
+    },
+    {
+      "id": "c9bc4d43",
+      "prompt": "aroused expression",
+      "label": "aroused expression"
+    },
+    {
+      "id": "3ce7f851",
+      "prompt": "ecstatic expression",
+      "label": "ecstatic expression"
+    },
+    {
+      "id": "86ddac0c",
+      "prompt": "pleasured expression",
+      "label": "pleasured expression"
+    },
+    {
+      "id": "a8523320",
+      "prompt": "relieved expression",
+      "label": "relieved expression"
+    },
+    {
+      "id": "89cbda32",
+      "prompt": "proud expression",
+      "label": "proud expression"
+    },
+    {
+      "id": "5f350c7d",
+      "prompt": "confident expression",
+      "label": "confident expression"
+    },
+    {
+      "id": "9308d7f6",
+      "prompt": "smug expression",
+      "label": "smug expression"
+    },
+    {
+      "id": "adc4a613",
+      "prompt": "determined expression",
+      "label": "determined expression"
+    },
+    {
+      "id": "df6b3442",
+      "prompt": "focused expression",
+      "label": "focused expression"
+    },
+    {
+      "id": "7a1101ce",
+      "prompt": "serious expression",
+      "label": "serious expression"
+    },
+    {
+      "id": "02a4184f",
+      "prompt": "expressionless",
+      "label": "expressionless"
+    },
+    {
+      "id": "30930c9d",
+      "prompt": "stern expression",
+      "label": "stern expression"
+    },
+    {
+      "id": "b7a42184",
+      "prompt": "gentle expression",
+      "label": "gentle expression"
+    },
+    {
+      "id": "e0614e79",
+      "prompt": "broad smile",
+      "label": "broad smile"
+    },
+    {
+      "id": "7c9eac1f",
+      "prompt": "sly grin",
+      "label": "sly grin"
+    },
+    {
+      "id": "033963a7",
+      "prompt": "mischievous smile",
+      "label": "mischievous smile"
+    },
+    {
+      "id": "7b53e7d7",
+      "prompt": "flirty expression",
+      "label": "flirty expression"
+    },
+    {
+      "id": "d91b7914",
+      "prompt": "pouting lips",
+      "label": "pouting lips"
+    },
+    {
+      "id": "0bd0eb4c",
+      "prompt": "parted lips",
+      "label": "parted lips"
+    },
+    {
+      "id": "aa893ba6",
+      "prompt": "slightly parted lips",
+      "label": "slightly parted lips"
+    },
+    {
+      "id": "ae3fdfb0",
+      "prompt": "lip bite",
+      "label": "lip bite"
+    },
+    {
+      "id": "e7488cf0",
+      "prompt": "tears streaming down face",
+      "label": "tears streaming down face"
+    },
+    {
+      "id": "af8fadaa",
+      "prompt": "crying expression",
+      "label": "crying expression"
+    },
+    {
+      "id": "d413e77b",
+      "prompt": "frown",
+      "label": "frown"
+    },
+    {
+      "id": "e55e1b27",
+      "prompt": "scowl",
+      "label": "scowl"
+    },
+    {
+      "id": "62f79d8a",
+      "prompt": "glare",
+      "label": "glare"
+    },
+    {
+      "id": "ea8e8446",
+      "prompt": "sneer",
+      "label": "sneer"
+    },
+    {
+      "id": "4e055b52",
+      "prompt": "concentrating",
+      "label": "concentrating"
+    },
+    {
+      "id": "f5ed0df7",
+      "prompt": "yawning expression",
+      "label": "yawning expression"
+    },
+    {
+      "id": "b3fb242e",
+      "prompt": "laughing expression",
+      "label": "laughing expression"
+    },
+    {
+      "id": "b623d6f3",
+      "prompt": "bursting into laughter",
+      "label": "bursting into laughter"
+    },
+    {
+      "id": "7fb5b294",
+      "prompt": "gasp",
+      "label": "gasp"
+    },
+    {
+      "id": "3dd46823",
+      "prompt": "sighing expression",
+      "label": "sighing expression"
     }
-  ]
+  ],
+  "traits": []
 }

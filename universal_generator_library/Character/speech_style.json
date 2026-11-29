@@ -1,0 +1,494 @@
+{
+  "version": 1,
+  "label": "Speech style",
+  "type": "single",
+  "max": 0,
+  "order": 101,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "eeb2cf64",
+      "prompt": "speaks softly",
+      "label": "speaks softly"
+    },
+    {
+      "id": "9287e951",
+      "prompt": "speaks bluntly",
+      "label": "speaks bluntly"
+    },
+    {
+      "id": "e7e087f2",
+      "prompt": "formal and polite",
+      "label": "formal and polite"
+    },
+    {
+      "id": "3a855abc",
+      "prompt": "casual and relaxed",
+      "label": "casual and relaxed"
+    },
+    {
+      "id": "e24fbe06",
+      "prompt": "teasing tone",
+      "label": "teasing tone"
+    },
+    {
+      "id": "60e330b5",
+      "prompt": "few words, terse",
+      "label": "few words, terse"
+    },
+    {
+      "id": "409e802b",
+      "prompt": "talkative",
+      "label": "talkative"
+    },
+    {
+      "id": "8f95ab62",
+      "prompt": "poetic and dramatic",
+      "label": "poetic and dramatic"
+    },
+    {
+      "id": "69bf2d38",
+      "prompt": "uses a lot of slang",
+      "label": "uses a lot of slang"
+    },
+    {
+      "id": "b9565321",
+      "prompt": "chatty",
+      "label": "chatty"
+    },
+    {
+      "id": "573c6b08",
+      "prompt": "loquacious",
+      "label": "loquacious"
+    },
+    {
+      "id": "2544ef72",
+      "prompt": "verbose",
+      "label": "verbose"
+    },
+    {
+      "id": "2ac8841a",
+      "prompt": "garrulous",
+      "label": "garrulous"
+    },
+    {
+      "id": "f20ab91e",
+      "prompt": "quiet",
+      "label": "quiet"
+    },
+    {
+      "id": "f93f9d5b",
+      "prompt": "laconic",
+      "label": "laconic"
+    },
+    {
+      "id": "a1d430ae",
+      "prompt": "taciturn",
+      "label": "taciturn"
+    },
+    {
+      "id": "cd93ad01",
+      "prompt": "soft-spoken",
+      "label": "soft-spoken"
+    },
+    {
+      "id": "ec79dcd8",
+      "prompt": "whispering",
+      "label": "whispering"
+    },
+    {
+      "id": "ed931858",
+      "prompt": "mumbling",
+      "label": "mumbling"
+    },
+    {
+      "id": "75a8e906",
+      "prompt": "loud",
+      "label": "loud"
+    },
+    {
+      "id": "a36e2e3a",
+      "prompt": "boisterous",
+      "label": "boisterous"
+    },
+    {
+      "id": "42bc88fb",
+      "prompt": "booming voice",
+      "label": "booming voice"
+    },
+    {
+      "id": "6971fa8d",
+      "prompt": "eloquent",
+      "label": "eloquent"
+    },
+    {
+      "id": "79b061cf",
+      "prompt": "articulate",
+      "label": "articulate"
+    },
+    {
+      "id": "a6487a33",
+      "prompt": "well-spoken",
+      "label": "well-spoken"
+    },
+    {
+      "id": "640a7509",
+      "prompt": "poetic",
+      "label": "poetic"
+    },
+    {
+      "id": "b1c82ee5",
+      "prompt": "lyrical",
+      "label": "lyrical"
+    },
+    {
+      "id": "e26b119d",
+      "prompt": "dramatic",
+      "label": "dramatic"
+    },
+    {
+      "id": "9a3a4e69",
+      "prompt": "theatrical",
+      "label": "theatrical"
+    },
+    {
+      "id": "c009c094",
+      "prompt": "expressive",
+      "label": "expressive"
+    },
+    {
+      "id": "02d96e12",
+      "prompt": "animated",
+      "label": "animated"
+    },
+    {
+      "id": "10236fca",
+      "prompt": "monotone",
+      "label": "monotone"
+    },
+    {
+      "id": "ec091724",
+      "prompt": "deadpan",
+      "label": "deadpan"
+    },
+    {
+      "id": "54732671",
+      "prompt": "flat tone",
+      "label": "flat tone"
+    },
+    {
+      "id": "4e3a8bdb",
+      "prompt": "blunt",
+      "label": "blunt"
+    },
+    {
+      "id": "708713e2",
+      "prompt": "direct",
+      "label": "direct"
+    },
+    {
+      "id": "03853a8b",
+      "prompt": "straightforward",
+      "label": "straightforward"
+    },
+    {
+      "id": "1f4d7344",
+      "prompt": "outspoken",
+      "label": "outspoken"
+    },
+    {
+      "id": "fca007b9",
+      "prompt": "candid",
+      "label": "candid"
+    },
+    {
+      "id": "b1c7135e",
+      "prompt": "brutally honest",
+      "label": "brutally honest"
+    },
+    {
+      "id": "554206ab",
+      "prompt": "tactless",
+      "label": "tactless"
+    },
+    {
+      "id": "e9d5d11e",
+      "prompt": "diplomatic",
+      "label": "diplomatic"
+    },
+    {
+      "id": "e8a79d63",
+      "prompt": "tactful",
+      "label": "tactful"
+    },
+    {
+      "id": "9f28d540",
+      "prompt": "polite",
+      "label": "polite"
+    },
+    {
+      "id": "1988e8d8",
+      "prompt": "courteous",
+      "label": "courteous"
+    },
+    {
+      "id": "991bcdde",
+      "prompt": "formal",
+      "label": "formal"
+    },
+    {
+      "id": "7ecbf8cd",
+      "prompt": "posh",
+      "label": "posh"
+    },
+    {
+      "id": "038694f9",
+      "prompt": "aristocratic",
+      "label": "aristocratic"
+    },
+    {
+      "id": "80ac29b9",
+      "prompt": "casual",
+      "label": "casual"
+    },
+    {
+      "id": "7ec7ee9b",
+      "prompt": "informal",
+      "label": "informal"
+    },
+    {
+      "id": "8ae05b89",
+      "prompt": "slang-heavy",
+      "label": "slang-heavy"
+    },
+    {
+      "id": "39e40b17",
+      "prompt": "colloquial",
+      "label": "colloquial"
+    },
+    {
+      "id": "a0e35930",
+      "prompt": "vulgar",
+      "label": "vulgar"
+    },
+    {
+      "id": "4abec3a9",
+      "prompt": "profane",
+      "label": "profane"
+    },
+    {
+      "id": "02ed9a41",
+      "prompt": "crude",
+      "label": "crude"
+    },
+    {
+      "id": "487db76a",
+      "prompt": "witty banter",
+      "label": "witty banter"
+    },
+    {
+      "id": "f8bde58c",
+      "prompt": "snarky",
+      "label": "snarky"
+    },
+    {
+      "id": "bbb67bfc",
+      "prompt": "sarcastic tone",
+      "label": "sarcastic tone"
+    },
+    {
+      "id": "6d6903dc",
+      "prompt": "dry humor",
+      "label": "dry humor"
+    },
+    {
+      "id": "ca569c4b",
+      "prompt": "condescending",
+      "label": "condescending"
+    },
+    {
+      "id": "126fa9b7",
+      "prompt": "patronizing",
+      "label": "patronizing"
+    },
+    {
+      "id": "75ec535d",
+      "prompt": "pedantic",
+      "label": "pedantic"
+    },
+    {
+      "id": "bae000b9",
+      "prompt": "lecturing",
+      "label": "lecturing"
+    },
+    {
+      "id": "835fb849",
+      "prompt": "authoritative",
+      "label": "authoritative"
+    },
+    {
+      "id": "d19128ae",
+      "prompt": "commanding",
+      "label": "commanding"
+    },
+    {
+      "id": "2628a5ac",
+      "prompt": "assertive",
+      "label": "assertive"
+    },
+    {
+      "id": "d85d2329",
+      "prompt": "persuasive",
+      "label": "persuasive"
+    },
+    {
+      "id": "fd1e4c5d",
+      "prompt": "manipulative speech",
+      "label": "manipulative speech"
+    },
+    {
+      "id": "8c075744",
+      "prompt": "flirtatious tone",
+      "label": "flirtatious tone"
+    },
+    {
+      "id": "cacc7293",
+      "prompt": "seductive voice",
+      "label": "seductive voice"
+    },
+    {
+      "id": "c0245227",
+      "prompt": "sultry voice",
+      "label": "sultry voice"
+    },
+    {
+      "id": "f0e43644",
+      "prompt": "purring",
+      "label": "purring"
+    },
+    {
+      "id": "fb1cd73a",
+      "prompt": "playful banter",
+      "label": "playful banter"
+    },
+    {
+      "id": "8f7d6015",
+      "prompt": "childish",
+      "label": "childish"
+    },
+    {
+      "id": "6dd613ff",
+      "prompt": "whiny",
+      "label": "whiny"
+    },
+    {
+      "id": "2b2b8ded",
+      "prompt": "complaining",
+      "label": "complaining"
+    },
+    {
+      "id": "c0e0cf41",
+      "prompt": "nagging",
+      "label": "nagging"
+    },
+    {
+      "id": "df40a5da",
+      "prompt": "hesitant",
+      "label": "hesitant"
+    },
+    {
+      "id": "2b17be59",
+      "prompt": "stuttering",
+      "label": "stuttering"
+    },
+    {
+      "id": "230fd3b4",
+      "prompt": "stammering",
+      "label": "stammering"
+    },
+    {
+      "id": "308e6349",
+      "prompt": "halting",
+      "label": "halting"
+    },
+    {
+      "id": "ccb50759",
+      "prompt": "nervous speech",
+      "label": "nervous speech"
+    },
+    {
+      "id": "d1b15722",
+      "prompt": "fast-talker",
+      "label": "fast-talker"
+    },
+    {
+      "id": "94515c62",
+      "prompt": "rapid-fire speech",
+      "label": "rapid-fire speech"
+    },
+    {
+      "id": "8faba5ae",
+      "prompt": "slow-paced",
+      "label": "slow-paced"
+    },
+    {
+      "id": "3967bc47",
+      "prompt": "drawling",
+      "label": "drawling"
+    },
+    {
+      "id": "895c31eb",
+      "prompt": "deliberate",
+      "label": "deliberate"
+    },
+    {
+      "id": "9aee0091",
+      "prompt": "measured",
+      "label": "measured"
+    },
+    {
+      "id": "6f5f91a1",
+      "prompt": "riddles",
+      "label": "riddles"
+    },
+    {
+      "id": "068adeac",
+      "prompt": "cryptic",
+      "label": "cryptic"
+    },
+    {
+      "id": "2cdf44e9",
+      "prompt": "vague",
+      "label": "vague"
+    },
+    {
+      "id": "6c6823a5",
+      "prompt": "evasive",
+      "label": "evasive"
+    },
+    {
+      "id": "8cff4ea9",
+      "prompt": "secretive",
+      "label": "secretive"
+    },
+    {
+      "id": "b9815847",
+      "prompt": "gossipy",
+      "label": "gossipy"
+    },
+    {
+      "id": "847fa258",
+      "prompt": "storyteller",
+      "label": "storyteller"
+    },
+    {
+      "id": "14da1508",
+      "prompt": "anecdotal",
+      "label": "anecdotal"
+    }
+  ]
+}

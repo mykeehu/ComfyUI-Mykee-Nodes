@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "label": "Bags, Belts and Other Accessories",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/metals_and_hard_materials",
+    "Colors/Materials and Textures/gems_pearls_and_minerals"
+  ],
+  "items": [
+    {
+      "id": "5f345bef",
+      "prompt": "bag",
+      "label": "bag"
+    },
+    {
+      "id": "6d2563c8",
+      "prompt": "handbag",
+      "label": "handbag"
+    },
+    {
+      "id": "32dfdf90",
+      "prompt": "tote bag",
+      "label": "tote bag"
+    },
+    {
+      "id": "0e30adba",
+      "prompt": "shoulder bag",
+      "label": "shoulder bag"
+    },
+    {
+      "id": "ac4333a2",
+      "prompt": "crossbody bag",
+      "label": "crossbody bag"
+    },
+    {
+      "id": "57aecdda",
+      "prompt": "clutch bag",
+      "label": "clutch bag"
+    },
+    {
+      "id": "1c3bb57b",
+      "prompt": "backpack",
+      "label": "backpack"
+    },
+    {
+      "id": "4d322ed1",
+      "prompt": "mini backpack",
+      "label": "mini backpack"
+    },
+    {
+      "id": "c86f18b0",
+      "prompt": "messenger bag",
+      "label": "messenger bag"
+    },
+    {
+      "id": "ecc3f63d",
+      "prompt": "satchel bag",
+      "label": "satchel bag"
+    },
+    {
+      "id": "dc41cd0f",
+      "prompt": "duffel bag",
+      "label": "duffel bag"
+    },
+    {
+      "id": "0a72071f",
+      "prompt": "fanny pack",
+      "label": "fanny pack"
+    },
+    {
+      "id": "129a3fd6",
+      "prompt": "belt",
+      "label": "belt"
+    },
+    {
+      "id": "3775fdf7",
+      "prompt": "leather belt",
+      "label": "leather belt"
+    },
+    {
+      "id": "938ef93c",
+      "prompt": "corset belt",
+      "label": "corset belt"
+    },
+    {
+      "id": "2113f4ed",
+      "prompt": "chain belt",
+      "label": "chain belt"
+    },
+    {
+      "id": "63737aee",
+      "prompt": "suspenders",
+      "label": "suspenders"
+    },
+    {
+      "id": "7666fa9c",
+      "prompt": "gloves",
+      "label": "gloves"
+    },
+    {
+      "id": "36956d21",
+      "prompt": "leather gloves",
+      "label": "leather gloves"
+    },
+    {
+      "id": "e8d48bb1",
+      "prompt": "opera gloves",
+      "label": "opera gloves"
+    },
+    {
+      "id": "5db7e82e",
+      "prompt": "fingerless gloves",
+      "label": "fingerless gloves"
+    },
+    {
+      "id": "a15beb9a",
+      "prompt": "mittens",
+      "label": "mittens"
+    },
+    {
+      "id": "0b5b4bd3",
+      "prompt": "umbrella",
+      "label": "umbrella"
+    },
+    {
+      "id": "cb8a77fa",
+      "prompt": "parasol",
+      "label": "parasol"
+    },
+    {
+      "id": "3d384566",
+      "prompt": "cane",
+      "label": "cane"
+    },
+    {
+      "id": "3dd670b1",
+      "prompt": "walking stick",
+      "label": "walking stick"
+    },
+    {
+      "id": "55518749",
+      "prompt": "fan",
+      "label": "fan"
+    },
+    {
+      "id": "92109202",
+      "prompt": "folding fan",
+      "label": "folding fan"
+    }
+  ]
+}

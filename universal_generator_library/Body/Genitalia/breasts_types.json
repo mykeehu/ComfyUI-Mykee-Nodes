@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "label": "Breasts Types",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "de27492e",
+      "prompt": "round breasts",
+      "label": "round breasts"
+    },
+    {
+      "id": "8ce5c3fc",
+      "prompt": "teardrop breasts",
+      "label": "teardrop breasts"
+    },
+    {
+      "id": "89bd61d0",
+      "prompt": "bell-shaped breasts",
+      "label": "bell-shaped breasts"
+    },
+    {
+      "id": "24860d9f",
+      "prompt": "slender breasts",
+      "label": "slender breasts"
+    },
+    {
+      "id": "12810d24",
+      "prompt": "athletic breasts",
+      "label": "athletic breasts"
+    },
+    {
+      "id": "85dd578d",
+      "prompt": "east-west breasts",
+      "label": "east-west breasts"
+    },
+    {
+      "id": "9bc1e8d6",
+      "prompt": "side-set breasts",
+      "label": "side-set breasts"
+    },
+    {
+      "id": "f34207be",
+      "prompt": "close-set breasts",
+      "label": "close-set breasts"
+    },
+    {
+      "id": "bb6d0903",
+      "prompt": "asymmetric breasts",
+      "label": "asymmetric breasts"
+    },
+    {
+      "id": "7c0731c9",
+      "prompt": "relaxed breasts",
+      "label": "relaxed breasts"
+    },
+    {
+      "id": "6715136b",
+      "prompt": "conical breasts",
+      "label": "conical breasts"
+    },
+    {
+      "id": "12c56505",
+      "prompt": "perky breasts",
+      "label": "perky breasts"
+    },
+    {
+      "id": "8cd33a18",
+      "prompt": "firm breasts",
+      "label": "firm breasts"
+    },
+    {
+      "id": "d3c5a1fc",
+      "prompt": "heavy breasts",
+      "label": "heavy breasts"
+    },
+    {
+      "id": "2cce103d",
+      "prompt": "full breasts",
+      "label": "full breasts"
+    },
+    {
+      "id": "00038c39",
+      "prompt": "pendulous breasts",
+      "label": "pendulous breasts"
+    },
+    {
+      "id": "166d2537",
+      "prompt": "sagging breasts",
+      "label": "sagging breasts"
+    },
+    {
+      "id": "a31a2790",
+      "prompt": "wide-set breasts",
+      "label": "wide-set breasts"
+    },
+    {
+      "id": "7f3ea7b5",
+      "prompt": "high-set breasts",
+      "label": "high-set breasts"
+    },
+    {
+      "id": "e0428370",
+      "prompt": "low-set breasts",
+      "label": "low-set breasts"
+    }
+  ],
+  "traits": []
+}

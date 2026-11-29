@@ -5,6 +5,10 @@
   "max": 2,
   "order": 91,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "9054ce0d",
@@ -45,6 +49,326 @@
       "id": "b78da166",
       "prompt": "dreamy",
       "label": "dreamy"
+    },
+    {
+      "id": "de3af83d",
+      "prompt": "serene",
+      "label": "serene"
+    },
+    {
+      "id": "c37fc7ad",
+      "prompt": "tranquil",
+      "label": "tranquil"
+    },
+    {
+      "id": "c3699e24",
+      "prompt": "peaceful",
+      "label": "peaceful"
+    },
+    {
+      "id": "d3d186b0",
+      "prompt": "calm",
+      "label": "calm"
+    },
+    {
+      "id": "b2dcf729",
+      "prompt": "cozy",
+      "label": "cozy"
+    },
+    {
+      "id": "fe4b6f59",
+      "prompt": "intimate",
+      "label": "intimate"
+    },
+    {
+      "id": "f5f6198c",
+      "prompt": "warm",
+      "label": "warm"
+    },
+    {
+      "id": "ca8b2b75",
+      "prompt": "welcoming",
+      "label": "welcoming"
+    },
+    {
+      "id": "e07d16d1",
+      "prompt": "sensual",
+      "label": "sensual"
+    },
+    {
+      "id": "b9f2408e",
+      "prompt": "seductive",
+      "label": "seductive"
+    },
+    {
+      "id": "c916f942",
+      "prompt": "passionate",
+      "label": "passionate"
+    },
+    {
+      "id": "59e3b217",
+      "prompt": "ethereal",
+      "label": "ethereal"
+    },
+    {
+      "id": "75f8377f",
+      "prompt": "whimsical",
+      "label": "whimsical"
+    },
+    {
+      "id": "14f6e2b9",
+      "prompt": "nostalgic",
+      "label": "nostalgic"
+    },
+    {
+      "id": "4c7fe335",
+      "prompt": "wistful",
+      "label": "wistful"
+    },
+    {
+      "id": "bff477a3",
+      "prompt": "somber",
+      "label": "somber"
+    },
+    {
+      "id": "7a3d0204",
+      "prompt": "solemn",
+      "label": "solemn"
+    },
+    {
+      "id": "ba74f093",
+      "prompt": "lonely",
+      "label": "lonely"
+    },
+    {
+      "id": "5f65723e",
+      "prompt": "isolated",
+      "label": "isolated"
+    },
+    {
+      "id": "cf4f292a",
+      "prompt": "gloomy",
+      "label": "gloomy"
+    },
+    {
+      "id": "cf6a78a9",
+      "prompt": "bleak",
+      "label": "bleak"
+    },
+    {
+      "id": "d9867d02",
+      "prompt": "brooding",
+      "label": "brooding"
+    },
+    {
+      "id": "2152212d",
+      "prompt": "moody",
+      "label": "moody"
+    },
+    {
+      "id": "8c856d1d",
+      "prompt": "enigmatic",
+      "label": "enigmatic"
+    },
+    {
+      "id": "de5ba263",
+      "prompt": "suspenseful",
+      "label": "suspenseful"
+    },
+    {
+      "id": "799172ea",
+      "prompt": "tense",
+      "label": "tense"
+    },
+    {
+      "id": "cd36ac4d",
+      "prompt": "eerie",
+      "label": "eerie"
+    },
+    {
+      "id": "ba5c0161",
+      "prompt": "creepy",
+      "label": "creepy"
+    },
+    {
+      "id": "fa51bca9",
+      "prompt": "unsettling",
+      "label": "unsettling"
+    },
+    {
+      "id": "34e4d133",
+      "prompt": "ominous",
+      "label": "ominous"
+    },
+    {
+      "id": "ce2eb0bc",
+      "prompt": "foreboding",
+      "label": "foreboding"
+    },
+    {
+      "id": "1ee34806",
+      "prompt": "haunting",
+      "label": "haunting"
+    },
+    {
+      "id": "b7dce570",
+      "prompt": "gothic",
+      "label": "gothic"
+    },
+    {
+      "id": "2fe74689",
+      "prompt": "dark",
+      "label": "dark"
+    },
+    {
+      "id": "b4f513b0",
+      "prompt": "gritty",
+      "label": "gritty"
+    },
+    {
+      "id": "3686bb91",
+      "prompt": "raw",
+      "label": "raw"
+    },
+    {
+      "id": "4e07c259",
+      "prompt": "edgy",
+      "label": "edgy"
+    },
+    {
+      "id": "69e4a00e",
+      "prompt": "rebellious",
+      "label": "rebellious"
+    },
+    {
+      "id": "86420c2c",
+      "prompt": "chaotic",
+      "label": "chaotic"
+    },
+    {
+      "id": "d74514ff",
+      "prompt": "dynamic",
+      "label": "dynamic"
+    },
+    {
+      "id": "3a3b4dd2",
+      "prompt": "vibrant",
+      "label": "vibrant"
+    },
+    {
+      "id": "9f22f40c",
+      "prompt": "lively",
+      "label": "lively"
+    },
+    {
+      "id": "f8df71e7",
+      "prompt": "playful",
+      "label": "playful"
+    },
+    {
+      "id": "8c3e08a7",
+      "prompt": "cheerful",
+      "label": "cheerful"
+    },
+    {
+      "id": "81ecf54d",
+      "prompt": "joyful",
+      "label": "joyful"
+    },
+    {
+      "id": "33c0c76f",
+      "prompt": "euphoric",
+      "label": "euphoric"
+    },
+    {
+      "id": "1fa78980",
+      "prompt": "triumphant",
+      "label": "triumphant"
+    },
+    {
+      "id": "37e05343",
+      "prompt": "epic",
+      "label": "epic"
+    },
+    {
+      "id": "f5dac12b",
+      "prompt": "majestic",
+      "label": "majestic"
+    },
+    {
+      "id": "78805486",
+      "prompt": "awe-inspiring",
+      "label": "awe-inspiring"
+    },
+    {
+      "id": "f4e13d0d",
+      "prompt": "dramatic",
+      "label": "dramatic"
+    },
+    {
+      "id": "2bdb2700",
+      "prompt": "cinematic",
+      "label": "cinematic"
+    },
+    {
+      "id": "46d0da2b",
+      "prompt": "surreal",
+      "label": "surreal"
+    },
+    {
+      "id": "17d94bd2",
+      "prompt": "psychedelic",
+      "label": "psychedelic"
+    },
+    {
+      "id": "5ee2a1be",
+      "prompt": "futuristic",
+      "label": "futuristic"
+    },
+    {
+      "id": "635dd577",
+      "prompt": "dystopian",
+      "label": "dystopian"
+    },
+    {
+      "id": "2ce0cf17",
+      "prompt": "post-apocalyptic",
+      "label": "post-apocalyptic"
+    },
+    {
+      "id": "b0834d99",
+      "prompt": "luxurious",
+      "label": "luxurious"
+    },
+    {
+      "id": "537ca6e7",
+      "prompt": "opulent",
+      "label": "opulent"
+    },
+    {
+      "id": "44e44453",
+      "prompt": "elegant",
+      "label": "elegant"
+    },
+    {
+      "id": "62e85883",
+      "prompt": "sophisticated",
+      "label": "sophisticated"
+    },
+    {
+      "id": "c0a7a869",
+      "prompt": "minimalist",
+      "label": "minimalist"
+    },
+    {
+      "id": "eecc20aa",
+      "prompt": "clinical",
+      "label": "clinical"
+    },
+    {
+      "id": "95b92b64",
+      "prompt": "sterile",
+      "label": "sterile"
     }
   ]
 }

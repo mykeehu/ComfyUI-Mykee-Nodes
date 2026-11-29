@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "label": "Hand and foot types",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "c9f2cc9c",
+      "prompt": "slender hands",
+      "label": "slender hands"
+    },
+    {
+      "id": "e6e4d2f9",
+      "prompt": "delicate hands",
+      "label": "delicate hands"
+    },
+    {
+      "id": "d564a1e7",
+      "prompt": "large hands",
+      "label": "large hands"
+    },
+    {
+      "id": "5bb481c0",
+      "prompt": "small hands",
+      "label": "small hands"
+    },
+    {
+      "id": "ceb34e4f",
+      "prompt": "soft hands",
+      "label": "soft hands"
+    },
+    {
+      "id": "8d06279a",
+      "prompt": "rough hands",
+      "label": "rough hands"
+    },
+    {
+      "id": "c2ef968d",
+      "prompt": "calloused hands",
+      "label": "calloused hands"
+    },
+    {
+      "id": "7e611ea1",
+      "prompt": "veiny hands",
+      "label": "veiny hands"
+    },
+    {
+      "id": "83a4ce75",
+      "prompt": "long fingers",
+      "label": "long fingers"
+    },
+    {
+      "id": "7857bbb6",
+      "prompt": "short fingers",
+      "label": "short fingers"
+    },
+    {
+      "id": "8549f6b4",
+      "prompt": "slender fingers",
+      "label": "slender fingers"
+    },
+    {
+      "id": "10809de5",
+      "prompt": "delicate fingers",
+      "label": "delicate fingers"
+    },
+    {
+      "id": "f2e4f916",
+      "prompt": "thick fingers",
+      "label": "thick fingers"
+    },
+    {
+      "id": "c195eea0",
+      "prompt": "chubby fingers",
+      "label": "chubby fingers"
+    },
+    {
+      "id": "e967c8e1",
+      "prompt": "small feet",
+      "label": "small feet"
+    },
+    {
+      "id": "4eb96f9b",
+      "prompt": "large feet",
+      "label": "large feet"
+    },
+    {
+      "id": "93d7b574",
+      "prompt": "narrow feet",
+      "label": "narrow feet"
+    },
+    {
+      "id": "1c4952b6",
+      "prompt": "wide feet",
+      "label": "wide feet"
+    },
+    {
+      "id": "b652fb46",
+      "prompt": "slender feet",
+      "label": "slender feet"
+    },
+    {
+      "id": "971a90cc",
+      "prompt": "arched feet",
+      "label": "arched feet"
+    },
+    {
+      "id": "9f413edd",
+      "prompt": "high arches",
+      "label": "high arches"
+    },
+    {
+      "id": "51aea2a5",
+      "prompt": "flat feet",
+      "label": "flat feet"
+    },
+    {
+      "id": "9e990939",
+      "prompt": "dainty feet",
+      "label": "dainty feet"
+    }
+  ],
+  "traits": []
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "label": "Flats and Casual Shoes",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Colors/Materials and Textures/fabrics_and_textiles"
+  ],
+  "items": [
+    {
+      "id": "3a92136c",
+      "prompt": "flats",
+      "label": "flats"
+    },
+    {
+      "id": "7e37049a",
+      "prompt": "ballet flats",
+      "label": "ballet flats"
+    },
+    {
+      "id": "cc3594b8",
+      "prompt": "pointed-toe flats",
+      "label": "pointed-toe flats"
+    },
+    {
+      "id": "1d9835e9",
+      "prompt": "round-toe flats",
+      "label": "round-toe flats"
+    },
+    {
+      "id": "3558459a",
+      "prompt": "square-toe flats",
+      "label": "square-toe flats"
+    },
+    {
+      "id": "0f3a6b46",
+      "prompt": "slingback flats",
+      "label": "slingback flats"
+    },
+    {
+      "id": "ff9f3b8c",
+      "prompt": "mary jane flats",
+      "label": "mary jane flats"
+    },
+    {
+      "id": "c4c44f3f",
+      "prompt": "espadrilles",
+      "label": "espadrilles"
+    },
+    {
+      "id": "26b068f0",
+      "prompt": "wedges espadrilles",
+      "label": "wedges espadrilles"
+    },
+    {
+      "id": "a01d7eac",
+      "prompt": "canvas flats",
+      "label": "canvas flats"
+    },
+    {
+      "id": "202c564c",
+      "prompt": "slip-on shoes",
+      "label": "slip-on shoes"
+    },
+    {
+      "id": "4538c1b6",
+      "prompt": "creepers",
+      "label": "creepers"
+    },
+    {
+      "id": "24d51429",
+      "prompt": "platform shoes",
+      "label": "platform shoes"
+    },
+    {
+      "id": "30abdf54",
+      "prompt": "jelly shoes",
+      "label": "jelly shoes"
+    }
+  ]
+}

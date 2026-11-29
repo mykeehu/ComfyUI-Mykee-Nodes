@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "label": "Makeup and Cosmetics",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors"
+  ],
+  "items": [
+    {
+      "id": "42395452",
+      "prompt": "natural makeup",
+      "label": "natural makeup"
+    },
+    {
+      "id": "02b6ff3b",
+      "prompt": "no-makeup makeup",
+      "label": "no-makeup makeup"
+    },
+    {
+      "id": "2ac4f7f6",
+      "prompt": "dewy makeup",
+      "label": "dewy makeup"
+    },
+    {
+      "id": "47415cda",
+      "prompt": "matte makeup",
+      "label": "matte makeup"
+    },
+    {
+      "id": "6733130a",
+      "prompt": "glowy makeup",
+      "label": "glowy makeup"
+    },
+    {
+      "id": "f05c49cb",
+      "prompt": "glass skin finish",
+      "label": "glass skin finish"
+    },
+    {
+      "id": "c44d1c72",
+      "prompt": "full coverage makeup",
+      "label": "full coverage makeup"
+    },
+    {
+      "id": "a6e8f5b5",
+      "prompt": "light coverage makeup",
+      "label": "light coverage makeup"
+    },
+    {
+      "id": "45706d09",
+      "prompt": "sheer makeup",
+      "label": "sheer makeup"
+    },
+    {
+      "id": "1cb2a868",
+      "prompt": "smokey eye makeup",
+      "label": "smokey eye makeup"
+    },
+    {
+      "id": "6f4dba58",
+      "prompt": "soft glam makeup",
+      "label": "soft glam makeup"
+    },
+    {
+      "id": "cc51200a",
+      "prompt": "full glam makeup",
+      "label": "full glam makeup"
+    },
+    {
+      "id": "00e07953",
+      "prompt": "editorial makeup",
+      "label": "editorial makeup"
+    },
+    {
+      "id": "b6a71443",
+      "prompt": "avant-garde makeup",
+      "label": "avant-garde makeup"
+    },
+    {
+      "id": "58e6a80e",
+      "prompt": "gothic makeup",
+      "label": "gothic makeup"
+    },
+    {
+      "id": "096c09ca",
+      "prompt": "grunge makeup",
+      "label": "grunge makeup"
+    },
+    {
+      "id": "006a8960",
+      "prompt": "natural brows",
+      "label": "natural brows"
+    },
+    {
+      "id": "78789613",
+      "prompt": "bold eyebrows",
+      "label": "bold eyebrows"
+    },
+    {
+      "id": "d27aeecd",
+      "prompt": "feathered brows",
+      "label": "feathered brows"
+    },
+    {
+      "id": "773db1ef",
+      "prompt": "arched eyebrows",
+      "label": "arched eyebrows"
+    },
+    {
+      "id": "a72d96d1",
+      "prompt": "bleached eyebrows",
+      "label": "bleached eyebrows"
+    },
+    {
+      "id": "0b9c99b1",
+      "prompt": "thin eyebrows",
+      "label": "thin eyebrows"
+    },
+    {
+      "id": "d1a62f40",
+      "prompt": "winged eyeliner",
+      "label": "winged eyeliner"
+    },
+    {
+      "id": "ce2de722",
+      "prompt": "cat eye eyeliner",
+      "label": "cat eye eyeliner"
+    },
+    {
+      "id": "477aa56e",
+      "prompt": "graphic eyeliner",
+      "label": "graphic eyeliner"
+    },
+    {
+      "id": "3c4428d6",
+      "prompt": "smudged eyeliner",
+      "label": "smudged eyeliner"
+    },
+    {
+      "id": "8efaff40",
+      "prompt": "tightlined eyes",
+      "label": "tightlined eyes"
+    },
+    {
+      "id": "7570c430",
+      "prompt": "eyeshadow",
+      "label": "eyeshadow"
+    },
+    {
+      "id": "63494b99",
+      "prompt": "shimmer eyeshadow",
+      "label": "shimmer eyeshadow"
+    },
+    {
+      "id": "9a2a3021",
+      "prompt": "glitter eyeshadow",
+      "label": "glitter eyeshadow"
+    },
+    {
+      "id": "2279d5a2",
+      "prompt": "cut crease eyeshadow",
+      "label": "cut crease eyeshadow"
+    },
+    {
+      "id": "57211deb",
+      "prompt": "halo eye eyeshadow",
+      "label": "halo eye eyeshadow"
+    },
+    {
+      "id": "b6f3649f",
+      "prompt": "monochromatic eye makeup",
+      "label": "monochromatic eye makeup"
+    },
+    {
+      "id": "b4d51202",
+      "prompt": "false eyelashes",
+      "label": "false eyelashes"
+    },
+    {
+      "id": "78174810",
+      "prompt": "wispy lashes",
+      "label": "wispy lashes"
+    },
+    {
+      "id": "c9523845",
+      "prompt": "dramatic lashes",
+      "label": "dramatic lashes"
+    },
+    {
+      "id": "af38abc3",
+      "prompt": "clumpy lashes",
+      "label": "clumpy lashes"
+    },
+    {
+      "id": "0744dc1c",
+      "prompt": "mascara",
+      "label": "mascara"
+    },
+    {
+      "id": "bb8820fb",
+      "prompt": "blush",
+      "label": "blush"
+    },
+    {
+      "id": "3ab3a1bd",
+      "prompt": "heavy blush",
+      "label": "heavy blush"
+    },
+    {
+      "id": "41918306",
+      "prompt": "draped blush",
+      "label": "draped blush"
+    },
+    {
+      "id": "72f9d842",
+      "prompt": "sun-kissed blush",
+      "label": "sun-kissed blush"
+    },
+    {
+      "id": "28296db8",
+      "prompt": "bronzer",
+      "label": "bronzer"
+    },
+    {
+      "id": "aceec618",
+      "prompt": "contouring",
+      "label": "contouring"
+    },
+    {
+      "id": "6f2ecfc4",
+      "prompt": "snatched contour",
+      "label": "snatched contour"
+    },
+    {
+      "id": "d3a20810",
+      "prompt": "highlighting",
+      "label": "highlighting"
+    },
+    {
+      "id": "f01577f5",
+      "prompt": "strobing",
+      "label": "strobing"
+    },
+    {
+      "id": "428c9a65",
+      "prompt": "glossy lips",
+      "label": "glossy lips"
+    },
+    {
+      "id": "03bb4fcc",
+      "prompt": "matte lips",
+      "label": "matte lips"
+    },
+    {
+      "id": "a58e36cc",
+      "prompt": "velvet lips",
+      "label": "velvet lips"
+    },
+    {
+      "id": "07bea6bd",
+      "prompt": "stained lips",
+      "label": "stained lips"
+    },
+    {
+      "id": "7e352b66",
+      "prompt": "lip tint",
+      "label": "lip tint"
+    },
+    {
+      "id": "e72b567f",
+      "prompt": "ombre lips",
+      "label": "ombre lips"
+    },
+    {
+      "id": "84b758d9",
+      "prompt": "bold red lipstick",
+      "label": "bold red lipstick"
+    },
+    {
+      "id": "51c4fcc0",
+      "prompt": "dark lipstick",
+      "label": "dark lipstick"
+    },
+    {
+      "id": "dc2a1afa",
+      "prompt": "nude lipstick",
+      "label": "nude lipstick"
+    },
+    {
+      "id": "9c16efcf",
+      "prompt": "overlined lips",
+      "label": "overlined lips"
+    },
+    {
+      "id": "ac15fdaa",
+      "prompt": "frosted lips",
+      "label": "frosted lips"
+    },
+    {
+      "id": "e392ef65",
+      "prompt": "wet look makeup",
+      "label": "wet look makeup"
+    },
+    {
+      "id": "a285fafc",
+      "prompt": "metallic makeup",
+      "label": "metallic makeup"
+    },
+    {
+      "id": "7a287081",
+      "prompt": "pastel makeup",
+      "label": "pastel makeup"
+    },
+    {
+      "id": "c2fcd74f",
+      "prompt": "neon makeup",
+      "label": "neon makeup"
+    },
+    {
+      "id": "861864c4",
+      "prompt": "monochrome makeup",
+      "label": "monochrome makeup"
+    },
+    {
+      "id": "74d4039c",
+      "prompt": "freckles makeup",
+      "label": "freckles makeup"
+    },
+    {
+      "id": "958007e2",
+      "prompt": "faux freckles",
+      "label": "faux freckles"
+    }
+  ]
+}

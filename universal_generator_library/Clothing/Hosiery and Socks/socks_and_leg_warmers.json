@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "label": "Socks and Leg Warmers",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles"
+  ],
+  "items": [
+    {
+      "id": "3eaf29a9",
+      "prompt": "socks",
+      "label": "socks"
+    },
+    {
+      "id": "c84a7f63",
+      "prompt": "no-show socks",
+      "label": "no-show socks"
+    },
+    {
+      "id": "be356f18",
+      "prompt": "invisible socks",
+      "label": "invisible socks"
+    },
+    {
+      "id": "db22f30f",
+      "prompt": "ankle socks",
+      "label": "ankle socks"
+    },
+    {
+      "id": "90717e9a",
+      "prompt": "quarter socks",
+      "label": "quarter socks"
+    },
+    {
+      "id": "01bef514",
+      "prompt": "crew socks",
+      "label": "crew socks"
+    },
+    {
+      "id": "9438d811",
+      "prompt": "mid-calf socks",
+      "label": "mid-calf socks"
+    },
+    {
+      "id": "5e024b4c",
+      "prompt": "calf-high socks",
+      "label": "calf-high socks"
+    },
+    {
+      "id": "19092801",
+      "prompt": "knee-high socks",
+      "label": "knee-high socks"
+    },
+    {
+      "id": "cbc94396",
+      "prompt": "trouser socks",
+      "label": "trouser socks"
+    },
+    {
+      "id": "30e1c31d",
+      "prompt": "dress socks",
+      "label": "dress socks"
+    },
+    {
+      "id": "7d208f66",
+      "prompt": "athletic socks",
+      "label": "athletic socks"
+    },
+    {
+      "id": "3cc59d17",
+      "prompt": "sports socks",
+      "label": "sports socks"
+    },
+    {
+      "id": "77631d1c",
+      "prompt": "tube socks",
+      "label": "tube socks"
+    },
+    {
+      "id": "b43652de",
+      "prompt": "slouch socks",
+      "label": "slouch socks"
+    },
+    {
+      "id": "757d55a7",
+      "prompt": "scrunch socks",
+      "label": "scrunch socks"
+    },
+    {
+      "id": "03543995",
+      "prompt": "ribbed socks",
+      "label": "ribbed socks"
+    },
+    {
+      "id": "15715fe3",
+      "prompt": "ruffle socks",
+      "label": "ruffle socks"
+    },
+    {
+      "id": "1c654e27",
+      "prompt": "frilly socks",
+      "label": "frilly socks"
+    },
+    {
+      "id": "80a51a51",
+      "prompt": "lace socks",
+      "label": "lace socks"
+    },
+    {
+      "id": "77329d6c",
+      "prompt": "sheer socks",
+      "label": "sheer socks"
+    },
+    {
+      "id": "1214d5d9",
+      "prompt": "mesh socks",
+      "label": "mesh socks"
+    },
+    {
+      "id": "ba8969c4",
+      "prompt": "fishnet socks",
+      "label": "fishnet socks"
+    },
+    {
+      "id": "c262a407",
+      "prompt": "fuzzy socks",
+      "label": "fuzzy socks"
+    },
+    {
+      "id": "39d33eb5",
+      "prompt": "wool socks",
+      "label": "wool socks"
+    },
+    {
+      "id": "847c9c92",
+      "prompt": "thermal socks",
+      "label": "thermal socks"
+    },
+    {
+      "id": "0da1f13a",
+      "prompt": "toe socks",
+      "label": "toe socks"
+    },
+    {
+      "id": "6f4a6e2e",
+      "prompt": "compression socks",
+      "label": "compression socks"
+    },
+    {
+      "id": "ec9a6bdd",
+      "prompt": "leg warmers",
+      "label": "leg warmers"
+    },
+    {
+      "id": "6cde5d06",
+      "prompt": "knit leg warmers",
+      "label": "knit leg warmers"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "label": "Casual and Day Dresses",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Clothing/Garment Properties/sleeve_lengths_and_cuts",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "b69579bf",
+      "prompt": "dress",
+      "label": "dress"
+    },
+    {
+      "id": "57052b3f",
+      "prompt": "sundress",
+      "label": "sundress"
+    },
+    {
+      "id": "c3df67ef",
+      "prompt": "casual dress",
+      "label": "casual dress"
+    },
+    {
+      "id": "289e1e05",
+      "prompt": "shirt dress",
+      "label": "shirt dress"
+    },
+    {
+      "id": "aa29081a",
+      "prompt": "t-shirt dress",
+      "label": "t-shirt dress"
+    },
+    {
+      "id": "158ec479",
+      "prompt": "sweater dress",
+      "label": "sweater dress"
+    },
+    {
+      "id": "6594c98b",
+      "prompt": "knit dress",
+      "label": "knit dress"
+    },
+    {
+      "id": "cdecea73",
+      "prompt": "denim dress",
+      "label": "denim dress"
+    },
+    {
+      "id": "d49aa604",
+      "prompt": "pinafore dress",
+      "label": "pinafore dress"
+    },
+    {
+      "id": "cfb55cba",
+      "prompt": "overall dress",
+      "label": "overall dress"
+    },
+    {
+      "id": "b8dd3d5f",
+      "prompt": "smock dress",
+      "label": "smock dress"
+    },
+    {
+      "id": "d38271c7",
+      "prompt": "tiered dress",
+      "label": "tiered dress"
+    },
+    {
+      "id": "c401bd2c",
+      "prompt": "wrap dress",
+      "label": "wrap dress"
+    },
+    {
+      "id": "f94fe4c4",
+      "prompt": "skater dress",
+      "label": "skater dress"
+    },
+    {
+      "id": "2ce33a75",
+      "prompt": "fit-and-flare dress",
+      "label": "fit-and-flare dress"
+    },
+    {
+      "id": "7ca56777",
+      "prompt": "a-line dress",
+      "label": "a-line dress"
+    },
+    {
+      "id": "bc1a416d",
+      "prompt": "shift dress",
+      "label": "shift dress"
+    },
+    {
+      "id": "a8b132d1",
+      "prompt": "sheath dress",
+      "label": "sheath dress"
+    },
+    {
+      "id": "723fa286",
+      "prompt": "babydoll dress",
+      "label": "babydoll dress"
+    },
+    {
+      "id": "87141c4d",
+      "prompt": "peasant dress",
+      "label": "peasant dress"
+    },
+    {
+      "id": "3d6288ad",
+      "prompt": "boho dress",
+      "label": "boho dress"
+    },
+    {
+      "id": "ce1534c5",
+      "prompt": "prairie dress",
+      "label": "prairie dress"
+    },
+    {
+      "id": "2015e617",
+      "prompt": "polo dress",
+      "label": "polo dress"
+    },
+    {
+      "id": "d2e09968",
+      "prompt": "tennis dress",
+      "label": "tennis dress"
+    },
+    {
+      "id": "6a14b3c1",
+      "prompt": "hoodie dress",
+      "label": "hoodie dress"
+    }
+  ]
+}

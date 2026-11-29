@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "label": "Teeth and Smile",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "31fb5b79",
+      "prompt": "straight white teeth",
+      "label": "straight white teeth"
+    },
+    {
+      "id": "d800778c",
+      "prompt": "perfect teeth",
+      "label": "perfect teeth"
+    },
+    {
+      "id": "06e43c70",
+      "prompt": "slightly crooked teeth",
+      "label": "slightly crooked teeth"
+    },
+    {
+      "id": "d4425eba",
+      "prompt": "crooked teeth",
+      "label": "crooked teeth"
+    },
+    {
+      "id": "87e4d954",
+      "prompt": "gap-toothed smile",
+      "label": "gap-toothed smile"
+    },
+    {
+      "id": "eb667206",
+      "prompt": "tooth gap",
+      "label": "tooth gap"
+    },
+    {
+      "id": "8a2efc17",
+      "prompt": "overbite",
+      "label": "overbite"
+    },
+    {
+      "id": "14b29cef",
+      "prompt": "underbite",
+      "label": "underbite"
+    },
+    {
+      "id": "5e315c36",
+      "prompt": "prominent canines",
+      "label": "prominent canines"
+    },
+    {
+      "id": "6f94ab72",
+      "prompt": "sharp canines",
+      "label": "sharp canines"
+    },
+    {
+      "id": "eb3e67fd",
+      "prompt": "vampire fangs",
+      "label": "vampire fangs"
+    },
+    {
+      "id": "f005684d",
+      "prompt": "fangs",
+      "label": "fangs"
+    },
+    {
+      "id": "2e8db612",
+      "prompt": "chipped tooth",
+      "label": "chipped tooth"
+    },
+    {
+      "id": "0e80c925",
+      "prompt": "missing tooth",
+      "label": "missing tooth"
+    },
+    {
+      "id": "d1e72a23",
+      "prompt": "gold tooth",
+      "label": "gold tooth"
+    },
+    {
+      "id": "dc13fbd2",
+      "prompt": "silver tooth",
+      "label": "silver tooth"
+    },
+    {
+      "id": "7000e82c",
+      "prompt": "braces",
+      "label": "braces"
+    },
+    {
+      "id": "d7d6d44e",
+      "prompt": "clear aligners",
+      "label": "clear aligners"
+    },
+    {
+      "id": "6188ab25",
+      "prompt": "bright white smile",
+      "label": "bright white smile"
+    },
+    {
+      "id": "5d0d3af9",
+      "prompt": "yellowed teeth",
+      "label": "yellowed teeth"
+    },
+    {
+      "id": "6cb0b9f0",
+      "prompt": "small teeth",
+      "label": "small teeth"
+    },
+    {
+      "id": "857d4229",
+      "prompt": "large front teeth",
+      "label": "large front teeth"
+    },
+    {
+      "id": "5b3d5ed8",
+      "prompt": "bunny teeth",
+      "label": "bunny teeth"
+    },
+    {
+      "id": "c8bdfa0b",
+      "prompt": "gummy smile",
+      "label": "gummy smile"
+    },
+    {
+      "id": "8abd81ac",
+      "prompt": "closed-lip smile",
+      "label": "closed-lip smile"
+    },
+    {
+      "id": "0892d2ae",
+      "prompt": "toothy grin",
+      "label": "toothy grin"
+    },
+    {
+      "id": "bec9b464",
+      "prompt": "lopsided smile",
+      "label": "lopsided smile"
+    },
+    {
+      "id": "a530d8ed",
+      "prompt": "dimpled smile",
+      "label": "dimpled smile"
+    },
+    {
+      "id": "07467fc4",
+      "prompt": "shy smile",
+      "label": "shy smile"
+    },
+    {
+      "id": "acaceb08",
+      "prompt": "crooked smile",
+      "label": "crooked smile"
+    },
+    {
+      "id": "149d7d3f",
+      "prompt": "radiant smile",
+      "label": "radiant smile"
+    },
+    {
+      "id": "5a636a89",
+      "prompt": "tight-lipped smile",
+      "label": "tight-lipped smile"
+    },
+    {
+      "id": "0a2f11e6",
+      "prompt": "dental grills",
+      "label": "dental grills"
+    },
+    {
+      "id": "2b5ead47",
+      "prompt": "tongue piercing visible",
+      "label": "tongue piercing visible"
+    }
+  ]
+}

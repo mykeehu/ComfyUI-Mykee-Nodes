@@ -5,6 +5,10 @@
   "max": 0,
   "order": 61,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "3377cf8b",
@@ -35,6 +39,256 @@
       "id": "09d5c7d6",
       "prompt": "stormy clouds",
       "label": "stormy clouds"
+    },
+    {
+      "id": "87f3f747",
+      "prompt": "sunny",
+      "label": "sunny"
+    },
+    {
+      "id": "ef440bff",
+      "prompt": "bright sunshine",
+      "label": "bright sunshine"
+    },
+    {
+      "id": "00310830",
+      "prompt": "partly cloudy",
+      "label": "partly cloudy"
+    },
+    {
+      "id": "07a26a9c",
+      "prompt": "cloudy",
+      "label": "cloudy"
+    },
+    {
+      "id": "12901723",
+      "prompt": "overcast",
+      "label": "overcast"
+    },
+    {
+      "id": "e4a49060",
+      "prompt": "gloomy",
+      "label": "gloomy"
+    },
+    {
+      "id": "03e32f5a",
+      "prompt": "stormy",
+      "label": "stormy"
+    },
+    {
+      "id": "7772f801",
+      "prompt": "thunderstorm",
+      "label": "thunderstorm"
+    },
+    {
+      "id": "064dd61a",
+      "prompt": "lightning",
+      "label": "lightning"
+    },
+    {
+      "id": "b0361004",
+      "prompt": "rain",
+      "label": "rain"
+    },
+    {
+      "id": "f5e974eb",
+      "prompt": "drizzle",
+      "label": "drizzle"
+    },
+    {
+      "id": "944ac06e",
+      "prompt": "heavy rain",
+      "label": "heavy rain"
+    },
+    {
+      "id": "ca82b83b",
+      "prompt": "downpour",
+      "label": "downpour"
+    },
+    {
+      "id": "4f5bf39b",
+      "prompt": "pouring rain",
+      "label": "pouring rain"
+    },
+    {
+      "id": "81eb9f78",
+      "prompt": "rainstorm",
+      "label": "rainstorm"
+    },
+    {
+      "id": "ead142f2",
+      "prompt": "wet ground",
+      "label": "wet ground"
+    },
+    {
+      "id": "78345b13",
+      "prompt": "wet pavement",
+      "label": "wet pavement"
+    },
+    {
+      "id": "9073939e",
+      "prompt": "puddles",
+      "label": "puddles"
+    },
+    {
+      "id": "b126ea12",
+      "prompt": "mist",
+      "label": "mist"
+    },
+    {
+      "id": "e9df3a75",
+      "prompt": "dense fog",
+      "label": "dense fog"
+    },
+    {
+      "id": "dc179551",
+      "prompt": "haze",
+      "label": "haze"
+    },
+    {
+      "id": "6527dfe8",
+      "prompt": "smog",
+      "label": "smog"
+    },
+    {
+      "id": "8ebc250b",
+      "prompt": "steam",
+      "label": "steam"
+    },
+    {
+      "id": "8cc8bb37",
+      "prompt": "smoke",
+      "label": "smoke"
+    },
+    {
+      "id": "e0b2689d",
+      "prompt": "wind",
+      "label": "wind"
+    },
+    {
+      "id": "04d6e21a",
+      "prompt": "windy",
+      "label": "windy"
+    },
+    {
+      "id": "8a210258",
+      "prompt": "strong wind",
+      "label": "strong wind"
+    },
+    {
+      "id": "3be45f26",
+      "prompt": "breeze",
+      "label": "breeze"
+    },
+    {
+      "id": "2356379e",
+      "prompt": "gust of wind",
+      "label": "gust of wind"
+    },
+    {
+      "id": "19c9d121",
+      "prompt": "snow",
+      "label": "snow"
+    },
+    {
+      "id": "8dbe74e7",
+      "prompt": "light snow",
+      "label": "light snow"
+    },
+    {
+      "id": "a085aad3",
+      "prompt": "heavy snow",
+      "label": "heavy snow"
+    },
+    {
+      "id": "bf725729",
+      "prompt": "blizzard",
+      "label": "blizzard"
+    },
+    {
+      "id": "e022c12b",
+      "prompt": "snowstorm",
+      "label": "snowstorm"
+    },
+    {
+      "id": "03c3e8cb",
+      "prompt": "snow-covered ground",
+      "label": "snow-covered ground"
+    },
+    {
+      "id": "a2573990",
+      "prompt": "frost",
+      "label": "frost"
+    },
+    {
+      "id": "e3ca799b",
+      "prompt": "hoarfrost",
+      "label": "hoarfrost"
+    },
+    {
+      "id": "efbd8827",
+      "prompt": "ice",
+      "label": "ice"
+    },
+    {
+      "id": "5161f4df",
+      "prompt": "icy",
+      "label": "icy"
+    },
+    {
+      "id": "785b88c8",
+      "prompt": "icicles",
+      "label": "icicles"
+    },
+    {
+      "id": "7f91b0f2",
+      "prompt": "sleet",
+      "label": "sleet"
+    },
+    {
+      "id": "fad68841",
+      "prompt": "hail",
+      "label": "hail"
+    },
+    {
+      "id": "7ed57a2c",
+      "prompt": "humid",
+      "label": "humid"
+    },
+    {
+      "id": "daf97bfb",
+      "prompt": "muggy",
+      "label": "muggy"
+    },
+    {
+      "id": "83957431",
+      "prompt": "heatwave",
+      "label": "heatwave"
+    },
+    {
+      "id": "cc20a9ee",
+      "prompt": "chilly",
+      "label": "chilly"
+    },
+    {
+      "id": "7e86a7d5",
+      "prompt": "frigid",
+      "label": "frigid"
+    },
+    {
+      "id": "40d296df",
+      "prompt": "arid",
+      "label": "arid"
+    },
+    {
+      "id": "859d90b1",
+      "prompt": "dusty",
+      "label": "dusty"
+    },
+    {
+      "id": "0111bd46",
+      "prompt": "sandstorm",
+      "label": "sandstorm"
     }
   ]
 }

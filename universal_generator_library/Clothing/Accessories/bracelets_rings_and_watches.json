@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "label": "Bracelets, Rings and Watches",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Colors/colors",
+    "Colors/Materials and Textures/metals_and_hard_materials",
+    "Colors/Materials and Textures/gems_pearls_and_minerals",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials"
+  ],
+  "items": [
+    {
+      "id": "44e576bf",
+      "prompt": "bracelet",
+      "label": "bracelet"
+    },
+    {
+      "id": "f9bddba9",
+      "prompt": "bangle bracelet",
+      "label": "bangle bracelet"
+    },
+    {
+      "id": "1a19e418",
+      "prompt": "cuff bracelet",
+      "label": "cuff bracelet"
+    },
+    {
+      "id": "5cf11826",
+      "prompt": "chain bracelet",
+      "label": "chain bracelet"
+    },
+    {
+      "id": "15a5b85b",
+      "prompt": "charm bracelet",
+      "label": "charm bracelet"
+    },
+    {
+      "id": "15289ed3",
+      "prompt": "beaded bracelet",
+      "label": "beaded bracelet"
+    },
+    {
+      "id": "c8369e3e",
+      "prompt": "leather bracelet",
+      "label": "leather bracelet"
+    },
+    {
+      "id": "33192b8d",
+      "prompt": "friendship bracelet",
+      "label": "friendship bracelet"
+    },
+    {
+      "id": "c3a9b457",
+      "prompt": "anklet",
+      "label": "anklet"
+    },
+    {
+      "id": "33a8156d",
+      "prompt": "ring",
+      "label": "ring"
+    },
+    {
+      "id": "85bb9913",
+      "prompt": "signet ring",
+      "label": "signet ring"
+    },
+    {
+      "id": "010de940",
+      "prompt": "cocktail ring",
+      "label": "cocktail ring"
+    },
+    {
+      "id": "76f95591",
+      "prompt": "band ring",
+      "label": "band ring"
+    },
+    {
+      "id": "40041c54",
+      "prompt": "stackable rings",
+      "label": "stackable rings"
+    },
+    {
+      "id": "d1f39adf",
+      "prompt": "watch",
+      "label": "watch"
+    },
+    {
+      "id": "5d99b1a1",
+      "prompt": "wristwatch",
+      "label": "wristwatch"
+    },
+    {
+      "id": "0b09f7e4",
+      "prompt": "smartwatch",
+      "label": "smartwatch"
+    },
+    {
+      "id": "7be57bd4",
+      "prompt": "pocket watch",
+      "label": "pocket watch"
+    }
+  ]
+}

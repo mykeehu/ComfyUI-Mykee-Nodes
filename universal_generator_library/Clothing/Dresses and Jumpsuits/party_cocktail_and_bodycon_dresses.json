@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "label": "Party, Cocktail and Bodycon Dresses",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/leather_suede_and_fur",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/sleeve_lengths_and_cuts",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "bf6ce76f",
+      "prompt": "mini dress",
+      "label": "mini dress"
+    },
+    {
+      "id": "6cc3d522",
+      "prompt": "micro dress",
+      "label": "micro dress"
+    },
+    {
+      "id": "2c4c1aab",
+      "prompt": "bodycon dress",
+      "label": "bodycon dress"
+    },
+    {
+      "id": "6426d88f",
+      "prompt": "bandage dress",
+      "label": "bandage dress"
+    },
+    {
+      "id": "e5867671",
+      "prompt": "slip dress",
+      "label": "slip dress"
+    },
+    {
+      "id": "2d455b16",
+      "prompt": "satin slip dress",
+      "label": "satin slip dress"
+    },
+    {
+      "id": "c0f6e24b",
+      "prompt": "cami dress",
+      "label": "cami dress"
+    },
+    {
+      "id": "07b81798",
+      "prompt": "halter dress",
+      "label": "halter dress"
+    },
+    {
+      "id": "0db36e4d",
+      "prompt": "tube dress",
+      "label": "tube dress"
+    },
+    {
+      "id": "40a8fffe",
+      "prompt": "bandeau dress",
+      "label": "bandeau dress"
+    },
+    {
+      "id": "59477a33",
+      "prompt": "strapless dress",
+      "label": "strapless dress"
+    },
+    {
+      "id": "6a14ed72",
+      "prompt": "off-shoulder dress",
+      "label": "off-shoulder dress"
+    },
+    {
+      "id": "ece98c06",
+      "prompt": "one-shoulder dress",
+      "label": "one-shoulder dress"
+    },
+    {
+      "id": "16bf6af0",
+      "prompt": "backless dress",
+      "label": "backless dress"
+    },
+    {
+      "id": "8a0df04a",
+      "prompt": "cutout dress",
+      "label": "cutout dress"
+    },
+    {
+      "id": "98a33808",
+      "prompt": "ruched dress",
+      "label": "ruched dress"
+    },
+    {
+      "id": "30a7eccc",
+      "prompt": "corset dress",
+      "label": "corset dress"
+    },
+    {
+      "id": "d5ff5e99",
+      "prompt": "bustier dress",
+      "label": "bustier dress"
+    },
+    {
+      "id": "ba36a447",
+      "prompt": "velvet dress",
+      "label": "velvet dress"
+    },
+    {
+      "id": "1cc86790",
+      "prompt": "sequin dress",
+      "label": "sequin dress"
+    },
+    {
+      "id": "d64888df",
+      "prompt": "glitter dress",
+      "label": "glitter dress"
+    },
+    {
+      "id": "d2dd43ae",
+      "prompt": "lace dress",
+      "label": "lace dress"
+    },
+    {
+      "id": "472e7319",
+      "prompt": "mesh dress",
+      "label": "mesh dress"
+    },
+    {
+      "id": "dcee2a14",
+      "prompt": "sheer dress",
+      "label": "sheer dress"
+    },
+    {
+      "id": "5cc7b43a",
+      "prompt": "cocktail dress",
+      "label": "cocktail dress"
+    },
+    {
+      "id": "01881cf0",
+      "prompt": "party dress",
+      "label": "party dress"
+    },
+    {
+      "id": "7be971ce",
+      "prompt": "club dress",
+      "label": "club dress"
+    },
+    {
+      "id": "c1f899a2",
+      "prompt": "little black dress",
+      "label": "little black dress"
+    }
+  ]
+}

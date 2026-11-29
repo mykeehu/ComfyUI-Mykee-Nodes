@@ -5,6 +5,10 @@
   "max": 2,
   "order": 3,
   "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "49d53f36",
@@ -20,11 +24,6 @@
       "id": "826214a0",
       "prompt": "looking at the camera",
       "label": "looking at the camera"
-    },
-    {
-      "id": "ec5271f9",
-      "prompt": "looking away",
-      "label": "looking away"
     },
     {
       "id": "e1257e52",
@@ -55,6 +54,521 @@
       "id": "1bed784c",
       "prompt": "using a phone",
       "label": "using a phone"
+    },
+    {
+      "id": "3b6812fc",
+      "prompt": "reading a book",
+      "label": "reading a book"
+    },
+    {
+      "id": "7780c474",
+      "prompt": "reading a magazine",
+      "label": "reading a magazine"
+    },
+    {
+      "id": "8907de6f",
+      "prompt": "reading a newspaper",
+      "label": "reading a newspaper"
+    },
+    {
+      "id": "3a3b846f",
+      "prompt": "writing in a journal",
+      "label": "writing in a journal"
+    },
+    {
+      "id": "84d4c0f6",
+      "prompt": "taking notes",
+      "label": "taking notes"
+    },
+    {
+      "id": "20ce7b06",
+      "prompt": "typing on a laptop",
+      "label": "typing on a laptop"
+    },
+    {
+      "id": "338b0a1b",
+      "prompt": "working on a computer",
+      "label": "working on a computer"
+    },
+    {
+      "id": "3553a6be",
+      "prompt": "using a smartphone",
+      "label": "using a smartphone"
+    },
+    {
+      "id": "d7e44093",
+      "prompt": "texting on phone",
+      "label": "texting on phone"
+    },
+    {
+      "id": "e43a0e82",
+      "prompt": "talking on the phone",
+      "label": "talking on the phone"
+    },
+    {
+      "id": "9b9e5fee",
+      "prompt": "taking a photo",
+      "label": "taking a photo"
+    },
+    {
+      "id": "df447f1e",
+      "prompt": "filming with camera",
+      "label": "filming with camera"
+    },
+    {
+      "id": "f3de168d",
+      "prompt": "painting on canvas",
+      "label": "painting on canvas"
+    },
+    {
+      "id": "67ac6821",
+      "prompt": "sketching",
+      "label": "sketching"
+    },
+    {
+      "id": "99bed694",
+      "prompt": "drawing",
+      "label": "drawing"
+    },
+    {
+      "id": "88f7a7ec",
+      "prompt": "playing guitar",
+      "label": "playing guitar"
+    },
+    {
+      "id": "1978ac4c",
+      "prompt": "playing piano",
+      "label": "playing piano"
+    },
+    {
+      "id": "11d853bd",
+      "prompt": "playing violin",
+      "label": "playing violin"
+    },
+    {
+      "id": "1b2eedb4",
+      "prompt": "singing into microphone",
+      "label": "singing into microphone"
+    },
+    {
+      "id": "b44de2c3",
+      "prompt": "listening to headphones",
+      "label": "listening to headphones"
+    },
+    {
+      "id": "6075a9a2",
+      "prompt": "wearing headphones",
+      "label": "wearing headphones"
+    },
+    {
+      "id": "d59e6095",
+      "prompt": "cooking at stove",
+      "label": "cooking at stove"
+    },
+    {
+      "id": "8cffe05e",
+      "prompt": "chopping vegetables",
+      "label": "chopping vegetables"
+    },
+    {
+      "id": "4f7214f1",
+      "prompt": "stirring a pot",
+      "label": "stirring a pot"
+    },
+    {
+      "id": "5143f54e",
+      "prompt": "baking",
+      "label": "baking"
+    },
+    {
+      "id": "8d9a995d",
+      "prompt": "pouring coffee",
+      "label": "pouring coffee"
+    },
+    {
+      "id": "8358d7cc",
+      "prompt": "drinking coffee",
+      "label": "drinking coffee"
+    },
+    {
+      "id": "a9885fd7",
+      "prompt": "drinking tea",
+      "label": "drinking tea"
+    },
+    {
+      "id": "2cb51e0b",
+      "prompt": "drinking wine",
+      "label": "drinking wine"
+    },
+    {
+      "id": "270a695a",
+      "prompt": "drinking from a glass",
+      "label": "drinking from a glass"
+    },
+    {
+      "id": "561f6f54",
+      "prompt": "eating a meal",
+      "label": "eating a meal"
+    },
+    {
+      "id": "12e63c1c",
+      "prompt": "eating with chopsticks",
+      "label": "eating with chopsticks"
+    },
+    {
+      "id": "2b64a2a5",
+      "prompt": "smoking a cigarette",
+      "label": "smoking a cigarette"
+    },
+    {
+      "id": "ebbfa28d",
+      "prompt": "vaping",
+      "label": "vaping"
+    },
+    {
+      "id": "4ae772e1",
+      "prompt": "lighting a cigarette",
+      "label": "lighting a cigarette"
+    },
+    {
+      "id": "ab0df597",
+      "prompt": "blowing smoke",
+      "label": "blowing smoke"
+    },
+    {
+      "id": "066fbf78",
+      "prompt": "running",
+      "label": "running"
+    },
+    {
+      "id": "33123361",
+      "prompt": "jogging",
+      "label": "jogging"
+    },
+    {
+      "id": "3020e8b3",
+      "prompt": "sprinting",
+      "label": "sprinting"
+    },
+    {
+      "id": "0bf007b2",
+      "prompt": "walking",
+      "label": "walking"
+    },
+    {
+      "id": "244f91e0",
+      "prompt": "strolling",
+      "label": "strolling"
+    },
+    {
+      "id": "daa0f5ec",
+      "prompt": "hiking",
+      "label": "hiking"
+    },
+    {
+      "id": "cd51da4f",
+      "prompt": "climbing stairs",
+      "label": "climbing stairs"
+    },
+    {
+      "id": "cf8e2e35",
+      "prompt": "climbing a ladder",
+      "label": "climbing a ladder"
+    },
+    {
+      "id": "b612458f",
+      "prompt": "swimming",
+      "label": "swimming"
+    },
+    {
+      "id": "9da06026",
+      "prompt": "diving",
+      "label": "diving"
+    },
+    {
+      "id": "a4529bde",
+      "prompt": "surfing",
+      "label": "surfing"
+    },
+    {
+      "id": "b4d91435",
+      "prompt": "skiing",
+      "label": "skiing"
+    },
+    {
+      "id": "bff7ee2c",
+      "prompt": "snowboarding",
+      "label": "snowboarding"
+    },
+    {
+      "id": "93dbb381",
+      "prompt": "skating",
+      "label": "skating"
+    },
+    {
+      "id": "29e4ff9e",
+      "prompt": "ice skating",
+      "label": "ice skating"
+    },
+    {
+      "id": "5c7bd404",
+      "prompt": "roller skating",
+      "label": "roller skating"
+    },
+    {
+      "id": "0e7fbb6b",
+      "prompt": "cycling",
+      "label": "cycling"
+    },
+    {
+      "id": "d4b0c202",
+      "prompt": "riding a bicycle",
+      "label": "riding a bicycle"
+    },
+    {
+      "id": "5d06eab6",
+      "prompt": "riding a motorcycle",
+      "label": "riding a motorcycle"
+    },
+    {
+      "id": "bb760f54",
+      "prompt": "driving a car",
+      "label": "driving a car"
+    },
+    {
+      "id": "a16c262a",
+      "prompt": "steering a wheel",
+      "label": "steering a wheel"
+    },
+    {
+      "id": "19f84034",
+      "prompt": "lifting weights",
+      "label": "lifting weights"
+    },
+    {
+      "id": "5da4eda6",
+      "prompt": "doing push-ups",
+      "label": "doing push-ups"
+    },
+    {
+      "id": "8c600ed0",
+      "prompt": "doing squats",
+      "label": "doing squats"
+    },
+    {
+      "id": "a8164b99",
+      "prompt": "doing yoga",
+      "label": "doing yoga"
+    },
+    {
+      "id": "acc67874",
+      "prompt": "stretching muscles",
+      "label": "stretching muscles"
+    },
+    {
+      "id": "e497a3a0",
+      "prompt": "meditating",
+      "label": "meditating"
+    },
+    {
+      "id": "83848ce9",
+      "prompt": "dancing",
+      "label": "dancing"
+    },
+    {
+      "id": "83d691b9",
+      "prompt": "waltzing",
+      "label": "waltzing"
+    },
+    {
+      "id": "4b781ff4",
+      "prompt": "clapping",
+      "label": "clapping"
+    },
+    {
+      "id": "78a95463",
+      "prompt": "pointing",
+      "label": "pointing"
+    },
+    {
+      "id": "d538b248",
+      "prompt": "shouting",
+      "label": "shouting"
+    },
+    {
+      "id": "8134dc12",
+      "prompt": "crying",
+      "label": "crying"
+    },
+    {
+      "id": "f3ae3ea0",
+      "prompt": "wiping tears",
+      "label": "wiping tears"
+    },
+    {
+      "id": "ac2842a9",
+      "prompt": "yawning",
+      "label": "yawning"
+    },
+    {
+      "id": "e9393714",
+      "prompt": "sleeping",
+      "label": "sleeping"
+    },
+    {
+      "id": "9487cd3b",
+      "prompt": "napping",
+      "label": "napping"
+    },
+    {
+      "id": "8a165059",
+      "prompt": "waking up",
+      "label": "waking up"
+    },
+    {
+      "id": "b04c437d",
+      "prompt": "dressing up",
+      "label": "dressing up"
+    },
+    {
+      "id": "0ee0ad78",
+      "prompt": "putting on shoes",
+      "label": "putting on shoes"
+    },
+    {
+      "id": "1e6d0194",
+      "prompt": "tying shoelaces",
+      "label": "tying shoelaces"
+    },
+    {
+      "id": "630bae9c",
+      "prompt": "buttoning a shirt",
+      "label": "buttoning a shirt"
+    },
+    {
+      "id": "6ec8cad7",
+      "prompt": "zipping a jacket",
+      "label": "zipping a jacket"
+    },
+    {
+      "id": "c076ae0a",
+      "prompt": "putting on jewelry",
+      "label": "putting on jewelry"
+    },
+    {
+      "id": "2904d040",
+      "prompt": "applying makeup",
+      "label": "applying makeup"
+    },
+    {
+      "id": "c425cfb0",
+      "prompt": "brushing hair",
+      "label": "brushing hair"
+    },
+    {
+      "id": "65ca2745",
+      "prompt": "combing hair",
+      "label": "combing hair"
+    },
+    {
+      "id": "01b59ad0",
+      "prompt": "washing face",
+      "label": "washing face"
+    },
+    {
+      "id": "2b464015",
+      "prompt": "brushing teeth",
+      "label": "brushing teeth"
+    },
+    {
+      "id": "e072ea79",
+      "prompt": "taking a shower",
+      "label": "taking a shower"
+    },
+    {
+      "id": "a1ccf3d3",
+      "prompt": "opening a door",
+      "label": "opening a door"
+    },
+    {
+      "id": "5676a27a",
+      "prompt": "closing a window",
+      "label": "closing a window"
+    },
+    {
+      "id": "333ea39c",
+      "prompt": "looking out window",
+      "label": "looking out window"
+    },
+    {
+      "id": "956661fc",
+      "prompt": "looking in a mirror",
+      "label": "looking in a mirror"
+    },
+    {
+      "id": "8264cc1a",
+      "prompt": "carrying a bag",
+      "label": "carrying a bag"
+    },
+    {
+      "id": "47eccbbf",
+      "prompt": "holding a bouquet",
+      "label": "holding a bouquet"
+    },
+    {
+      "id": "5b52bd68",
+      "prompt": "holding a drink",
+      "label": "holding a drink"
+    },
+    {
+      "id": "97814918",
+      "prompt": "holding a sword",
+      "label": "holding a sword"
+    },
+    {
+      "id": "ddf18dd7",
+      "prompt": "aiming a bow",
+      "label": "aiming a bow"
+    },
+    {
+      "id": "c4fab033",
+      "prompt": "shooting a bow",
+      "label": "shooting a bow"
+    },
+    {
+      "id": "c2364920",
+      "prompt": "casting a fishing rod",
+      "label": "casting a fishing rod"
+    },
+    {
+      "id": "63f2c070",
+      "prompt": "gardening",
+      "label": "gardening"
+    },
+    {
+      "id": "75bb5192",
+      "prompt": "watering plants",
+      "label": "watering plants"
+    },
+    {
+      "id": "6ece6d04",
+      "prompt": "sweeping the floor",
+      "label": "sweeping the floor"
+    },
+    {
+      "id": "8f06b380",
+      "prompt": "cleaning a surface",
+      "label": "cleaning a surface"
+    },
+    {
+      "id": "4605c233",
+      "prompt": "folding laundry",
+      "label": "folding laundry"
+    },
+    {
+      "id": "4934c6b5",
+      "prompt": "ironing clothes",
+      "label": "ironing clothes"
     }
   ]
 }

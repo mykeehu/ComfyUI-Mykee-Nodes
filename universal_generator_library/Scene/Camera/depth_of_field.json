@@ -1,10 +1,14 @@
 {
   "version": 1,
   "label": "Depth of field",
-  "type": "single",
+  "type": "multi",
   "max": 0,
   "order": 83,
   "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
   "items": [
     {
       "id": "87bee9d0",
@@ -20,6 +24,206 @@
       "id": "9c48192a",
       "prompt": "soft background blur",
       "label": "soft background blur"
+    },
+    {
+      "id": "38c376aa",
+      "prompt": "shallow depth of field",
+      "label": "shallow depth of field"
+    },
+    {
+      "id": "63293413",
+      "prompt": "deep depth of field",
+      "label": "deep depth of field"
+    },
+    {
+      "id": "42494fc7",
+      "prompt": "soft focus",
+      "label": "soft focus"
+    },
+    {
+      "id": "c1f4ba28",
+      "prompt": "sharp focus",
+      "label": "sharp focus"
+    },
+    {
+      "id": "453369e1",
+      "prompt": "tack sharp",
+      "label": "tack sharp"
+    },
+    {
+      "id": "d38e941d",
+      "prompt": "out of focus",
+      "label": "out of focus"
+    },
+    {
+      "id": "a0abb986",
+      "prompt": "blurred background",
+      "label": "blurred background"
+    },
+    {
+      "id": "cf23a457",
+      "prompt": "creamy bokeh",
+      "label": "creamy bokeh"
+    },
+    {
+      "id": "692a7c96",
+      "prompt": "bokeh",
+      "label": "bokeh"
+    },
+    {
+      "id": "4790ea82",
+      "prompt": "swirly bokeh",
+      "label": "swirly bokeh"
+    },
+    {
+      "id": "6920e823",
+      "prompt": "hexagonal bokeh",
+      "label": "hexagonal bokeh"
+    },
+    {
+      "id": "da1b7471",
+      "prompt": "circular bokeh",
+      "label": "circular bokeh"
+    },
+    {
+      "id": "2a61079e",
+      "prompt": "anomorphic bokeh",
+      "label": "anomorphic bokeh"
+    },
+    {
+      "id": "c8582acd",
+      "prompt": "lens blur",
+      "label": "lens blur"
+    },
+    {
+      "id": "c80dc3fb",
+      "prompt": "background blur",
+      "label": "background blur"
+    },
+    {
+      "id": "e6e8807e",
+      "prompt": "foreground blur",
+      "label": "foreground blur"
+    },
+    {
+      "id": "a37ca58a",
+      "prompt": "selective focus",
+      "label": "selective focus"
+    },
+    {
+      "id": "bf347b37",
+      "prompt": "rack focus",
+      "label": "rack focus"
+    },
+    {
+      "id": "ff30e652",
+      "prompt": "split focus",
+      "label": "split focus"
+    },
+    {
+      "id": "5553ba74",
+      "prompt": "tilt-shift effect",
+      "label": "tilt-shift effect"
+    },
+    {
+      "id": "4a2c3b41",
+      "prompt": "miniature effect",
+      "label": "miniature effect"
+    },
+    {
+      "id": "67eb9399",
+      "prompt": "macro focus",
+      "label": "macro focus"
+    },
+    {
+      "id": "63dcf62b",
+      "prompt": "f/1.2 aperture",
+      "label": "f/1.2 aperture"
+    },
+    {
+      "id": "c597329a",
+      "prompt": "f/1.4 aperture",
+      "label": "f/1.4 aperture"
+    },
+    {
+      "id": "c6e35f01",
+      "prompt": "f/1.8 aperture",
+      "label": "f/1.8 aperture"
+    },
+    {
+      "id": "7a311585",
+      "prompt": "f/2.8 aperture",
+      "label": "f/2.8 aperture"
+    },
+    {
+      "id": "9fc1ddde",
+      "prompt": "f/8 aperture",
+      "label": "f/8 aperture"
+    },
+    {
+      "id": "b396b8dd",
+      "prompt": "f/16 aperture",
+      "label": "f/16 aperture"
+    },
+    {
+      "id": "f12b9478",
+      "prompt": "wide aperture",
+      "label": "wide aperture"
+    },
+    {
+      "id": "d531c58d",
+      "prompt": "narrow aperture",
+      "label": "narrow aperture"
+    },
+    {
+      "id": "22f8c698",
+      "prompt": "cinematic bokeh",
+      "label": "cinematic bokeh"
+    },
+    {
+      "id": "a5da1144",
+      "prompt": "dreamy blur",
+      "label": "dreamy blur"
+    },
+    {
+      "id": "dc0c3bf7",
+      "prompt": "ethereal soft focus",
+      "label": "ethereal soft focus"
+    },
+    {
+      "id": "e9816855",
+      "prompt": "gaussian blur",
+      "label": "gaussian blur"
+    },
+    {
+      "id": "7e307ab2",
+      "prompt": "motion blur",
+      "label": "motion blur"
+    },
+    {
+      "id": "dda19e27",
+      "prompt": "radial blur",
+      "label": "radial blur"
+    },
+    {
+      "id": "152d5c36",
+      "prompt": "vignette",
+      "label": "vignette"
+    },
+    {
+      "id": "93194497",
+      "prompt": "chromatic aberration",
+      "label": "chromatic aberration"
+    },
+    {
+      "id": "56a23cbc",
+      "prompt": "lens flare",
+      "label": "lens flare"
+    },
+    {
+      "id": "7dfef79e",
+      "prompt": "bloom effect",
+      "label": "bloom effect"
     }
   ]
 }

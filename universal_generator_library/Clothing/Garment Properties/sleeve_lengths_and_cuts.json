@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "label": "Sleeve Lengths and Cuts",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "46da126d",
+      "prompt": "sleeveless",
+      "label": "sleeveless"
+    },
+    {
+      "id": "c8591f78",
+      "prompt": "spaghetti-strap",
+      "label": "spaghetti straps"
+    },
+    {
+      "id": "1a65aef5",
+      "prompt": "wide-strap",
+      "label": "wide straps"
+    },
+    {
+      "id": "7c668a0c",
+      "prompt": "cap-sleeved",
+      "label": "cap sleeves"
+    },
+    {
+      "id": "9522cf79",
+      "prompt": "short-sleeved",
+      "label": "short sleeves"
+    },
+    {
+      "id": "1faa5806",
+      "prompt": "flutter-sleeved",
+      "label": "flutter sleeves"
+    },
+    {
+      "id": "21bfbf82",
+      "prompt": "puff-sleeved",
+      "label": "puff sleeves"
+    },
+    {
+      "id": "eabeb9c7",
+      "prompt": "balloon-sleeved",
+      "label": "balloon sleeves"
+    },
+    {
+      "id": "232aaae8",
+      "prompt": "bell-sleeved",
+      "label": "bell sleeves"
+    },
+    {
+      "id": "72da792f",
+      "prompt": "raglan-sleeved",
+      "label": "raglan sleeves"
+    },
+    {
+      "id": "260ee7b6",
+      "prompt": "three-quarter-sleeved",
+      "label": "three-quarter sleeves"
+    },
+    {
+      "id": "c8810f0a",
+      "prompt": "long-sleeved",
+      "label": "long sleeves"
+    },
+    {
+      "id": "67959135",
+      "prompt": "fitted-sleeved",
+      "label": "fitted sleeves"
+    },
+    {
+      "id": "7ef17217",
+      "prompt": "bishop-sleeved",
+      "label": "bishop sleeves"
+    },
+    {
+      "id": "ebc5c2d4",
+      "prompt": "dolman-sleeved",
+      "label": "dolman sleeves"
+    },
+    {
+      "id": "0964fd70",
+      "prompt": "batwing-sleeved",
+      "label": "batwing sleeves"
+    },
+    {
+      "id": "d4e342c9",
+      "prompt": "kimono-sleeved",
+      "label": "kimono sleeves"
+    },
+    {
+      "id": "89c595a8",
+      "prompt": "off-shoulder-sleeved",
+      "label": "off-shoulder sleeves"
+    },
+    {
+      "id": "b1967150",
+      "prompt": "cold-shoulder",
+      "label": "cold-shoulder sleeves"
+    },
+    {
+      "id": "c7717c9c",
+      "prompt": "rolled-sleeve",
+      "label": "rolled-up sleeves"
+    },
+    {
+      "id": "ad0bac02",
+      "prompt": "cuffed-sleeve",
+      "label": "cuffed sleeves"
+    }
+  ]
+}

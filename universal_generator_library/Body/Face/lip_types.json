@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "label": "Lip types",
+  "type": "single",
+  "max": 0,
+  "order": 23,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "2084c6ed",
+      "prompt": "full lips",
+      "label": "full lips"
+    },
+    {
+      "id": "82d99a06",
+      "prompt": "thin lips",
+      "label": "thin lips"
+    },
+    {
+      "id": "62a5625b",
+      "prompt": "heart-shaped lips",
+      "label": "heart-shaped lips"
+    },
+    {
+      "id": "97bc09a3",
+      "prompt": "wide lips",
+      "label": "wide lips"
+    },
+    {
+      "id": "7d24f876",
+      "prompt": "small lips",
+      "label": "small lips"
+    },
+    {
+      "id": "07464d4b",
+      "prompt": "glossy lips",
+      "label": "glossy lips"
+    },
+    {
+      "id": "04a3beb9",
+      "prompt": "plump lips",
+      "label": "plump lips"
+    },
+    {
+      "id": "12168edc",
+      "prompt": "narrow lips",
+      "label": "narrow lips"
+    },
+    {
+      "id": "912fd22f",
+      "prompt": "petite lips",
+      "label": "petite lips"
+    },
+    {
+      "id": "d3b68704",
+      "prompt": "cupid's bow lips",
+      "label": "cupid's bow lips"
+    },
+    {
+      "id": "f368fd67",
+      "prompt": "round lips",
+      "label": "round lips"
+    },
+    {
+      "id": "c575d4dd",
+      "prompt": "bow-shaped lips",
+      "label": "bow-shaped lips"
+    },
+    {
+      "id": "b3be5408",
+      "prompt": "top-heavy lips",
+      "label": "top-heavy lips"
+    },
+    {
+      "id": "87a42244",
+      "prompt": "bottom-heavy lips",
+      "label": "bottom-heavy lips"
+    },
+    {
+      "id": "1654450c",
+      "prompt": "asymmetrical lips",
+      "label": "asymmetrical lips"
+    },
+    {
+      "id": "9ef6f11b",
+      "prompt": "downturned lips",
+      "label": "downturned lips"
+    },
+    {
+      "id": "578f3ff8",
+      "prompt": "upturned lips",
+      "label": "upturned lips"
+    },
+    {
+      "id": "c85b55c0",
+      "prompt": "pouty lips",
+      "label": "pouty lips"
+    },
+    {
+      "id": "125b9a3b",
+      "prompt": "sensual lips",
+      "label": "sensual lips"
+    },
+    {
+      "id": "2a213686",
+      "prompt": "soft lips",
+      "label": "soft lips"
+    },
+    {
+      "id": "690ac3cd",
+      "prompt": "chapped lips",
+      "label": "chapped lips"
+    },
+    {
+      "id": "a6ae7309",
+      "prompt": "parted lips",
+      "label": "parted lips"
+    },
+    {
+      "id": "1ed5c305",
+      "prompt": "slightly parted lips",
+      "label": "slightly parted lips"
+    },
+    {
+      "id": "8572bfbd",
+      "prompt": "pursed lips",
+      "label": "pursed lips"
+    },
+    {
+      "id": "48ef4cae",
+      "prompt": "bitten lip",
+      "label": "bitten lip"
+    },
+    {
+      "id": "299eb563",
+      "prompt": "wet lips",
+      "label": "wet lips"
+    },
+    {
+      "id": "72ccfd63",
+      "prompt": "matte lips",
+      "label": "matte lips"
+    },
+    {
+      "id": "f663a75e",
+      "prompt": "natural lips",
+      "label": "natural lips"
+    },
+    {
+      "id": "23624a51",
+      "prompt": "wrinkled lips",
+      "label": "wrinkled lips"
+    }
+  ],
+  "traits": []
+}

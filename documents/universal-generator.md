@@ -19,10 +19,17 @@ _trash/            deleted categories, properties and recipes end up here
 ```
 
 - **Category** = folder, at most two levels deep.
-- **Property** = one JSON file, a list of values to pick from.
+- **Property** = one JSON file, a list of values to pick from. Saved from
+  the library window, its file name is always lower-case ASCII with
+  underscores (`Bags, Belts & Other` -> `bags_belts_other.json`; accents and
+  special characters are dropped); the display name keeps the text as typed.
+  Folder (category) names keep their spaces.
 
 The first time the node is used, a small starter library is copied there
 from the pack. After that the folder is yours; the pack never overwrites it.
+When a pack update brings new lists, you can copy them in by hand - see
+[Updating the Universal Generator library](../README.md#updating-the-universal-generator-library-optional)
+in the main README.
 
 A property file:
 
@@ -46,12 +53,57 @@ A property file:
 | `max` | Most values in `multi` (0 = no limit). |
 | `order` | Where the property goes in the prompt (lower = earlier). New recipe lines are inserted by it. |
 | `scope` | `scene`: always goes to the Scene tab (setting, lighting, camera, style). `subject`: always goes to a person tab (body, clothing, pose, position). Empty: goes to the active tab. |
+| `template` | Optional. Every picked value is written through it: `{value} skirt` turns `red` into `red skirt` (in the tags and for the LLM alike). Must contain `{value}`. A line edited by hand on the node is used as typed. |
+| `source` | Optional, `<category>/<property>`: the property takes its values from that other list (its own `items` are not used). Handy for simple lists that only add a word, e.g. a colour list with `{value} hair` (for garments with several describing words use traits, below). One level only - the source list cannot have a source itself. Renaming or moving the source list (or its category) in the library window updates every property that uses it. |
+| `trait` | `true`: the list (colours, prints, fabrics...) can be attached to other lists as a trait. It stays a normal list too. |
+| `traits` | Paths of trait lists this "object" list takes (skirts, tops...), in word order. |
+| `items[].traits_off` | Trait paths that do not fit one value (e.g. no fabric for jeans). |
 | `items[].prompt` | The text that goes into the prompt. |
 | `items[].label` | What the picker shows (defaults to the prompt; handy for a label in your own language). |
 | `items[].id` | Keeps recipe lines attached to their value. Created automatically. |
 
 You can edit these files by hand too; press ⟳ in the library window to
 reload them.
+
+## Traits: describing one thing with several lists
+
+Instead of a separate list for every combination (green skirt, plaid skirt,
+green plaid skirt...), keep the describing lists once and attach them:
+
+1. On the describing lists (colours, prints, fabrics...) tick **Usable as
+   trait** in the editor.
+2. On the object list (skirts, tops...) add them under **Traits** with
+   `+ add trait…`. ◀ ▶ set the word order (e.g. color, print, fabric - the
+   value comes last).
+3. In the value table every row has a switch per trait: switch off a trait
+   that does not fit that value (crossed out = off).
+
+Faster for many lists at once: open the trait list itself (e.g. Colors) in
+the editor - with **Usable as trait** ticked it shows **Used by**: a
+checklist of every other list, grouped by category (a category's own box
+ticks all its lists, **All / None** work on the filtered lists). Tick the
+lists that should take this trait, untick the ones that should not, and
+**Save property** updates all of them. A newly attached trait goes to the
+end of a list's word order (reorder it in that list's editor); lists that
+already have the maximum of 12 traits are skipped and named in a message.
+Unticking **Usable as trait** and saving takes the trait off every list
+that used it (after a confirmation).
+
+In the library window, ticking an object value opens its trait chips under
+it (`Color: —`, `Pattern: —`...). Click one to pick: a single trait takes one
+value, a multi trait several (joined with "and"); **Random** draws one with
+the seed on every run; **None** leaves it out. Every ticked value has its
+own traits, so two garments never share a colour by accident.
+
+The recipe line becomes one phrase, e.g. `red and white plaid pleated
+skirt` - one tag in the tags output, and `pleated skirt (color: red and
+white; pattern: plaid)` for the LLM. Traits work in Fixed and Random from
+checked modes (each ticked value keeps its traits); Random from all uses the
+plain values. A trait list cannot have traits itself. Renaming or moving a
+trait list in the window updates every list that uses it.
+
+The starter library has `Colors/colors` and `Colors/patterns` marked as
+trait lists, ready to be attached to your own object lists.
 
 ## Scene and persons
 
@@ -120,7 +172,15 @@ the `system_prompt` box), that extra height is kept.
   type, max, order and the list itself. The prompt column comes first; the
   label is copied from the prompt until you type your own. **Paste list**
   adds many values at once, one per line, optionally `prompt | label`.
+  Values already in the list are skipped (also when they differ only in
+  case, spacing or a trailing full stop/comma), and so are repeats inside
+  the pasted text; the toast tells how many were skipped. Saving drops any
+  duplicate rows typed by hand too. **+ Property** with the name of an
+  existing list opens that list instead, ready for pasting.
   Duplicate and Move to trash are here too.
+  **Template** and **Values from** set the two fields above; with Values
+  from set, the value table is replaced by a note and the values are edited
+  in the source list.
 - **Right (Changes to send)**: what the recipe will get when you press
   **Send**: `+` added values, `−` removed values, `~` a changed setting (mode
   or count). The button shows the totals.
@@ -139,6 +199,7 @@ matches the values).
 | `max_length`, `temperature`, `top_k`, `top_p`, `min_p`, `repetition_penalty` | LLM sampling. |
 | `thinking`, `thinking_budget`, `template_mode`, `unload_after_run` | Same as in [Mykee Prompt Advanced](prompt-advanced.md). |
 | `clip` (optional) | A generation-capable text model (e.g. from Load CLIP). |
+| `output_mode` (optional) | `image prompt` (default): a description for an image model. `character card`: a roleplay-chat character card - see below. |
 | `system_prompt` (optional) | Empty = built-in instruction. Type or connect your own; `{max_length}` is replaced with the token limit. |
 
 ## Outputs
@@ -147,6 +208,24 @@ matches the values).
 |---|---|
 | `tags` | Every value in recipe order, comma separated, duplicates dropped. With persons: the Scene tags, then one block per person that starts with the person's name, the blocks joined with ` BREAK `. |
 | `prompt` | The LLM's description (it gets the scene and each person as separate blocks and is told never to move an attribute from one person to another), or the tag list when `use_llm` is off, no clip is connected or generation fails (a toast says why). |
+
+## Character cards
+
+With `output_mode` = `character card` the `prompt` output is a character
+card for an LLM roleplay chat instead of an image prompt:
+
+- one section per person, headed by its placeholder: `{{char}}` when there
+  is one person, `{{char1}}`, `{{char2}}`, ... (in tab order) when there are
+  several. The name on the person's tab is only information for the LLM -
+  the card never prints it, it always uses the placeholder;
+- a `Scenario` section from the Scene tab (setting, mood, and where the
+  persons are and what they do).
+
+The starter library's `Character` category (personality, speech style,
+occupation) is meant for cards. Cards are longer than image prompts, so
+raise `max_length` if the text gets cut. With `use_llm` off the output is a
+plain card: one line per placeholder with its values, then the scenario.
+The `tags` output is the same in both modes.
 
 ## Security
 

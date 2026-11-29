@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "label": "Jumpsuits, Rompers and Overalls",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Clothing/Garment Properties/sleeve_lengths_and_cuts",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "1181faaf",
+      "prompt": "jumpsuit",
+      "label": "jumpsuit"
+    },
+    {
+      "id": "74987ba8",
+      "prompt": "wide-leg jumpsuit",
+      "label": "wide-leg jumpsuit"
+    },
+    {
+      "id": "de0fbc46",
+      "prompt": "fitted jumpsuit",
+      "label": "fitted jumpsuit"
+    },
+    {
+      "id": "d0f724ea",
+      "prompt": "catsuit",
+      "label": "catsuit"
+    },
+    {
+      "id": "f6ff930b",
+      "prompt": "bodysuit",
+      "label": "bodysuit"
+    },
+    {
+      "id": "5f36dacf",
+      "prompt": "unitard",
+      "label": "unitard"
+    },
+    {
+      "id": "5fc17c01",
+      "prompt": "romper",
+      "label": "romper"
+    },
+    {
+      "id": "bbd0e295",
+      "prompt": "playsuit",
+      "label": "playsuit"
+    },
+    {
+      "id": "cbb03725",
+      "prompt": "overalls",
+      "label": "overalls"
+    },
+    {
+      "id": "41474d02",
+      "prompt": "denim overalls",
+      "label": "denim overalls"
+    },
+    {
+      "id": "368be153",
+      "prompt": "shortalls",
+      "label": "shortalls"
+    },
+    {
+      "id": "85ed3a9c",
+      "prompt": "dungarees",
+      "label": "dungarees"
+    },
+    {
+      "id": "654aa911",
+      "prompt": "boiler suit",
+      "label": "boiler suit"
+    },
+    {
+      "id": "5d083d84",
+      "prompt": "utility jumpsuit",
+      "label": "utility jumpsuit"
+    },
+    {
+      "id": "38720866",
+      "prompt": "flight suit",
+      "label": "flight suit"
+    }
+  ]
+}

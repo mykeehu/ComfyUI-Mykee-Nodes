@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "label": "Cutouts, Openings and Details",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "78bf5fa8",
+      "prompt": "slit",
+      "label": "slit"
+    },
+    {
+      "id": "e9d5af13",
+      "prompt": "side-slit",
+      "label": "side slit"
+    },
+    {
+      "id": "08fb16ab",
+      "prompt": "high-slit",
+      "label": "high slit"
+    },
+    {
+      "id": "3c965e2a",
+      "prompt": "front-slit",
+      "label": "front slit"
+    },
+    {
+      "id": "46d7ca6d",
+      "prompt": "back-slit",
+      "label": "back slit"
+    },
+    {
+      "id": "9a105d3b",
+      "prompt": "backless",
+      "label": "backless"
+    },
+    {
+      "id": "7d2bb1fa",
+      "prompt": "open-back",
+      "label": "open-back"
+    },
+    {
+      "id": "0c5b1595",
+      "prompt": "cutout",
+      "label": "cutout"
+    },
+    {
+      "id": "4d922d66",
+      "prompt": "side-cutout",
+      "label": "side cutouts"
+    },
+    {
+      "id": "ddbf3be1",
+      "prompt": "keyhole-cutout",
+      "label": "keyhole cutout"
+    },
+    {
+      "id": "4e8dca6b",
+      "prompt": "lace-up",
+      "label": "lace-up"
+    },
+    {
+      "id": "344b79a3",
+      "prompt": "tie-front",
+      "label": "tie-front"
+    },
+    {
+      "id": "5eab60d3",
+      "prompt": "button-front",
+      "label": "button-front"
+    },
+    {
+      "id": "f622423a",
+      "prompt": "zip-up",
+      "label": "zip-up"
+    },
+    {
+      "id": "bfb83c24",
+      "prompt": "ruffled",
+      "label": "ruffled"
+    },
+    {
+      "id": "4aeef90f",
+      "prompt": "pleated",
+      "label": "pleated"
+    },
+    {
+      "id": "b4a70983",
+      "prompt": "ruched",
+      "label": "ruched"
+    },
+    {
+      "id": "e9ac44de",
+      "prompt": "gathered",
+      "label": "gathered"
+    },
+    {
+      "id": "6fefe004",
+      "prompt": "smocked",
+      "label": "smocked"
+    },
+    {
+      "id": "8f58f53c",
+      "prompt": "wrapped",
+      "label": "wrapped"
+    },
+    {
+      "id": "d56d2c0f",
+      "prompt": "wrap-front",
+      "label": "wrap-front"
+    },
+    {
+      "id": "1b6c0252",
+      "prompt": "sheer-paneled",
+      "label": "sheer panels"
+    },
+    {
+      "id": "f0bff82c",
+      "prompt": "distressed",
+      "label": "distressed"
+    },
+    {
+      "id": "4d9fe2c9",
+      "prompt": "ripped",
+      "label": "ripped"
+    },
+    {
+      "id": "cb48cced",
+      "prompt": "frayed",
+      "label": "frayed"
+    },
+    {
+      "id": "f3fbc699",
+      "prompt": "raw-hem",
+      "label": "raw hem"
+    }
+  ]
+}

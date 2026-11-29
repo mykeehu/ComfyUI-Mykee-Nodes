@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "label": "Body physique",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "items": [
+    {
+      "id": "e2d09db2",
+      "prompt": "slim physique",
+      "label": "slim physique"
+    },
+    {
+      "id": "d7ee9c31",
+      "prompt": "slender physique",
+      "label": "slender physique"
+    },
+    {
+      "id": "b8e63961",
+      "prompt": "lean physique",
+      "label": "lean physique"
+    },
+    {
+      "id": "eb352ae1",
+      "prompt": "athletic physique",
+      "label": "athletic physique"
+    },
+    {
+      "id": "05104101",
+      "prompt": "fit physique",
+      "label": "fit physique"
+    },
+    {
+      "id": "2501afbe",
+      "prompt": "toned physique",
+      "label": "toned physique"
+    },
+    {
+      "id": "63192d2e",
+      "prompt": "muscular physique",
+      "label": "muscular physique"
+    },
+    {
+      "id": "641966e8",
+      "prompt": "sculpted physique",
+      "label": "sculpted physique"
+    },
+    {
+      "id": "9b2d09bd",
+      "prompt": "chiseled physique",
+      "label": "chiseled physique"
+    },
+    {
+      "id": "c6117d4b",
+      "prompt": "ripped physique",
+      "label": "ripped physique"
+    },
+    {
+      "id": "35e36261",
+      "prompt": "shredded physique",
+      "label": "shredded physique"
+    },
+    {
+      "id": "2609fe72",
+      "prompt": "bodybuilder physique",
+      "label": "bodybuilder physique"
+    },
+    {
+      "id": "46d0ca26",
+      "prompt": "powerlifter physique",
+      "label": "powerlifter physique"
+    },
+    {
+      "id": "04456032",
+      "prompt": "swimmer physique",
+      "label": "swimmer physique"
+    },
+    {
+      "id": "946cc3a3",
+      "prompt": "runner physique",
+      "label": "runner physique"
+    },
+    {
+      "id": "9b8e1191",
+      "prompt": "dancer physique",
+      "label": "dancer physique"
+    },
+    {
+      "id": "f48cd4de",
+      "prompt": "acrobatic physique",
+      "label": "acrobatic physique"
+    },
+    {
+      "id": "7d062921",
+      "prompt": "stocky physique",
+      "label": "stocky physique"
+    },
+    {
+      "id": "7f932eb0",
+      "prompt": "curvy physique",
+      "label": "curvy physique"
+    },
+    {
+      "id": "8b610ce6",
+      "prompt": "voluptuous physique",
+      "label": "voluptuous physique"
+    },
+    {
+      "id": "a085236f",
+      "prompt": "petite physique",
+      "label": "petite physique"
+    },
+    {
+      "id": "f87ff47c",
+      "prompt": "bbw physique",
+      "label": "bbw physique"
+    },
+    {
+      "id": "973faf7e",
+      "prompt": "average physique",
+      "label": "average physique"
+    }
+  ],
+  "traits": []
+}

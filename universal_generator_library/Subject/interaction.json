@@ -1,0 +1,384 @@
+{
+  "version": 1,
+  "label": "Interaction",
+  "type": "multi",
+  "max": 3,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "ac1ea2af",
+      "prompt": "hugging",
+      "label": "hugging"
+    },
+    {
+      "id": "6202b1e5",
+      "prompt": "tight embrace",
+      "label": "tight embrace"
+    },
+    {
+      "id": "9a060ea0",
+      "prompt": "embracing from behind",
+      "label": "embracing from behind"
+    },
+    {
+      "id": "a35afb5a",
+      "prompt": "back hug",
+      "label": "back hug"
+    },
+    {
+      "id": "091f5122",
+      "prompt": "cuddling",
+      "label": "cuddling"
+    },
+    {
+      "id": "13b873d8",
+      "prompt": "snuggling",
+      "label": "snuggling"
+    },
+    {
+      "id": "b362bfac",
+      "prompt": "spooning",
+      "label": "spooning"
+    },
+    {
+      "id": "16901618",
+      "prompt": "kissing",
+      "label": "kissing"
+    },
+    {
+      "id": "91d3ddf9",
+      "prompt": "passionate kiss",
+      "label": "passionate kiss"
+    },
+    {
+      "id": "b6e5f16b",
+      "prompt": "kiss on the cheek",
+      "label": "kiss on the cheek"
+    },
+    {
+      "id": "4f72b03f",
+      "prompt": "kiss on the forehead",
+      "label": "kiss on the forehead"
+    },
+    {
+      "id": "c7b5a476",
+      "prompt": "kiss on the neck",
+      "label": "kiss on the neck"
+    },
+    {
+      "id": "1339c188",
+      "prompt": "about to kiss",
+      "label": "about to kiss"
+    },
+    {
+      "id": "8f16e3fe",
+      "prompt": "foreheads touching",
+      "label": "foreheads touching"
+    },
+    {
+      "id": "3f6daf67",
+      "prompt": "noses touching",
+      "label": "noses touching"
+    },
+    {
+      "id": "ae028672",
+      "prompt": "nuzzling",
+      "label": "nuzzling"
+    },
+    {
+      "id": "e449986b",
+      "prompt": "whispering in the ear",
+      "label": "whispering in the ear"
+    },
+    {
+      "id": "557e417a",
+      "prompt": "looking into each other's eyes",
+      "label": "looking into each other's eyes"
+    },
+    {
+      "id": "1a35c635",
+      "prompt": "gazing at each other",
+      "label": "gazing at each other"
+    },
+    {
+      "id": "44261aea",
+      "prompt": "standing back to back",
+      "label": "standing back to back"
+    },
+    {
+      "id": "7673f6c4",
+      "prompt": "arm in arm",
+      "label": "arm in arm"
+    },
+    {
+      "id": "223f60f8",
+      "prompt": "arms around each other's waist",
+      "label": "arms around each other's waist"
+    },
+    {
+      "id": "2b7beaa3",
+      "prompt": "arm around the shoulder",
+      "label": "arm around the shoulder"
+    },
+    {
+      "id": "e53f5f33",
+      "prompt": "leaning on each other",
+      "label": "leaning on each other"
+    },
+    {
+      "id": "d4dad3da",
+      "prompt": "head on the shoulder",
+      "label": "head on the shoulder"
+    },
+    {
+      "id": "5e9c218e",
+      "prompt": "sitting on the lap",
+      "label": "sitting on the lap"
+    },
+    {
+      "id": "bd3501aa",
+      "prompt": "lying together",
+      "label": "lying together"
+    },
+    {
+      "id": "3a63d45c",
+      "prompt": "lying side by side",
+      "label": "lying side by side"
+    },
+    {
+      "id": "ce159163",
+      "prompt": "carrying in arms",
+      "label": "carrying in arms"
+    },
+    {
+      "id": "73c8611e",
+      "prompt": "bridal carry",
+      "label": "bridal carry"
+    },
+    {
+      "id": "054c2a5e",
+      "prompt": "piggyback ride",
+      "label": "piggyback ride"
+    },
+    {
+      "id": "41ba4e88",
+      "prompt": "lifting up",
+      "label": "lifting up"
+    },
+    {
+      "id": "0f1e0064",
+      "prompt": "dancing together",
+      "label": "dancing together"
+    },
+    {
+      "id": "02d5184a",
+      "prompt": "slow dancing",
+      "label": "slow dancing"
+    },
+    {
+      "id": "a651efbc",
+      "prompt": "walking together",
+      "label": "walking together"
+    },
+    {
+      "id": "452531cd",
+      "prompt": "running together",
+      "label": "running together"
+    },
+    {
+      "id": "1ccffa45",
+      "prompt": "chasing each other",
+      "label": "chasing each other"
+    },
+    {
+      "id": "4770e5cc",
+      "prompt": "playfully wrestling",
+      "label": "playfully wrestling"
+    },
+    {
+      "id": "4168eef9",
+      "prompt": "tickling",
+      "label": "tickling"
+    },
+    {
+      "id": "9ada29b6",
+      "prompt": "pillow fight",
+      "label": "pillow fight"
+    },
+    {
+      "id": "38003f81",
+      "prompt": "feeding each other",
+      "label": "feeding each other"
+    },
+    {
+      "id": "f1c89c7e",
+      "prompt": "sharing a drink",
+      "label": "sharing a drink"
+    },
+    {
+      "id": "54b5cef6",
+      "prompt": "toasting",
+      "label": "toasting"
+    },
+    {
+      "id": "3a0020c3",
+      "prompt": "clinking glasses",
+      "label": "clinking glasses"
+    },
+    {
+      "id": "f4b13a34",
+      "prompt": "high five",
+      "label": "high five"
+    },
+    {
+      "id": "0a7cbbfd",
+      "prompt": "handshake",
+      "label": "handshake"
+    },
+    {
+      "id": "2a23e9a2",
+      "prompt": "fist bump",
+      "label": "fist bump"
+    },
+    {
+      "id": "9d9d06bc",
+      "prompt": "pinky promise",
+      "label": "pinky promise"
+    },
+    {
+      "id": "e4958d53",
+      "prompt": "comforting",
+      "label": "comforting"
+    },
+    {
+      "id": "e728baec",
+      "prompt": "consoling",
+      "label": "consoling"
+    },
+    {
+      "id": "188febc0",
+      "prompt": "wiping away tears",
+      "label": "wiping away tears"
+    },
+    {
+      "id": "30b1bfbf",
+      "prompt": "patting the head",
+      "label": "patting the head"
+    },
+    {
+      "id": "1f1fbead",
+      "prompt": "stroking the hair",
+      "label": "stroking the hair"
+    },
+    {
+      "id": "6fcfb179",
+      "prompt": "touching the face",
+      "label": "touching the face"
+    },
+    {
+      "id": "eff9174b",
+      "prompt": "cupping the face",
+      "label": "cupping the face"
+    },
+    {
+      "id": "aeed0b4f",
+      "prompt": "holding the chin",
+      "label": "holding the chin"
+    },
+    {
+      "id": "6ae3c519",
+      "prompt": "holding by the waist",
+      "label": "holding by the waist"
+    },
+    {
+      "id": "53911350",
+      "prompt": "pulling closer",
+      "label": "pulling closer"
+    },
+    {
+      "id": "9b8077ed",
+      "prompt": "pushing away",
+      "label": "pushing away"
+    },
+    {
+      "id": "6f860a02",
+      "prompt": "arguing",
+      "label": "arguing"
+    },
+    {
+      "id": "10354f86",
+      "prompt": "confronting each other",
+      "label": "confronting each other"
+    },
+    {
+      "id": "55f699c7",
+      "prompt": "shouting at each other",
+      "label": "shouting at each other"
+    },
+    {
+      "id": "ba786467",
+      "prompt": "glaring at each other",
+      "label": "glaring at each other"
+    },
+    {
+      "id": "6bfbdfa0",
+      "prompt": "ignoring each other",
+      "label": "ignoring each other"
+    },
+    {
+      "id": "13ee33cd",
+      "prompt": "laughing together",
+      "label": "laughing together"
+    },
+    {
+      "id": "f750cd54",
+      "prompt": "flirting",
+      "label": "flirting"
+    },
+    {
+      "id": "6b021b43",
+      "prompt": "exchanging glances",
+      "label": "exchanging glances"
+    },
+    {
+      "id": "d6af7ace",
+      "prompt": "sharing a secret",
+      "label": "sharing a secret"
+    },
+    {
+      "id": "5f273976",
+      "prompt": "helping up",
+      "label": "helping up"
+    },
+    {
+      "id": "e8036822",
+      "prompt": "pinned against the wall",
+      "label": "pinned against the wall"
+    },
+    {
+      "id": "14a4862b",
+      "prompt": "undressing each other",
+      "label": "undressing each other"
+    },
+    {
+      "id": "f32d5549",
+      "prompt": "bathing together",
+      "label": "bathing together"
+    },
+    {
+      "id": "45cc8b9d",
+      "prompt": "massaging",
+      "label": "massaging"
+    },
+    {
+      "id": "0cb10c91",
+      "prompt": "giving a back massage",
+      "label": "giving a back massage"
+    }
+  ]
+}

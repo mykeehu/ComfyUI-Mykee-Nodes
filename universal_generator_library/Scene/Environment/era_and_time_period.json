@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "label": "Era and Time Period",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "scene",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [],
+  "items": [
+    {
+      "id": "53c4f7be",
+      "prompt": "prehistoric",
+      "label": "prehistoric"
+    },
+    {
+      "id": "e56d7e1d",
+      "prompt": "ancient egypt",
+      "label": "ancient egypt"
+    },
+    {
+      "id": "dcf76dbf",
+      "prompt": "ancient greece",
+      "label": "ancient greece"
+    },
+    {
+      "id": "3fa6904c",
+      "prompt": "ancient rome",
+      "label": "ancient rome"
+    },
+    {
+      "id": "ad6279cf",
+      "prompt": "viking age",
+      "label": "viking age"
+    },
+    {
+      "id": "3acfdbaa",
+      "prompt": "medieval",
+      "label": "medieval"
+    },
+    {
+      "id": "765cb3e5",
+      "prompt": "high middle ages",
+      "label": "high middle ages"
+    },
+    {
+      "id": "10cc7cce",
+      "prompt": "renaissance",
+      "label": "renaissance"
+    },
+    {
+      "id": "d90c6629",
+      "prompt": "baroque era",
+      "label": "baroque era"
+    },
+    {
+      "id": "cd853c84",
+      "prompt": "rococo era",
+      "label": "rococo era"
+    },
+    {
+      "id": "6292dcb9",
+      "prompt": "18th century",
+      "label": "18th century"
+    },
+    {
+      "id": "48df5b02",
+      "prompt": "regency era",
+      "label": "regency era"
+    },
+    {
+      "id": "a1caa5d9",
+      "prompt": "victorian era",
+      "label": "victorian era"
+    },
+    {
+      "id": "cd0d9676",
+      "prompt": "edwardian era",
+      "label": "edwardian era"
+    },
+    {
+      "id": "c6115eab",
+      "prompt": "wild west",
+      "label": "wild west"
+    },
+    {
+      "id": "25b109ea",
+      "prompt": "1900s",
+      "label": "1900s"
+    },
+    {
+      "id": "aa15d081",
+      "prompt": "1910s",
+      "label": "1910s"
+    },
+    {
+      "id": "f287ae9a",
+      "prompt": "roaring twenties",
+      "label": "roaring twenties"
+    },
+    {
+      "id": "0d356250",
+      "prompt": "1920s",
+      "label": "1920s"
+    },
+    {
+      "id": "a0fa183b",
+      "prompt": "1930s",
+      "label": "1930s"
+    },
+    {
+      "id": "8810d0e8",
+      "prompt": "1940s",
+      "label": "1940s"
+    },
+    {
+      "id": "92878bc0",
+      "prompt": "world war ii era",
+      "label": "world war ii era"
+    },
+    {
+      "id": "525b242b",
+      "prompt": "1950s",
+      "label": "1950s"
+    },
+    {
+      "id": "bcdf9a6e",
+      "prompt": "1960s",
+      "label": "1960s"
+    },
+    {
+      "id": "5be9ab00",
+      "prompt": "swinging sixties",
+      "label": "swinging sixties"
+    },
+    {
+      "id": "1d0d8ce1",
+      "prompt": "1970s",
+      "label": "1970s"
+    },
+    {
+      "id": "b1b341fd",
+      "prompt": "disco era",
+      "label": "disco era"
+    },
+    {
+      "id": "350a579b",
+      "prompt": "1980s",
+      "label": "1980s"
+    },
+    {
+      "id": "76045425",
+      "prompt": "1990s",
+      "label": "1990s"
+    },
+    {
+      "id": "1cb9fb3a",
+      "prompt": "y2k era",
+      "label": "y2k era"
+    },
+    {
+      "id": "0740e242",
+      "prompt": "2000s",
+      "label": "2000s"
+    },
+    {
+      "id": "745c183d",
+      "prompt": "2010s",
+      "label": "2010s"
+    },
+    {
+      "id": "b5b09bcf",
+      "prompt": "present day",
+      "label": "present day"
+    },
+    {
+      "id": "feddd8cc",
+      "prompt": "contemporary",
+      "label": "contemporary"
+    },
+    {
+      "id": "d477cad1",
+      "prompt": "near future",
+      "label": "near future"
+    },
+    {
+      "id": "45cea2aa",
+      "prompt": "far future",
+      "label": "far future"
+    },
+    {
+      "id": "70462b43",
+      "prompt": "cyberpunk future",
+      "label": "cyberpunk future"
+    },
+    {
+      "id": "2a371425",
+      "prompt": "dystopian future",
+      "label": "dystopian future"
+    },
+    {
+      "id": "59718564",
+      "prompt": "utopian future",
+      "label": "utopian future"
+    },
+    {
+      "id": "502cad81",
+      "prompt": "steampunk era",
+      "label": "steampunk era"
+    },
+    {
+      "id": "3969f558",
+      "prompt": "dieselpunk era",
+      "label": "dieselpunk era"
+    },
+    {
+      "id": "8dce1f80",
+      "prompt": "atompunk retro-future",
+      "label": "atompunk retro-future"
+    },
+    {
+      "id": "34a52800",
+      "prompt": "feudal japan",
+      "label": "feudal japan"
+    },
+    {
+      "id": "e533dec6",
+      "prompt": "edo period",
+      "label": "edo period"
+    },
+    {
+      "id": "d4877294",
+      "prompt": "meiji era",
+      "label": "meiji era"
+    },
+    {
+      "id": "6eadcb99",
+      "prompt": "tang dynasty",
+      "label": "tang dynasty"
+    },
+    {
+      "id": "739df73c",
+      "prompt": "ming dynasty",
+      "label": "ming dynasty"
+    },
+    {
+      "id": "4fa9d2bc",
+      "prompt": "belle epoque",
+      "label": "belle epoque"
+    },
+    {
+      "id": "907b9315",
+      "prompt": "art deco era",
+      "label": "art deco era"
+    },
+    {
+      "id": "bce13bbc",
+      "prompt": "space age",
+      "label": "space age"
+    },
+    {
+      "id": "4ad1a986",
+      "prompt": "timeless",
+      "label": "timeless"
+    }
+  ]
+}

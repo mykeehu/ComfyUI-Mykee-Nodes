@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "label": "Formal, Evening and Bridal Gowns",
+  "type": "single",
+  "max": 0,
+  "order": 100,
+  "scope": "subject",
+  "template": "",
+  "source": "",
+  "trait": false,
+  "traits": [
+    "Clothing/Garment Properties/clothing_state",
+    "Clothing/Garment Properties/garment_lengths",
+    "Clothing/Garment Properties/fit_and_silhouette",
+    "Colors/colors",
+    "Colors/patterns",
+    "Colors/Materials and Textures/fabrics_and_textiles",
+    "Colors/Materials and Textures/synthetic_rubber_and_natural_materials",
+    "Clothing/Garment Properties/sleeve_lengths_and_cuts",
+    "Clothing/Garment Properties/necklines_and_collars",
+    "Clothing/Garment Properties/cutouts_openings_and_details"
+  ],
+  "items": [
+    {
+      "id": "dc634b85",
+      "prompt": "midi dress",
+      "label": "midi dress"
+    },
+    {
+      "id": "c6080cda",
+      "prompt": "maxi dress",
+      "label": "maxi dress"
+    },
+    {
+      "id": "ac5f6f7b",
+      "prompt": "evening dress",
+      "label": "evening dress"
+    },
+    {
+      "id": "3ec354b6",
+      "prompt": "evening gown",
+      "label": "evening gown"
+    },
+    {
+      "id": "9430a367",
+      "prompt": "formal gown",
+      "label": "formal gown"
+    },
+    {
+      "id": "552f7a28",
+      "prompt": "ballgown",
+      "label": "ballgown"
+    },
+    {
+      "id": "9af5dc09",
+      "prompt": "prom dress",
+      "label": "prom dress"
+    },
+    {
+      "id": "530ff646",
+      "prompt": "gala dress",
+      "label": "gala dress"
+    },
+    {
+      "id": "9a187fc8",
+      "prompt": "mermaid dress",
+      "label": "mermaid dress"
+    },
+    {
+      "id": "c22974c7",
+      "prompt": "trumpet dress",
+      "label": "trumpet dress"
+    },
+    {
+      "id": "bafc2f24",
+      "prompt": "empire waist dress",
+      "label": "empire waist dress"
+    },
+    {
+      "id": "27eae311",
+      "prompt": "princess dress",
+      "label": "princess dress"
+    },
+    {
+      "id": "092a7a2d",
+      "prompt": "high-low dress",
+      "label": "high-low dress"
+    },
+    {
+      "id": "424237e9",
+      "prompt": "asymmetrical dress",
+      "label": "asymmetrical dress"
+    },
+    {
+      "id": "771f4f2a",
+      "prompt": "slit dress",
+      "label": "slit dress"
+    },
+    {
+      "id": "48f2f20d",
+      "prompt": "high-slit dress",
+      "label": "high-slit dress"
+    },
+    {
+      "id": "dd688f5c",
+      "prompt": "draped gown",
+      "label": "draped gown"
+    },
+    {
+      "id": "f9d7c2be",
+      "prompt": "pleated gown",
+      "label": "pleated gown"
+    },
+    {
+      "id": "03abaea7",
+      "prompt": "tulle gown",
+      "label": "tulle gown"
+    },
+    {
+      "id": "c1b1b552",
+      "prompt": "chiffon gown",
+      "label": "chiffon gown"
+    },
+    {
+      "id": "5058f4e9",
+      "prompt": "wedding dress",
+      "label": "wedding dress"
+    },
+    {
+      "id": "5ddaa27e",
+      "prompt": "bridal gown",
+      "label": "bridal gown"
+    },
+    {
+      "id": "0728e48f",
+      "prompt": "bridesmaid dress",
+      "label": "bridesmaid dress"
+    }
+  ]
+}

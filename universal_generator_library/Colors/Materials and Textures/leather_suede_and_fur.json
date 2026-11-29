@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "label": "Leather, Suede and Fur",
+  "type": "multi",
+  "max": 0,
+  "order": 100,
+  "scope": "",
+  "template": "",
+  "source": "",
+  "trait": true,
+  "traits": [],
+  "items": [
+    {
+      "id": "59bff79e",
+      "prompt": "leather",
+      "label": "leather"
+    },
+    {
+      "id": "26035afa",
+      "prompt": "faux leather",
+      "label": "faux leather"
+    },
+    {
+      "id": "cdc16b2c",
+      "prompt": "patent leather",
+      "label": "patent leather"
+    },
+    {
+      "id": "0dbe0ec8",
+      "prompt": "matte leather",
+      "label": "matte leather"
+    },
+    {
+      "id": "5696c4a9",
+      "prompt": "distressed leather",
+      "label": "distressed leather"
+    },
+    {
+      "id": "4390efd2",
+      "prompt": "suede",
+      "label": "suede"
+    },
+    {
+      "id": "a1ca9469",
+      "prompt": "faux suede",
+      "label": "faux suede"
+    },
+    {
+      "id": "c0dea90c",
+      "prompt": "nubuck",
+      "label": "nubuck"
+    },
+    {
+      "id": "bd2f4992",
+      "prompt": "fur",
+      "label": "fur"
+    },
+    {
+      "id": "af22df66",
+      "prompt": "faux fur",
+      "label": "faux fur"
+    },
+    {
+      "id": "17f1517c",
+      "prompt": "shearling",
+      "label": "shearling"
+    },
+    {
+      "id": "e5b0004f",
+      "prompt": "sheepskin",
+      "label": "sheepskin"
+    },
+    {
+      "id": "1f590c8d",
+      "prompt": "snakeskin",
+      "label": "snakeskin"
+    },
+    {
+      "id": "55add787",
+      "prompt": "crocodile leather",
+      "label": "crocodile leather"
+    }
+  ]
+}
