@@ -566,6 +566,8 @@ function injectStyle() {
 .mugen-item:hover{background:var(--mg-hover)}
 .mugen-item.on{background:var(--mg-sel)}
 .mugen-item.off{opacity:.5;cursor:default}
+.mugen-iprompt{flex:1 1 auto;min-width:45%;overflow-wrap:anywhere}
+.mugen-ilabel{flex:0 1 auto;min-width:0;max-width:55%;text-align:right;overflow-wrap:anywhere}
 .mugen-titem{grid-column:1/-1;background:var(--mg-sel2);border-radius:6px}
 .mugen-traits{display:flex;flex-wrap:wrap;gap:6px;padding:2px 10px 8px 32px}
 .mugen-chip{cursor:pointer;background:var(--mg-input);border:1px solid var(--mg-border);border-radius:12px;color:var(--mg-fg);padding:2px 9px;font:inherit;font-size:12px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -1708,9 +1710,9 @@ async function openLibrary(node) {
                 el("span", { className: "mugen-check", text: on ? "✓" : "" }),
                 el("span", {
                     text: on && withTraits ? composeItem(buildItemSnap(prop, it, d.traits.get(it.id), lib), prop.template) : applyTpl(prop.template, it.prompt),
-                    style: "flex:1;min-width:0;overflow-wrap:anywhere",
+                    className: "mugen-iprompt",
                 }),
-                it.label !== it.prompt ? el("span", { className: "mugen-dim", text: it.label }) : null,
+                it.label !== it.prompt ? el("span", { className: "mugen-dim mugen-ilabel", text: it.label }) : null,
             ]);
             const traitPaths = prop.traits.filter((path) => !(it.traitsOff || []).includes(path));
             if (on && withTraits && traitPaths.length) {
