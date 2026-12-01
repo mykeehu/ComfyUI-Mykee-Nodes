@@ -157,6 +157,7 @@ The Mykee Universal Edit node (training-free edit and reference composition with
 |---|---|
 | [Mykee Model Template](documents/model-template.md) | Remembers which CLIP/VAE files belong to which model. |
 | [Mykee Video Info](documents/video-info.md) | Shows a video's size, frame rate, codec and format; outputs width, height, frame rate and the file name with an optional tag. |
+| [Mykee Video Frame Calculator](documents/video-frame-calculator.md) | Seconds, fps and frame count: give two, the third is calculated; optional frame rule (4n+1, 8n+1, 17k+5, custom); outputs the real clip as numbers and as text. |
 | [Mykee Get Filename](documents/get-filename.md) | Passes any media (image, video, audio, ...) through and outputs the name of the file it was loaded from, with an optional tag. |
 | [Mykee Group Bypasser](documents/group-bypasser.md) | One on/off switch per group, sortable. |
 | [Mykee Seed](documents/seed.md) | Rework of rgthree's Seed node with a lockable seed and history. |

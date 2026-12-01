@@ -44,6 +44,7 @@ _NODE_MODULES = [
     "mykee_wh_resizer",
     "mykee_video_info",
     "mykee_get_filename",
+    "mykee_frame_calculator",
 ]
 
 NODE_CLASS_MAPPINGS = {}
