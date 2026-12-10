@@ -178,7 +178,7 @@ from .mykee_llm_common import (
     AUDIO_ONLY_DEFAULT_SYSTEM_PROMPT_TEMPLATE, DEFAULT_USER_TEXT, empty_response_message,
     generate_text, generation_error_hint, media_preamble, split_thinking, tokenize_for,
     unload_clip as _unload_clip, TEMPLATE_MODES, TEMPLATE_MODE_TOOLTIP,
-    THINKING_BUDGET_TOOLTIP, quote_text, strip_quote_marks,
+    THINKING_BUDGET_TOOLTIP, MAX_LENGTH_LIMIT, MAX_LENGTH_TOOLTIP, quote_text, strip_quote_marks,
     answer_after_unfinished_thinking, thinking_unfinished, with_thinking_limit,
 )
 
@@ -544,8 +544,8 @@ def _sampling_widgets(prefix="", include_seed_control=False):
     other widget, so save/restore stays correctly aligned."""
     widgets = {
         f"{prefix}max_length": ("INT", {
-            "default": 512, "min": 32, "max": 4096, "step": 8,
-            "tooltip": "Max tokens the model may generate for this stage's answer.",
+            "default": 512, "min": 32, "max": MAX_LENGTH_LIMIT, "step": 8,
+            "tooltip": MAX_LENGTH_TOOLTIP,
         }),
         f"{prefix}sampling_mode": ("BOOLEAN", {
             "default": True, "label_on": "on", "label_off": "off",

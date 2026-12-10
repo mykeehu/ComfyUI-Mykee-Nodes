@@ -463,6 +463,19 @@ def empty_response_message(raw_output):
     return "the model returned an empty response"
 
 
+# Upper limit of the max_length widgets of every Prompt Advanced-family node.
+# Same ceiling as ComfyUI's built-in Generate Text node. ComfyUI reserves the
+# KV cache for the prompt plus the whole max_length up front, so a high value
+# costs memory even when the answer turns out short.
+MAX_LENGTH_LIMIT = 32768
+
+MAX_LENGTH_TOOLTIP = (
+    "Max tokens the model may generate for its answer (thinking_budget is "
+    "added on top when thinking is on). Higher values reserve more memory "
+    "up front, even if the answer turns out short."
+)
+
+
 THINKING_BUDGET_TOOLTIP = (
     "Extra tokens added on top of max_length while thinking is on. The "
     "model's reasoning is generated before the answer and uses the same "

@@ -96,7 +96,7 @@ from .mykee_llm_common import (
     empty_response_message, generate_text, generation_error_hint, media_preamble,
     answer_after_unfinished_thinking, thinking_unfinished, with_thinking_limit,
     split_thinking, tokenize_for, unload_clip as _unload_clip, TEMPLATE_MODES, TEMPLATE_MODE_TOOLTIP,
-    THINKING_BUDGET_TOOLTIP, quote_text, strip_quote_marks,
+    THINKING_BUDGET_TOOLTIP, MAX_LENGTH_LIMIT, MAX_LENGTH_TOOLTIP, quote_text, strip_quote_marks,
 )
 
 try:
@@ -590,8 +590,8 @@ class MykeePromptModifier:
                                "Fill in to override either default.",
                 }),
                 "max_length": ("INT", {
-                    "default": 512, "min": 32, "max": 4096, "step": 8,
-                    "tooltip": "Max tokens the model may generate for its answer.",
+                    "default": 512, "min": 32, "max": MAX_LENGTH_LIMIT, "step": 8,
+                    "tooltip": MAX_LENGTH_TOOLTIP,
                 }),
                 "sampling_mode": ("BOOLEAN", {
                     "default": True, "label_on": "on", "label_off": "off",
